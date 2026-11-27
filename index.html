@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOEIC 550+ VOCA 퀴즈</title>
+<style>
+:root{
+  --bg:#f4f5fb; --panel:#ffffff; --panel2:#f0f1f8; --text:#1b1d2a; --muted:#6b7086; --line:#e2e4ef;
+  --acc:#5b5bf0; --acc2:#8b5cf6; --accSoft:#ecebff; --ok:#16a36a; --okSoft:#e3f7ee; --bad:#e5484d; --badSoft:#fde8e8; --warn:#e8950c;
+  --shadow:0 10px 30px -12px rgba(40,40,90,.22); --r:18px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1017; --panel:#181a25; --panel2:#20222f; --text:#eceefa; --muted:#9096b0; --line:#2b2e3e;
+  --accSoft:#26264a; --okSoft:#15301f; --badSoft:#3a1a1c; --shadow:0 10px 30px -12px rgba(0,0,0,.6);
+}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
+input,select{font:inherit;color:inherit}
+#app{max-width:860px;margin:0 auto;padding:18px 16px 80px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-weight:800;font-size:14px;box-shadow:var(--shadow)}
+.brand b{display:block;font-size:18px;letter-spacing:-.3px}
+.brand small{color:var(--muted);font-size:12px}
+nav{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px;gap:2px;position:relative}
+nav button{padding:8px 14px;border-radius:10px;font-weight:600;font-size:14px;color:var(--muted);transition:.2s}
+nav button.on{background:var(--accSoft);color:var(--acc)}
+#filebar{display:flex;justify-content:flex-end;margin:4px 0 14px;min-height:28px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:6px 12px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--muted)}
+.pill.ok{color:var(--ok)} .pill.warn{color:var(--warn);border-color:var(--warn)}
+.pill button{color:var(--acc);font-weight:700;font-size:12px}
+.view{animation:fadeUp .35s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
+.panel h3{margin:0 0 12px;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.panel h3 small{color:var(--muted);font-weight:500;font-size:12px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mode{text-align:left;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--panel2);transition:.2s;position:relative;overflow:hidden}
+.mode:hover{transform:translateY(-2px)}
+.mode.on{border-color:var(--acc);background:var(--accSoft)}
+.mode .ic{font-size:22px}
+.mode b{display:block;margin:6px 0 3px;font-size:15px}
+.mode span{font-size:12px;color:var(--muted);line-height:1.4}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{position:relative;padding:10px 4px 8px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);font-weight:700;font-size:14px;transition:.18s;overflow:hidden}
+.day small{display:block;font-weight:500;font-size:10px;color:var(--muted);margin-top:2px}
+.day .prog{position:absolute;left:0;bottom:0;height:3px;background:var(--acc);opacity:.55;transition:width .4s}
+.day.on{border-color:var(--acc);background:var(--accSoft);color:var(--acc);transform:scale(1.03)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row.sp{justify-content:space-between}
+.seg{display:inline-flex;background:var(--panel2);border-radius:12px;padding:3px;border:1px solid var(--line);flex-wrap:wrap}
+.seg button{padding:7px 12px;border-radius:9px;font-size:13px;font-weight:600;color:var(--muted);transition:.18s}
+.seg button.on{background:var(--panel);color:var(--acc);box-shadow:0 2px 8px -3px rgba(0,0,0,.25)}
+.lbl{font-size:12px;color:var(--muted);font-weight:600;margin:14px 0 6px}
+.stepper{display:inline-flex;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:12px}
+.stepper button{width:36px;height:36px;font-size:18px;font-weight:700;color:var(--acc)}
+.stepper input{width:46px;text-align:center;border:none;background:transparent;font-weight:800;font-size:16px}
+input[type=range]{accent-color:var(--acc);flex:1;min-width:120px}
+.chk{display:flex;align-items:center;gap:8px;font-size:13px;padding:6px 0;cursor:pointer}
+.chk input{accent-color:var(--acc);width:17px;height:17px}
+.btn{padding:11px 18px;border-radius:12px;font-weight:700;font-size:14px;background:var(--panel2);border:1px solid var(--line);transition:.15s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border:none;box-shadow:0 8px 20px -8px var(--acc)}
+.btn.bad{color:var(--bad)}
+.btn.sm{padding:7px 12px;font-size:12px;border-radius:10px}
+.btn:disabled{opacity:.45;pointer-events:none}
+.start{width:100%;padding:16px;font-size:17px;border-radius:16px;margin-top:4px}
+.summary{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+.deckbar{height:10px;border-radius:99px;background:var(--panel2);overflow:hidden;margin:8px 0}
+.deckbar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .5s}
+/* quiz */
+.qtop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.qmeta{font-size:13px;color:var(--muted);font-weight:600}
+.qcount{font-weight:800;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:99px;background:var(--panel2);overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .4s cubic-bezier(.2,.8,.2,1)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px 22px;box-shadow:var(--shadow);min-height:360px;display:flex;flex-direction:column}
+.card.enter{animation:cardIn .38s cubic-bezier(.2,.8,.2,1) both}
+.card.leave{animation:cardOut .22s ease-in both}
+@keyframes cardIn{from{opacity:0;transform:translateX(40px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes cardOut{to{opacity:0;transform:translateX(-40px) scale(.98)}}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--accSoft);color:var(--acc);margin-right:4px}
+.tag.rc{background:#fff1e0;color:#c26a00}
+@media (prefers-color-scheme:dark){.tag.rc{background:#3a2a12;color:#f1a54a}}
+.tag.bad{background:var(--badSoft);color:var(--bad)}
+.tag.ok{background:var(--okSoft);color:var(--ok)}
+.prompt{text-align:center;margin:18px 0 22px}
+.prompt .w{font-size:clamp(28px,6vw,42px);font-weight:800;letter-spacing:-.5px;word-break:break-word}
+.prompt .m{font-size:clamp(22px,5vw,30px);font-weight:700;word-break:keep-all}
+.prompt .hint{color:var(--muted);font-size:13px;margin-top:6px;min-height:18px}
+.prompt .hint.mono{font-family:ui-monospace,Consolas,monospace;letter-spacing:2px}
+.say{margin-left:6px;font-size:20px;vertical-align:middle;opacity:.6;transition:.15s}
+.say:hover{opacity:1;transform:scale(1.15)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--panel2);font-size:16px;font-weight:600;transition:.15s}
+.opt:hover:not(:disabled){border-color:var(--acc);transform:translateX(3px)}
+.opt kbd{display:grid;place-items:center;min-width:26px;height:26px;border-radius:8px;background:var(--panel);border:1px solid var(--line);font-size:12px;color:var(--muted);font-family:inherit}
+.opt.correct{border-color:var(--ok);background:var(--okSoft);color:var(--ok);animation:pop .35s}
+.opt.wrong{border-color:var(--bad);background:var(--badSoft);color:var(--bad);animation:shake .4s}
+.opt.dim{opacity:.45}
+@keyframes pop{50%{transform:scale(1.03)}}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.typebox{display:flex;gap:8px}
+.typebox input{flex:1;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--panel2);font-size:18px;font-weight:600;outline:none;transition:.15s}
+.typebox input:focus{border-color:var(--acc)}
+.typebox input.correct{border-color:var(--ok);background:var(--okSoft)}
+.typebox input.wrong{border-color:var(--bad);background:var(--badSoft);animation:shake .4s}
+.subrow{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.flip{perspective:1000px;flex:1;display:flex;cursor:pointer;min-height:220px}
+.flip-in{position:relative;flex:1;transition:transform .55s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:18px;background:var(--panel2);padding:20px;text-align:center}
+.face.back{transform:rotateY(180deg);background:var(--accSoft)}
+.face small{color:var(--muted);margin-top:10px;font-size:12px}
+.fb{margin-top:16px;padding:14px 16px;border-radius:14px;display:none;align-items:center;justify-content:space-between;gap:10px;animation:fadeUp .25s both}
+.fb.show{display:flex}
+.fb.ok{background:var(--okSoft);color:var(--ok)}
+.fb.bad{background:var(--badSoft);color:var(--bad)}
+.fb b{font-size:15px}
+.fb .ans{color:var(--text);font-size:14px;margin-top:2px}
+.spacer{flex:1}
+.retryNote{font-size:12px;color:var(--warn);font-weight:700;text-align:center;margin-bottom:8px}
+/* result */
+.result{text-align:center}
+.ring{width:170px;height:170px;margin:6px auto 8px;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:grid;place-items:center;font-size:36px;font-weight:800}
+.ring .num small{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.ring circle{fill:none;stroke-width:14;stroke-linecap:round}
+.ring .bg{stroke:var(--panel2)} .ring .fg{stroke:url(#grad);transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--panel2);border-radius:14px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:22px;font-weight:800}
+.kpi span{font-size:12px;color:var(--muted)}
+.wlist{display:grid;gap:6px;text-align:left}
+.wrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--panel2);font-size:14px;animation:fadeUp .3s both}
+.wrow .en{font-weight:700;min-width:38%;word-break:break-word}
+.wrow .ko{flex:1;color:var(--muted)}
+.wrow .ko.blur{filter:blur(6px);cursor:pointer;transition:.2s;user-select:none}
+.wrow .ko.blur:hover{filter:blur(4px)}
+.wrow .badge{font-size:11px;font-weight:800;color:var(--bad);background:var(--badSoft);padding:2px 7px;border-radius:99px;white-space:nowrap}
+.wrow .rounds{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;max-width:40%}
+.wrow .rounds span{font-size:10px;padding:2px 6px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.search{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel2);outline:none;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 6px;text-align:center;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px;white-space:nowrap}
+td.l{text-align:left}
+.minibar{height:6px;border-radius:9px;background:var(--panel2);overflow:hidden;min-width:60px}
+.minibar i{display:block;height:100%;background:var(--ok)}
+.sess{border-radius:12px;background:var(--panel2);padding:10px 12px;margin-bottom:6px;font-size:13px}
+.sess summary{cursor:pointer;display:flex;justify-content:space-between;gap:8px;list-style:none}
+.sess summary::-webkit-details-marker{display:none}
+.sess .wl{margin-top:8px;display:flex;flex-wrap:wrap;gap:4px}
+.sess .wl span{background:var(--badSoft);color:var(--bad);border-radius:99px;padding:2px 8px;font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:24px;font-size:14px}
+.note{font-size:12px;color:var(--muted);line-height:1.6}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(30px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:12px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:50;max-width:90vw}
+#toast.show{opacity:1;transform:translateX(-50%)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:40}
+@media (max-width:620px){
+  .modes{grid-template-columns:1fr}
+  .mode{display:flex;gap:12px;align-items:center}.mode b{margin:0}
+  .days{grid-template-columns:repeat(5,1fr)}
+  nav button{padding:8px 10px}
+  .wrow{flex-wrap:wrap}.wrow .rounds{max-width:100%}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="brand"><div class="logo">550+</div><div><b>TOEIC VOCA</b><small>ETS 단기공략 550+ · Day 01–14 · 588단어</small></div></div>
+    <nav id="tabs">
+      <button data-view="home" class="on">학습</button>
+      <button data-view="words">단어장</button>
+      <button data-view="stats">기록</button>
+      <button data-view="settings">설정</button>
+    </nav>
+  </header>
+  <div id="filebar"></div>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+<canvas id="confetti"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="grad" x1="0" x2="1"><stop offset="0" stop-color="#5b5bf0"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+
+<script id="voca-data" type="application/json">[{"id":1,"day":1,"section":"LC","word":"machine","meaning":"기계"},{"id":2,"day":1,"section":"LC","word":"type","meaning":"입력하다"},{"id":3,"day":1,"section":"LC","word":"examine","meaning":"검토하다"},{"id":4,"day":1,"section":"LC","word":"hang","meaning":"걸리다, 매달리다"},{"id":5,"day":1,"section":"LC","word":"face","meaning":"향하다"},{"id":6,"day":1,"section":"LC","word":"on display","meaning":"진열 중인"},{"id":7,"day":1,"section":"LC","word":"scatter","meaning":"흐트러뜨리다"},{"id":8,"day":1,"section":"LC","word":"garage","meaning":"차고"},{"id":9,"day":1,"section":"LC","word":"drawer","meaning":"서랍"},{"id":10,"day":1,"section":"LC","word":"pour","meaning":"붓다, 따르다"},{"id":11,"day":1,"section":"LC","word":"exit","meaning":"나가다"},{"id":12,"day":1,"section":"LC","word":"bend over","meaning":"구부리다"},{"id":13,"day":1,"section":"LC","word":"safety vest","meaning":"안전 조끼"},{"id":14,"day":1,"section":"LC","word":"serve","meaning":"대접하다"},{"id":15,"day":1,"section":"LC","word":"unfold","meaning":"펼치다, 펴다"},{"id":16,"day":1,"section":"LC","word":"tie","meaning":"묶다, 매다"},{"id":17,"day":1,"section":"LC","word":"point at","meaning":"~을 가리키다"},{"id":18,"day":1,"section":"LC","word":"sign","meaning":"표지(판)"},{"id":19,"day":1,"section":"LC","word":"frame","meaning":"틀, 액자"},{"id":20,"day":1,"section":"LC","word":"wrap","meaning":"감다, 싸다, 두르다"},{"id":21,"day":1,"section":"LC","word":"hammer","meaning":"망치로 치다"},{"id":22,"day":1,"section":"RC","word":"shift","meaning":"교대 근무"},{"id":23,"day":1,"section":"RC","word":"goal","meaning":"목표"},{"id":24,"day":1,"section":"RC","word":"safety regulation","meaning":"안전 규정"},{"id":25,"day":1,"section":"RC","word":"presentation","meaning":"발표"},{"id":26,"day":1,"section":"RC","word":"regularly","meaning":"정기적으로"},{"id":27,"day":1,"section":"RC","word":"supplier","meaning":"공급업체"},{"id":28,"day":1,"section":"RC","word":"available","meaning":"이용 가능한"},{"id":29,"day":1,"section":"RC","word":"accountant","meaning":"회계사"},{"id":30,"day":1,"section":"RC","word":"competent","meaning":"유능한"},{"id":31,"day":1,"section":"RC","word":"reasonable","meaning":"합리적인"},{"id":32,"day":1,"section":"RC","word":"feedback","meaning":"피드백, 의견"},{"id":33,"day":1,"section":"RC","word":"revise","meaning":"수정하다"},{"id":34,"day":1,"section":"RC","word":"regular hours","meaning":"정규 영업 시간"},{"id":35,"day":1,"section":"RC","word":"demand","meaning":"수요"},{"id":36,"day":1,"section":"RC","word":"skilled","meaning":"숙련된"},{"id":37,"day":1,"section":"RC","word":"access","meaning":"접근, 이용"},{"id":38,"day":1,"section":"RC","word":"receipt","meaning":"영수증; 수령, 받음"},{"id":39,"day":1,"section":"RC","word":"local","meaning":"지역의, 현지의"},{"id":40,"day":1,"section":"RC","word":"banquet facility","meaning":"연회 시설"},{"id":41,"day":1,"section":"RC","word":"responsible for","meaning":"~에 책임이 있는"},{"id":42,"day":1,"section":"RC","word":"aspiring","meaning":"~을 지망하는, 장차 ~이 되려는"},{"id":43,"day":2,"section":"LC","word":"pedestrian","meaning":"보행자"},{"id":44,"day":2,"section":"LC","word":"side by side","meaning":"나란히"},{"id":45,"day":2,"section":"LC","word":"polish","meaning":"(광이 나게) 닦다"},{"id":46,"day":2,"section":"LC","word":"railing","meaning":"난간"},{"id":47,"day":2,"section":"LC","word":"bush","meaning":"덤불"},{"id":48,"day":2,"section":"LC","word":"trim","meaning":"다듬다, 잘라내다"},{"id":49,"day":2,"section":"LC","word":"lean against","meaning":"~에 기대어져 있다"},{"id":50,"day":2,"section":"LC","word":"be covered with","meaning":"~로 덮여 있다"},{"id":51,"day":2,"section":"LC","word":"lead to","meaning":"~로 이어지다"},{"id":52,"day":2,"section":"LC","word":"apron","meaning":"앞치마"},{"id":53,"day":2,"section":"LC","word":"cash register","meaning":"(매장 등의) 계산대, 금전 등록기"},{"id":54,"day":2,"section":"LC","word":"ramp","meaning":"경사로"},{"id":55,"day":2,"section":"LC","word":"banner","meaning":"현수막"},{"id":56,"day":2,"section":"LC","word":"unoccupied","meaning":"비어 있는"},{"id":57,"day":2,"section":"LC","word":"carton","meaning":"포장 상자"},{"id":58,"day":2,"section":"LC","word":"rake","meaning":"갈퀴질을 하다"},{"id":59,"day":2,"section":"LC","word":"unattended","meaning":"방치된"},{"id":60,"day":2,"section":"LC","word":"overlook","meaning":"내려다보다"},{"id":61,"day":2,"section":"LC","word":"fountain","meaning":"분수대"},{"id":62,"day":2,"section":"LC","word":"greenhouse","meaning":"온실"},{"id":63,"day":2,"section":"LC","word":"in a row","meaning":"일렬로"},{"id":64,"day":2,"section":"RC","word":"construction","meaning":"공사"},{"id":65,"day":2,"section":"RC","word":"satisfaction","meaning":"만족"},{"id":66,"day":2,"section":"RC","word":"top priority","meaning":"최우선 순위"},{"id":67,"day":2,"section":"RC","word":"reservation","meaning":"예약"},{"id":68,"day":2,"section":"RC","word":"manufacturer","meaning":"제조업체"},{"id":69,"day":2,"section":"RC","word":"supervise","meaning":"감독하다"},{"id":70,"day":2,"section":"RC","word":"evaluate","meaning":"평가하다"},{"id":71,"day":2,"section":"RC","word":"transportation","meaning":"교통, 운송"},{"id":72,"day":2,"section":"RC","word":"launch","meaning":"시작하다"},{"id":73,"day":2,"section":"RC","word":"regarding","meaning":"~에 대하여"},{"id":74,"day":2,"section":"RC","word":"job openings","meaning":"일자리 공석"},{"id":75,"day":2,"section":"RC","word":"assembly line","meaning":"조립 라인"},{"id":76,"day":2,"section":"RC","word":"warranty certificate","meaning":"품질 보증서"},{"id":77,"day":2,"section":"RC","word":"permit","meaning":"허가증"},{"id":78,"day":2,"section":"RC","word":"landscaping","meaning":"조경(업)"},{"id":79,"day":2,"section":"RC","word":"exceed","meaning":"초과하다"},{"id":80,"day":2,"section":"RC","word":"response","meaning":"답장, 대응"},{"id":81,"day":2,"section":"RC","word":"initiative","meaning":"계획, 주도권, 진취성"},{"id":82,"day":2,"section":"RC","word":"maintenance","meaning":"유지 보수"},{"id":83,"day":2,"section":"RC","word":"human resource","meaning":"인사, 인력"},{"id":84,"day":2,"section":"RC","word":"improvement","meaning":"개선, 향상"},{"id":85,"day":3,"section":"LC","word":"coworker","meaning":"동료"},{"id":86,"day":3,"section":"LC","word":"keynote speaker","meaning":"기조 연설자"},{"id":87,"day":3,"section":"LC","word":"personnel department","meaning":"인사부"},{"id":88,"day":3,"section":"LC","word":"technical support","meaning":"기술지원"},{"id":89,"day":3,"section":"LC","word":"headquarters","meaning":"본사"},{"id":90,"day":3,"section":"LC","word":"catering company","meaning":"출장 요리[케이터링] 업체"},{"id":91,"day":3,"section":"LC","word":"trade show","meaning":"무역박람회"},{"id":92,"day":3,"section":"LC","word":"rental contract","meaning":"임대 계약서"},{"id":93,"day":3,"section":"LC","word":"suggest","meaning":"제안하다"},{"id":94,"day":3,"section":"LC","word":"call for","meaning":"~을 부르다, ~을 요청하다"},{"id":95,"day":3,"section":"LC","word":"luncheon","meaning":"오찬"},{"id":96,"day":3,"section":"LC","word":"cafeteria","meaning":"구내식당"},{"id":97,"day":3,"section":"LC","word":"exhibit","meaning":"전시회"},{"id":98,"day":3,"section":"LC","word":"proposal","meaning":"제안"},{"id":99,"day":3,"section":"LC","word":"hire","meaning":"고용하다"},{"id":100,"day":3,"section":"LC","word":"standard","meaning":"기준"},{"id":101,"day":3,"section":"LC","word":"open to the public","meaning":"일반인에게 개방한"},{"id":102,"day":3,"section":"LC","word":"lecture","meaning":"강연"},{"id":103,"day":3,"section":"LC","word":"charter","meaning":"전세 내다"},{"id":104,"day":3,"section":"LC","word":"notify","meaning":"알리다, 통보하다"},{"id":105,"day":3,"section":"LC","word":"keep track of","meaning":"~을 파악하다,~을 추적하다"},{"id":106,"day":3,"section":"RC","word":"efficient","meaning":"효율적인"},{"id":107,"day":3,"section":"RC","word":"positive","meaning":"긍정적인"},{"id":108,"day":3,"section":"RC","word":"application","meaning":"지원(서), 응용 프로그램"},{"id":109,"day":3,"section":"RC","word":"process","meaning":"절차, 과정"},{"id":110,"day":3,"section":"RC","word":"complete","meaning":"완료된, 완성시키다"},{"id":111,"day":3,"section":"RC","word":"suitable","meaning":"적합한"},{"id":112,"day":3,"section":"RC","word":"eligible","meaning":"자격이 있는"},{"id":113,"day":3,"section":"RC","word":"donate","meaning":"기부하다"},{"id":114,"day":3,"section":"RC","word":"charity","meaning":"자선 단체"},{"id":115,"day":3,"section":"RC","word":"party","meaning":"계약 당사자"},{"id":116,"day":3,"section":"RC","word":"impressive","meaning":"인상적인"},{"id":117,"day":3,"section":"RC","word":"informed","meaning":"잘 아는"},{"id":118,"day":3,"section":"RC","word":"quarter","meaning":"분기"},{"id":119,"day":3,"section":"RC","word":"attempt","meaning":"시도"},{"id":120,"day":3,"section":"RC","word":"interest","meaning":"관심, 흥미"},{"id":121,"day":3,"section":"RC","word":"appliance","meaning":"가전제품"},{"id":122,"day":3,"section":"RC","word":"attraction","meaning":"명소"},{"id":123,"day":3,"section":"RC","word":"on time","meaning":"제시간에, 정시에"},{"id":124,"day":3,"section":"RC","word":"currently","meaning":"현재"},{"id":125,"day":3,"section":"RC","word":"recently","meaning":"최근에"},{"id":126,"day":3,"section":"RC","word":"public hearing","meaning":"공청회"},{"id":127,"day":4,"section":"LC","word":"later today","meaning":"이따가"},{"id":128,"day":4,"section":"LC","word":"whenever","meaning":"언제든지"},{"id":129,"day":4,"section":"LC","word":"budget","meaning":"예산"},{"id":130,"day":4,"section":"LC","word":"travel request","meaning":"출장 요청서"},{"id":131,"day":4,"section":"LC","word":"upstairs","meaning":"위층"},{"id":132,"day":4,"section":"LC","word":"out of order","meaning":"고장 난"},{"id":133,"day":4,"section":"LC","word":"client","meaning":"고객"},{"id":134,"day":4,"section":"LC","word":"level","meaning":"(건물 등의) 층"},{"id":135,"day":4,"section":"LC","word":"community center","meaning":"(지역) 주민 센터"},{"id":136,"day":4,"section":"LC","word":"wing","meaning":"부속 건물"},{"id":137,"day":4,"section":"LC","word":"crate","meaning":"(대형 운송용) 나무 상자"},{"id":138,"day":4,"section":"LC","word":"activate","meaning":"활성화하다"},{"id":139,"day":4,"section":"LC","word":"a variety of","meaning":"다양한"},{"id":140,"day":4,"section":"LC","word":"greet","meaning":"맞이하다"},{"id":141,"day":4,"section":"LC","word":"organic","meaning":"유기농의"},{"id":142,"day":4,"section":"LC","word":"at the latest","meaning":"늦어도"},{"id":143,"day":4,"section":"LC","word":"press release","meaning":"보도 자료"},{"id":144,"day":4,"section":"LC","word":"feel better","meaning":"(기분이나 몸이) 좋아지다"},{"id":145,"day":4,"section":"LC","word":"sign up for","meaning":"~에 등록하다, ~을 신청하다"},{"id":146,"day":4,"section":"LC","word":"networking","meaning":"인적 교류, 인맥 형성"},{"id":147,"day":4,"section":"LC","word":"convenient","meaning":"편리한"},{"id":148,"day":4,"section":"RC","word":"direct","meaning":"전달하다"},{"id":149,"day":4,"section":"RC","word":"exist","meaning":"존재하다"},{"id":150,"day":4,"section":"RC","word":"expire","meaning":"만료되다"},{"id":151,"day":4,"section":"RC","word":"proceed","meaning":"진행하다"},{"id":152,"day":4,"section":"RC","word":"deal with","meaning":"~을 다루다"},{"id":153,"day":4,"section":"RC","word":"refer to","meaning":"~을 참고하다"},{"id":154,"day":4,"section":"RC","word":"rely on","meaning":"~에 의지하다"},{"id":155,"day":4,"section":"RC","word":"in a timely manner","meaning":"적시에"},{"id":156,"day":4,"section":"RC","word":"valid","meaning":"유효한"},{"id":157,"day":4,"section":"RC","word":"confidential","meaning":"기밀의"},{"id":158,"day":4,"section":"RC","word":"replace","meaning":"교체하다"},{"id":159,"day":4,"section":"RC","word":"operate","meaning":"운영하다, 가동하다"},{"id":160,"day":4,"section":"RC","word":"organize","meaning":"준비하다, 정리하다"},{"id":161,"day":4,"section":"RC","word":"submit","meaning":"제출하다"},{"id":162,"day":4,"section":"RC","word":"inform","meaning":"알리다, 통지하다"},{"id":163,"day":4,"section":"RC","word":"assume","meaning":"맡다, 추정하다"},{"id":164,"day":4,"section":"RC","word":"finalize","meaning":"마무리짓다"},{"id":165,"day":4,"section":"RC","word":"resource","meaning":"자원"},{"id":166,"day":4,"section":"RC","word":"standard","meaning":"표준의, 일반의"},{"id":167,"day":4,"section":"RC","word":"confused","meaning":"혼란스러워하는"},{"id":168,"day":4,"section":"RC","word":"appropriate","meaning":"해당하는, 적절한"},{"id":169,"day":5,"section":"LC","word":"broken","meaning":"고장 난"},{"id":170,"day":5,"section":"LC","word":"conflict","meaning":"혼란, 갈등"},{"id":171,"day":5,"section":"LC","word":"renovation","meaning":"수리, 보수"},{"id":172,"day":5,"section":"LC","word":"review","meaning":"검토, 검토하다"},{"id":173,"day":5,"section":"LC","word":"deadline","meaning":"마감일, 마감 기한"},{"id":174,"day":5,"section":"LC","word":"urgent","meaning":"급한"},{"id":175,"day":5,"section":"LC","word":"worth","meaning":"~의 가치가 있는"},{"id":176,"day":5,"section":"LC","word":"chronological","meaning":"연대순의"},{"id":177,"day":5,"section":"LC","word":"private","meaning":"사적인"},{"id":178,"day":5,"section":"LC","word":"get to","meaning":"~에 도착하다"},{"id":179,"day":5,"section":"LC","word":"furniture","meaning":"가구"},{"id":180,"day":5,"section":"LC","word":"armchair","meaning":"안락의자"},{"id":181,"day":5,"section":"LC","word":"order","meaning":"주문하다"},{"id":182,"day":5,"section":"LC","word":"instead of","meaning":"~ 대신, ~이 아니라"},{"id":183,"day":5,"section":"LC","word":"set","meaning":"놓다, 설정하다"},{"id":184,"day":5,"section":"LC","word":"carry","meaning":"(가게에서 물건을) 취급하다"},{"id":185,"day":5,"section":"LC","word":"have trouble -ing","meaning":"~하는 데 문제를 겪다"},{"id":186,"day":5,"section":"LC","word":"create","meaning":"만들어 내다"},{"id":187,"day":5,"section":"LC","word":"turn up","meaning":"소리를 크게 하다"},{"id":188,"day":5,"section":"LC","word":"dim","meaning":"흐릿한, 어둑한"},{"id":189,"day":5,"section":"LC","word":"manual","meaning":"설명서"},{"id":190,"day":5,"section":"RC","word":"usually","meaning":"보통"},{"id":191,"day":5,"section":"RC","word":"frequently","meaning":"자주, 빈번하게"},{"id":192,"day":5,"section":"RC","word":"generally","meaning":"일반적으로"},{"id":193,"day":5,"section":"RC","word":"at the moment","meaning":"지금"},{"id":194,"day":5,"section":"RC","word":"previously","meaning":"이전에"},{"id":195,"day":5,"section":"RC","word":"shortly","meaning":"곧"},{"id":196,"day":5,"section":"RC","word":"as of","meaning":"~부터"},{"id":197,"day":5,"section":"RC","word":"commute","meaning":"통근하다"},{"id":198,"day":5,"section":"RC","word":"city council","meaning":"시 의회"},{"id":199,"day":5,"section":"RC","word":"presently","meaning":"현재"},{"id":200,"day":5,"section":"RC","word":"expand","meaning":"확장하다"},{"id":201,"day":5,"section":"RC","word":"operations","meaning":"업무, 사업 운영"},{"id":202,"day":5,"section":"RC","word":"go through","meaning":"~을 겪다"},{"id":203,"day":5,"section":"RC","word":"establish","meaning":"설립하다"},{"id":204,"day":5,"section":"RC","word":"growth","meaning":"성장"},{"id":205,"day":5,"section":"RC","word":"bill","meaning":"청구서"},{"id":206,"day":5,"section":"RC","word":"delivery","meaning":"배송, 배달"},{"id":207,"day":5,"section":"RC","word":"recommend","meaning":"추천하다"},{"id":208,"day":5,"section":"RC","word":"approve","meaning":"승인하다"},{"id":209,"day":5,"section":"RC","word":"award","meaning":"수여하다"},{"id":210,"day":5,"section":"RC","word":"implement","meaning":"시행하다"},{"id":211,"day":6,"section":"LC","word":"postpone","meaning":"연기하다, 미루다"},{"id":212,"day":6,"section":"LC","word":"investment","meaning":"투자"},{"id":213,"day":6,"section":"LC","word":"strategy","meaning":"전략"},{"id":214,"day":6,"section":"LC","word":"definitely","meaning":"분명"},{"id":215,"day":6,"section":"LC","word":"recycle","meaning":"재활용하다"},{"id":216,"day":6,"section":"LC","word":"branch","meaning":"지점, 지사"},{"id":217,"day":6,"section":"LC","word":"prepare","meaning":"준비하다"},{"id":218,"day":6,"section":"LC","word":"ask for","meaning":"~을 요청하다, 주문하다"},{"id":219,"day":6,"section":"LC","word":"would like to","meaning":"~하고 싶다"},{"id":220,"day":6,"section":"LC","word":"credit","meaning":"학점, 신용 (거래)"},{"id":221,"day":6,"section":"LC","word":"graduate","meaning":"졸업하다"},{"id":222,"day":6,"section":"LC","word":"near","meaning":"~ 근처에"},{"id":223,"day":6,"section":"LC","word":"across","meaning":"~ 건너편에, ~을 가로질러"},{"id":224,"day":6,"section":"LC","word":"gym","meaning":"체육관, 헬스클럽"},{"id":225,"day":6,"section":"LC","word":"trash","meaning":"쓰레기"},{"id":226,"day":6,"section":"LC","word":"collect","meaning":"모으다"},{"id":227,"day":6,"section":"LC","word":"participant","meaning":"참가자"},{"id":228,"day":6,"section":"LC","word":"set up","meaning":"설치하다, 설정하다, 마련하다"},{"id":229,"day":6,"section":"LC","word":"play","meaning":"연극"},{"id":230,"day":6,"section":"LC","word":"expedited shipping","meaning":"특급[신속] 배송"},{"id":231,"day":6,"section":"LC","word":"carpenter","meaning":"목수"},{"id":232,"day":6,"section":"RC","word":"essential","meaning":"필수적인"},{"id":233,"day":6,"section":"RC","word":"relationship","meaning":"관계"},{"id":234,"day":6,"section":"RC","word":"honor","meaning":"기리다"},{"id":235,"day":6,"section":"RC","word":"reimburse","meaning":"상환하다, 변제하다"},{"id":236,"day":6,"section":"RC","word":"congestion","meaning":"혼잡"},{"id":237,"day":6,"section":"RC","word":"encourage","meaning":"독려하다"},{"id":238,"day":6,"section":"RC","word":"sales associate","meaning":"영업 사원"},{"id":239,"day":6,"section":"RC","word":"laboratory","meaning":"실험실"},{"id":240,"day":6,"section":"RC","word":"patron","meaning":"고객"},{"id":241,"day":6,"section":"RC","word":"diverse","meaning":"다양한"},{"id":242,"day":6,"section":"RC","word":"amount","meaning":"양"},{"id":243,"day":6,"section":"RC","word":"lower","meaning":"낮추다"},{"id":244,"day":6,"section":"RC","word":"rising","meaning":"오르는, 증가하는"},{"id":245,"day":6,"section":"RC","word":"secure","meaning":"안전한"},{"id":246,"day":6,"section":"RC","word":"accomplishment","meaning":"업적, 공적"},{"id":247,"day":6,"section":"RC","word":"distinguished","meaning":"우수한, 유명한"},{"id":248,"day":6,"section":"RC","word":"retire","meaning":"은퇴하다"},{"id":249,"day":6,"section":"RC","word":"probable","meaning":"유망한"},{"id":250,"day":6,"section":"RC","word":"comply with","meaning":"~을 준수하다"},{"id":251,"day":6,"section":"RC","word":"include","meaning":"포함하다"},{"id":252,"day":6,"section":"RC","word":"circulation","meaning":"유통, 배포"},{"id":253,"day":7,"section":"LC","word":"mailroom","meaning":"우편실"},{"id":254,"day":7,"section":"LC","word":"supply room","meaning":"비품실"},{"id":255,"day":7,"section":"LC","word":"protective glasses","meaning":"보호 안경"},{"id":256,"day":7,"section":"LC","word":"item list","meaning":"물품 명세서"},{"id":257,"day":7,"section":"LC","word":"under warranty","meaning":"보증 기간인"},{"id":258,"day":7,"section":"LC","word":"videoconference","meaning":"화상 회의"},{"id":259,"day":7,"section":"LC","word":"candidate","meaning":"지원자, 후보자"},{"id":260,"day":7,"section":"LC","word":"out of town","meaning":"시내를 벗어난"},{"id":261,"day":7,"section":"LC","word":"arrange","meaning":"마련하다, 처리하다"},{"id":262,"day":7,"section":"LC","word":"ship","meaning":"출하하다, 운송하다"},{"id":263,"day":7,"section":"LC","word":"rather","meaning":"약간, 상당히"},{"id":264,"day":7,"section":"LC","word":"tight","meaning":"(옷이 몸에) 꽉 끼는"},{"id":265,"day":7,"section":"LC","word":"fair","meaning":"공정한, 타당한"},{"id":266,"day":7,"section":"LC","word":"run out","meaning":"다 떨어지다"},{"id":267,"day":7,"section":"LC","word":"post","meaning":"게시하다"},{"id":268,"day":7,"section":"LC","word":"bulletin board","meaning":"게시판"},{"id":269,"day":7,"section":"LC","word":"belong to","meaning":"~에 속하다"},{"id":270,"day":7,"section":"LC","word":"coordinator","meaning":"진행 담당자"},{"id":271,"day":7,"section":"LC","word":"remodel","meaning":"개조하다, 새단장하다"},{"id":272,"day":7,"section":"LC","word":"be supposed to","meaning":"~하기로 되어 있다,~라고 한다"},{"id":273,"day":7,"section":"LC","word":"inspector","meaning":"조사관"},{"id":274,"day":7,"section":"RC","word":"growing","meaning":"증가하는"},{"id":275,"day":7,"section":"RC","word":"leading supplier","meaning":"선도적인 공급업체"},{"id":276,"day":7,"section":"RC","word":"existing","meaning":"기존의"},{"id":277,"day":7,"section":"RC","word":"adjust","meaning":"조절하다"},{"id":278,"day":7,"section":"RC","word":"rapidly","meaning":"빠르게, 급격히"},{"id":279,"day":7,"section":"RC","word":"lasting impression","meaning":"지속되는 인상"},{"id":280,"day":7,"section":"RC","word":"promising","meaning":"유망한"},{"id":281,"day":7,"section":"RC","word":"remaining inventory","meaning":"남아 있는 재고"},{"id":282,"day":7,"section":"RC","word":"detailed","meaning":"자세한"},{"id":283,"day":7,"section":"RC","word":"desired","meaning":"바라던"},{"id":284,"day":7,"section":"RC","word":"proposed initiative","meaning":"제안된 계획안"},{"id":285,"day":7,"section":"RC","word":"qualified","meaning":"자격을 갖춘"},{"id":286,"day":7,"section":"RC","word":"affect","meaning":"영향을 미치다"},{"id":287,"day":7,"section":"RC","word":"embarrassed","meaning":"난처한"},{"id":288,"day":7,"section":"RC","word":"interesting","meaning":"흥미롭게 하는"},{"id":289,"day":7,"section":"RC","word":"spacious","meaning":"널찍한"},{"id":290,"day":7,"section":"RC","word":"profitability","meaning":"수익성"},{"id":291,"day":7,"section":"RC","word":"adjacent to the city","meaning":"도시에 인접한"},{"id":292,"day":7,"section":"RC","word":"regionally","meaning":"국지적으로, 지방으로"},{"id":293,"day":7,"section":"RC","word":"section","meaning":"부분"},{"id":294,"day":7,"section":"RC","word":"industrial","meaning":"산업의, 공업의"},{"id":295,"day":8,"section":"LC","word":"training","meaning":"교육, 훈련"},{"id":296,"day":8,"section":"LC","word":"company directory","meaning":"회사 명부"},{"id":297,"day":8,"section":"LC","word":"route","meaning":"길, 경로"},{"id":298,"day":8,"section":"LC","word":"technician","meaning":"기술자, 기술 전문가"},{"id":299,"day":8,"section":"LC","word":"blender","meaning":"믹서기"},{"id":300,"day":8,"section":"LC","word":"performance","meaning":"공연"},{"id":301,"day":8,"section":"LC","word":"coat","meaning":"칠, 겹"},{"id":302,"day":8,"section":"LC","word":"translate","meaning":"번역하다"},{"id":303,"day":8,"section":"LC","word":"look into","meaning":"~을 조사하다"},{"id":304,"day":8,"section":"LC","word":"sign-in sheet","meaning":"출석부, 출석 확인용 명부"},{"id":305,"day":8,"section":"LC","word":"shut down","meaning":"문을 닫다, 폐쇄하다"},{"id":306,"day":8,"section":"LC","word":"factory","meaning":"공장"},{"id":307,"day":8,"section":"LC","word":"latest","meaning":"가장 최근의"},{"id":308,"day":8,"section":"LC","word":"be scheduled to","meaning":"~할 예정이다"},{"id":309,"day":8,"section":"LC","word":"meal","meaning":"식사"},{"id":310,"day":8,"section":"LC","word":"deal","meaning":"거래"},{"id":311,"day":8,"section":"LC","word":"prescription","meaning":"처방전, 처방된 약"},{"id":312,"day":8,"section":"LC","word":"work well","meaning":"효과가 있다"},{"id":313,"day":8,"section":"LC","word":"plan","meaning":"계획, 약정, 요금제"},{"id":314,"day":8,"section":"LC","word":"location","meaning":"장소, 위치"},{"id":315,"day":8,"section":"LC","word":"promotion","meaning":"홍보, 승진, 진급"},{"id":316,"day":8,"section":"RC","word":"in person","meaning":"직접, 대면으로"},{"id":317,"day":8,"section":"RC","word":"at all times","meaning":"항상"},{"id":318,"day":8,"section":"RC","word":"prior to","meaning":"~ 전에"},{"id":319,"day":8,"section":"RC","word":"throughout the year","meaning":"일 년 내내"},{"id":320,"day":8,"section":"RC","word":"negotiation","meaning":"협상"},{"id":321,"day":8,"section":"RC","word":"behind schedule","meaning":"예정보다 늦게"},{"id":322,"day":8,"section":"RC","word":"take place","meaning":"열리다"},{"id":323,"day":8,"section":"RC","word":"with ease","meaning":"쉽게"},{"id":324,"day":8,"section":"RC","word":"step down","meaning":"사직하다"},{"id":325,"day":8,"section":"RC","word":"advance notice","meaning":"사전 공지"},{"id":326,"day":8,"section":"RC","word":"according to","meaning":"~에 따르면"},{"id":327,"day":8,"section":"RC","word":"across from","meaning":"~의 맞은편에"},{"id":328,"day":8,"section":"RC","word":"considering","meaning":"~을 고려하면"},{"id":329,"day":8,"section":"RC","word":"issue","meaning":"문제, 사안"},{"id":330,"day":8,"section":"RC","word":"evaluation","meaning":"평가"},{"id":331,"day":8,"section":"RC","word":"effort","meaning":"노력"},{"id":332,"day":8,"section":"RC","word":"quality","meaning":"품질"},{"id":333,"day":8,"section":"RC","word":"pharmacy","meaning":"약국"},{"id":334,"day":8,"section":"RC","word":"merchandise","meaning":"상품, 물품"},{"id":335,"day":8,"section":"RC","word":"remote","meaning":"먼, 외딴"},{"id":336,"day":8,"section":"RC","word":"extensive","meaning":"광범위한"},{"id":337,"day":9,"section":"LC","word":"assemble","meaning":"정리하다, 조립하다"},{"id":338,"day":9,"section":"LC","word":"overview","meaning":"개요"},{"id":339,"day":9,"section":"LC","word":"survey","meaning":"설문 조사"},{"id":340,"day":9,"section":"LC","word":"elect","meaning":"뽑다, 선출하다"},{"id":341,"day":9,"section":"LC","word":"jewelry","meaning":"보석류"},{"id":342,"day":9,"section":"LC","word":"competition","meaning":"경쟁"},{"id":343,"day":9,"section":"LC","word":"good fit","meaning":"적임자"},{"id":344,"day":9,"section":"LC","word":"short -staffed","meaning":"일손이 부족한"},{"id":345,"day":9,"section":"LC","word":"agenda","meaning":"안건"},{"id":346,"day":9,"section":"LC","word":"come up with","meaning":"~을 생각해 내다"},{"id":347,"day":9,"section":"LC","word":"press conference","meaning":"기자 회견"},{"id":348,"day":9,"section":"LC","word":"reschedule","meaning":"일정을 바꾸다"},{"id":349,"day":9,"section":"LC","word":"estimate","meaning":"견적서, 추정치"},{"id":350,"day":9,"section":"LC","word":"vendor","meaning":"상인, 거래처"},{"id":351,"day":9,"section":"LC","word":"demonstrate","meaning":"시연하다"},{"id":352,"day":9,"section":"LC","word":"gift certificate","meaning":"상품권"},{"id":353,"day":9,"section":"LC","word":"decline","meaning":"하락하다"},{"id":354,"day":9,"section":"LC","word":"expired","meaning":"만료된"},{"id":355,"day":9,"section":"LC","word":"representative","meaning":"직원, 대표자"},{"id":356,"day":9,"section":"LC","word":"applicable","meaning":"해당되는"},{"id":357,"day":9,"section":"LC","word":"broadcasting","meaning":"방송"},{"id":358,"day":9,"section":"RC","word":"steady","meaning":"꾸준한"},{"id":359,"day":9,"section":"RC","word":"relaxing","meaning":"편안한"},{"id":360,"day":9,"section":"RC","word":"elegant","meaning":"우아한"},{"id":361,"day":9,"section":"RC","word":"secretary","meaning":"비서"},{"id":362,"day":9,"section":"RC","word":"stop by","meaning":"들르다"},{"id":363,"day":9,"section":"RC","word":"harmful","meaning":"유해한"},{"id":364,"day":9,"section":"RC","word":"environment","meaning":"환경"},{"id":365,"day":9,"section":"RC","word":"indicate","meaning":"나타내다"},{"id":366,"day":9,"section":"RC","word":"depend on","meaning":"~에 달려 있다"},{"id":367,"day":9,"section":"RC","word":"savings account","meaning":"저축 예금"},{"id":368,"day":9,"section":"RC","word":"figure","meaning":"수치"},{"id":369,"day":9,"section":"RC","word":"inspiring","meaning":"고무적인"},{"id":370,"day":9,"section":"RC","word":"out of stock","meaning":"재고가 없는"},{"id":371,"day":9,"section":"RC","word":"attendance","meaning":"참석자 수; 출석"},{"id":372,"day":9,"section":"RC","word":"automatically","meaning":"자동으로"},{"id":373,"day":9,"section":"RC","word":"author","meaning":"저자"},{"id":374,"day":9,"section":"RC","word":"turn in","meaning":"제출하다"},{"id":375,"day":9,"section":"RC","word":"undergo","meaning":"받다, 겪다"},{"id":376,"day":9,"section":"RC","word":"typically","meaning":"보통, 일반적으로"},{"id":377,"day":9,"section":"RC","word":"guarantee","meaning":"보장하다"},{"id":378,"day":9,"section":"RC","word":"requirement","meaning":"요건, 필수 조건"},{"id":379,"day":10,"section":"LC","word":"delay","meaning":"지연"},{"id":380,"day":10,"section":"LC","word":"incorrect","meaning":"부정확한"},{"id":381,"day":10,"section":"LC","word":"loan","meaning":"대출"},{"id":382,"day":10,"section":"LC","word":"significant","meaning":"상당한, 많은"},{"id":383,"day":10,"section":"LC","word":"equipment","meaning":"장비"},{"id":384,"day":10,"section":"LC","word":"invoice","meaning":"거래 명세서"},{"id":385,"day":10,"section":"LC","word":"voucher","meaning":"쿠폰, 상품권"},{"id":386,"day":10,"section":"LC","word":"refund","meaning":"환불(액)"},{"id":387,"day":10,"section":"LC","word":"policy","meaning":"정책, 방침"},{"id":388,"day":10,"section":"LC","word":"properly","meaning":"제대로"},{"id":389,"day":10,"section":"LC","word":"document","meaning":"서류, 문서"},{"id":390,"day":10,"section":"LC","word":"notification","meaning":"통보, 알림"},{"id":391,"day":10,"section":"LC","word":"assistant","meaning":"조수, 비서"},{"id":392,"day":10,"section":"LC","word":"venue","meaning":"장소"},{"id":393,"day":10,"section":"LC","word":"company outing","meaning":"회사 야유회"},{"id":394,"day":10,"section":"LC","word":"itinerary","meaning":"일정(표)"},{"id":395,"day":10,"section":"LC","word":"accommodations","meaning":"숙박 시설, 숙소"},{"id":396,"day":10,"section":"LC","word":"weather forecast","meaning":"일기 예보"},{"id":397,"day":10,"section":"LC","word":"accounting","meaning":"회계[경리](부)"},{"id":398,"day":10,"section":"LC","word":"crack","meaning":"깨지다, 금이 가다"},{"id":399,"day":10,"section":"LC","word":"shortage","meaning":"부족"},{"id":400,"day":10,"section":"RC","word":"afterwards","meaning":"나중에, 그 뒤에"},{"id":401,"day":10,"section":"RC","word":"register","meaning":"등록하다"},{"id":402,"day":10,"section":"RC","word":"refreshments","meaning":"다과"},{"id":403,"day":10,"section":"RC","word":"retreat","meaning":"휴양"},{"id":404,"day":10,"section":"RC","word":"well -known","meaning":"유명한"},{"id":405,"day":10,"section":"RC","word":"name","meaning":"이름, 이름을 말하다"},{"id":406,"day":10,"section":"RC","word":"influence","meaning":"영향을 미치다"},{"id":407,"day":10,"section":"RC","word":"enrollment","meaning":"등록"},{"id":408,"day":10,"section":"RC","word":"occur","meaning":"발생하다"},{"id":409,"day":10,"section":"RC","word":"scenery","meaning":"경치, 풍경"},{"id":410,"day":10,"section":"RC","word":"be aligned with","meaning":"~와 부합되다, ~와 일치하다"},{"id":411,"day":10,"section":"RC","word":"address","meaning":"주소, 다루다, 처리하다"},{"id":412,"day":10,"section":"RC","word":"an array of","meaning":"다양한"},{"id":413,"day":10,"section":"RC","word":"approximately","meaning":"거의, 대략"},{"id":414,"day":10,"section":"RC","word":"out of service","meaning":"고장 난"},{"id":415,"day":10,"section":"RC","word":"interrupt","meaning":"중단하다"},{"id":416,"day":10,"section":"RC","word":"architect","meaning":"건축가"},{"id":417,"day":10,"section":"RC","word":"outstanding","meaning":"뛰어난, 훌륭한"},{"id":418,"day":10,"section":"RC","word":"executive","meaning":"임원"},{"id":419,"day":10,"section":"RC","word":"recognized","meaning":"인정된"},{"id":420,"day":10,"section":"RC","word":"enclosed","meaning":"동봉된"},{"id":421,"day":11,"section":"LC","word":"aisle","meaning":"통로"},{"id":422,"day":11,"section":"LC","word":"screening","meaning":"상영"},{"id":423,"day":11,"section":"LC","word":"showcase","meaning":"진열하다, 소개하다"},{"id":424,"day":11,"section":"LC","word":"library","meaning":"도서관"},{"id":425,"day":11,"section":"LC","word":"sculpture","meaning":"조각(상)"},{"id":426,"day":11,"section":"LC","word":"real estate","meaning":"부동산"},{"id":427,"day":11,"section":"LC","word":"property","meaning":"건물, 재산"},{"id":428,"day":11,"section":"LC","word":"tenant","meaning":"세입자, 임차인"},{"id":429,"day":11,"section":"LC","word":"temporarily","meaning":"임시로"},{"id":430,"day":11,"section":"LC","word":"public transportation","meaning":"대중교통"},{"id":431,"day":11,"section":"LC","word":"scheduling conflict","meaning":"일정 겹침"},{"id":432,"day":11,"section":"LC","word":"critic","meaning":"평론가"},{"id":433,"day":11,"section":"LC","word":"waive a fee","meaning":"수수료를 면제하다"},{"id":434,"day":11,"section":"LC","word":"destination","meaning":"목적지"},{"id":435,"day":11,"section":"LC","word":"rate","meaning":"가격, 요금"},{"id":436,"day":11,"section":"LC","word":"extend","meaning":"연장하다, 늘리다"},{"id":437,"day":11,"section":"LC","word":"sightseeing","meaning":"관광"},{"id":438,"day":11,"section":"LC","word":"fully booked","meaning":"예약이 꽉 찬"},{"id":439,"day":11,"section":"LC","word":"bakery","meaning":"제과점"},{"id":440,"day":11,"section":"LC","word":"device","meaning":"기기, 장비"},{"id":441,"day":11,"section":"LC","word":"travel agency","meaning":"여행사"},{"id":442,"day":11,"section":"RC","word":"temperature","meaning":"온도"},{"id":443,"day":11,"section":"RC","word":"content","meaning":"내용물"},{"id":444,"day":11,"section":"RC","word":"preserve","meaning":"보존하다"},{"id":445,"day":11,"section":"RC","word":"audit","meaning":"회계 감사"},{"id":446,"day":11,"section":"RC","word":"internal","meaning":"내부의"},{"id":447,"day":11,"section":"RC","word":"biologist","meaning":"생물학자"},{"id":448,"day":11,"section":"RC","word":"comparably","meaning":"동등하게"},{"id":449,"day":11,"section":"RC","word":"decision","meaning":"결정"},{"id":450,"day":11,"section":"RC","word":"skillfully","meaning":"솜씨 있게"},{"id":451,"day":11,"section":"RC","word":"quite","meaning":"꽤"},{"id":452,"day":11,"section":"RC","word":"informative","meaning":"유익한"},{"id":453,"day":11,"section":"RC","word":"automated","meaning":"자동화된"},{"id":454,"day":11,"section":"RC","word":"cautiously","meaning":"조심스럽게, 주의해서"},{"id":455,"day":11,"section":"RC","word":"largely","meaning":"주로, 대체로"},{"id":456,"day":11,"section":"RC","word":"eventually","meaning":"결국, 마침내"},{"id":457,"day":11,"section":"RC","word":"accurate","meaning":"정확한"},{"id":458,"day":11,"section":"RC","word":"insurance","meaning":"보험"},{"id":459,"day":11,"section":"RC","word":"assure","meaning":"보장하다, 확인하다"},{"id":460,"day":11,"section":"RC","word":"earnings","meaning":"소득, 수익"},{"id":461,"day":11,"section":"RC","word":"strive to","meaning":"~하려고 노력하다"},{"id":462,"day":11,"section":"RC","word":"expert","meaning":"전문가"},{"id":463,"day":12,"section":"LC","word":"identification","meaning":"신분증, 신분 확인"},{"id":464,"day":12,"section":"LC","word":"driver ’s license","meaning":"운전면허증"},{"id":465,"day":12,"section":"LC","word":"recurring","meaning":"되풀이하여 발생하는"},{"id":466,"day":12,"section":"LC","word":"paycheck","meaning":"급여"},{"id":467,"day":12,"section":"LC","word":"payroll office","meaning":"경리과"},{"id":468,"day":12,"section":"LC","word":"go over","meaning":"점검하다, 검토하다"},{"id":469,"day":12,"section":"LC","word":"corporate","meaning":"기업의, 법인의"},{"id":470,"day":12,"section":"LC","word":"inquiry","meaning":"문의"},{"id":471,"day":12,"section":"LC","word":"complain about","meaning":"~에 대해 불만을 제기하다"},{"id":472,"day":12,"section":"LC","word":"regular business hours","meaning":"정규 영업 시간"},{"id":473,"day":12,"section":"LC","word":"additional","meaning":"추가적인"},{"id":474,"day":12,"section":"LC","word":"assistance","meaning":"도움, 지원"},{"id":475,"day":12,"section":"LC","word":"compensation","meaning":"보상"},{"id":476,"day":12,"section":"LC","word":"outage","meaning":"작동 중단, 정전"},{"id":477,"day":12,"section":"LC","word":"malfunction","meaning":"오작동, 오작동하다"},{"id":478,"day":12,"section":"LC","word":"innovation","meaning":"혁신"},{"id":479,"day":12,"section":"LC","word":"instruction","meaning":"지시, 설명"},{"id":480,"day":12,"section":"LC","word":"maintain","meaning":"유지하다, 관리하다"},{"id":481,"day":12,"section":"LC","word":"limited","meaning":"한정된, 제한된"},{"id":482,"day":12,"section":"LC","word":"specialize in","meaning":"~을 전문으로 하다"},{"id":483,"day":12,"section":"LC","word":"legal","meaning":"법적인, 법률의"},{"id":484,"day":12,"section":"RC","word":"purpose","meaning":"목적"},{"id":485,"day":12,"section":"RC","word":"possess","meaning":"가지다, 소유하다"},{"id":486,"day":12,"section":"RC","word":"advertisement","meaning":"광고"},{"id":487,"day":12,"section":"RC","word":"achieve","meaning":"달성하다"},{"id":488,"day":12,"section":"RC","word":"take advantage of","meaning":"~을 이용하다"},{"id":489,"day":12,"section":"RC","word":"stationary","meaning":"고정식의"},{"id":490,"day":12,"section":"RC","word":"capable","meaning":"유능한"},{"id":491,"day":12,"section":"RC","word":"contribution","meaning":"기여, 공헌"},{"id":492,"day":12,"section":"RC","word":"discount","meaning":"할인"},{"id":493,"day":12,"section":"RC","word":"complimentary","meaning":"무료의"},{"id":494,"day":12,"section":"RC","word":"permission","meaning":"허락"},{"id":495,"day":12,"section":"RC","word":"install","meaning":"설치하다"},{"id":496,"day":12,"section":"RC","word":"surge","meaning":"급증, 급등"},{"id":497,"day":12,"section":"RC","word":"sensitive","meaning":"민감한"},{"id":498,"day":12,"section":"RC","word":"receptionist","meaning":"접수원"},{"id":499,"day":12,"section":"RC","word":"former","meaning":"이전의"},{"id":500,"day":12,"section":"RC","word":"be eager to","meaning":"~하기를 간절히 원하다"},{"id":501,"day":12,"section":"RC","word":"individual","meaning":"개별적인, 개인의"},{"id":502,"day":12,"section":"RC","word":"respond to","meaning":"~에 답장하다, ~에 대응하다"},{"id":503,"day":12,"section":"RC","word":"prevent","meaning":"방지하다"},{"id":504,"day":12,"section":"RC","word":"damage","meaning":"손상"},{"id":505,"day":13,"section":"LC","word":"save","meaning":"절약하다"},{"id":506,"day":13,"section":"LC","word":"feature","meaning":"~를 출연시키다"},{"id":507,"day":13,"section":"LC","word":"illustrate","meaning":"분명히 보여 주다, 삽화를 넣다"},{"id":508,"day":13,"section":"LC","word":"unique","meaning":"독특한"},{"id":509,"day":13,"section":"LC","word":"financial","meaning":"재정적인"},{"id":510,"day":13,"section":"LC","word":"share","meaning":"공유하다"},{"id":511,"day":13,"section":"LC","word":"describe","meaning":"기술하다, 설명하다"},{"id":512,"day":13,"section":"LC","word":"assign","meaning":"배정하다"},{"id":513,"day":13,"section":"LC","word":"reward","meaning":"보상"},{"id":514,"day":13,"section":"LC","word":"such short notice","meaning":"갑작스러운 공지"},{"id":515,"day":13,"section":"LC","word":"publish","meaning":"출판하다"},{"id":516,"day":13,"section":"LC","word":"reputation","meaning":"명성"},{"id":517,"day":13,"section":"LC","word":"specialist","meaning":"전문가"},{"id":518,"day":13,"section":"LC","word":"emphasize","meaning":"강조하다"},{"id":519,"day":13,"section":"LC","word":"benefit","meaning":"이점, 혜택"},{"id":520,"day":13,"section":"LC","word":"turnout","meaning":"참석자 수"},{"id":521,"day":13,"section":"LC","word":"creative","meaning":"독창적인"},{"id":522,"day":13,"section":"LC","word":"apologize for","meaning":"~에 대해 사과하다"},{"id":523,"day":13,"section":"LC","word":"inconvenience","meaning":"불편함"},{"id":524,"day":13,"section":"LC","word":"memoir","meaning":"회고록"},{"id":525,"day":13,"section":"LC","word":"compliment","meaning":"칭찬하다"},{"id":526,"day":13,"section":"RC","word":"appointment","meaning":"(진료 등의) 예약"},{"id":527,"day":13,"section":"RC","word":"checkup","meaning":"건강 검진"},{"id":528,"day":13,"section":"RC","word":"introductory","meaning":"출시 기념의, 첫 구매 기념의"},{"id":529,"day":13,"section":"RC","word":"be willing to","meaning":"~할 의향이 있다"},{"id":530,"day":13,"section":"RC","word":"return","meaning":"반품, 반납"},{"id":531,"day":13,"section":"RC","word":"at no cost","meaning":"무료로"},{"id":532,"day":13,"section":"RC","word":"account","meaning":"계좌, 계정"},{"id":533,"day":13,"section":"RC","word":"originally","meaning":"처음에"},{"id":534,"day":13,"section":"RC","word":"vacancy","meaning":"빈자리, 빈방"},{"id":535,"day":13,"section":"RC","word":"applicant","meaning":"지원자"},{"id":536,"day":13,"section":"RC","word":"preferably","meaning":"선호하여"},{"id":537,"day":13,"section":"RC","word":"agricultural","meaning":"농업의"},{"id":538,"day":13,"section":"RC","word":"cover letter","meaning":"자기소개서"},{"id":539,"day":13,"section":"RC","word":"résumé","meaning":"이력서"},{"id":540,"day":13,"section":"RC","word":"airfare","meaning":"항공 요금"},{"id":541,"day":13,"section":"RC","word":"depart","meaning":"출발하다"},{"id":542,"day":13,"section":"RC","word":"meanwhile","meaning":"그 사이에"},{"id":543,"day":13,"section":"RC","word":"pass","meaning":"이용권, 출입증"},{"id":544,"day":13,"section":"RC","word":"patience","meaning":"인내(심)"},{"id":545,"day":13,"section":"RC","word":"achievement","meaning":"성취, 업적"},{"id":546,"day":13,"section":"RC","word":"ensure","meaning":"확실하게 하다"},{"id":547,"day":14,"section":"LC","word":"consult","meaning":"상담하다, (자료 등을) 참고하다"},{"id":548,"day":14,"section":"LC","word":"upset","meaning":"기분이 상한, 언짢은"},{"id":549,"day":14,"section":"LC","word":"hazard","meaning":"위험 (요소)"},{"id":550,"day":14,"section":"LC","word":"storage","meaning":"보관, 저장"},{"id":551,"day":14,"section":"LC","word":"frustration","meaning":"불만, 좌절(감)"},{"id":552,"day":14,"section":"LC","word":"resident","meaning":"주민"},{"id":553,"day":14,"section":"LC","word":"statue","meaning":"조각상"},{"id":554,"day":14,"section":"LC","word":"erect","meaning":"세우다"},{"id":555,"day":14,"section":"LC","word":"neighborhood","meaning":"지역, 인근"},{"id":556,"day":14,"section":"LC","word":"architecture","meaning":"건축 양식, 건축학"},{"id":557,"day":14,"section":"LC","word":"conclude","meaning":"종료되다"},{"id":558,"day":14,"section":"LC","word":"refurbished","meaning":"재단장된"},{"id":559,"day":14,"section":"LC","word":"obtain","meaning":"얻다"},{"id":560,"day":14,"section":"LC","word":"approval","meaning":"승인"},{"id":561,"day":14,"section":"LC","word":"expense","meaning":"경비"},{"id":562,"day":14,"section":"LC","word":"extra","meaning":"여분의"},{"id":563,"day":14,"section":"LC","word":"upcoming","meaning":"다가오는"},{"id":564,"day":14,"section":"LC","word":"booking","meaning":"예약"},{"id":565,"day":14,"section":"LC","word":"artifact","meaning":"유물, 공예품"},{"id":566,"day":14,"section":"LC","word":"in fact","meaning":"사실, 실제로"},{"id":567,"day":14,"section":"LC","word":"interactive","meaning":"상호 교류의, 대화형의"},{"id":568,"day":14,"section":"RC","word":"attendant","meaning":"안내원"},{"id":569,"day":14,"section":"RC","word":"in addition to","meaning":"~뿐만 아니라, ~ 외에도"},{"id":570,"day":14,"section":"RC","word":"availability","meaning":"이용 가능성"},{"id":571,"day":14,"section":"RC","word":"be interested in","meaning":"~에 관심이 있다"},{"id":572,"day":14,"section":"RC","word":"studio","meaning":"원룸"},{"id":573,"day":14,"section":"RC","word":"desirable","meaning":"인기 있는, 사람들이 바라는"},{"id":574,"day":14,"section":"RC","word":"work out","meaning":"운동하다"},{"id":575,"day":14,"section":"RC","word":"own","meaning":"소유하다"},{"id":576,"day":14,"section":"RC","word":"accept","meaning":"받다, 수락하다"},{"id":577,"day":14,"section":"RC","word":"plenty of","meaning":"충분한, 많은"},{"id":578,"day":14,"section":"RC","word":"be pleased with","meaning":"~에 만족하다"},{"id":579,"day":14,"section":"RC","word":"sufficient","meaning":"충분한"},{"id":580,"day":14,"section":"RC","word":"distribute","meaning":"배부하다, 나눠주다"},{"id":581,"day":14,"section":"RC","word":"volunteer","meaning":"자원봉사자"},{"id":582,"day":14,"section":"RC","word":"take on","meaning":"~을 맡다"},{"id":583,"day":14,"section":"RC","word":"confirm","meaning":"확인해 주다"},{"id":584,"day":14,"section":"RC","word":"as soon as possible","meaning":"가능한 한 빨리"},{"id":585,"day":14,"section":"RC","word":"cost","meaning":"~의 비용이 들다"},{"id":586,"day":14,"section":"RC","word":"renew","meaning":"(계약이) 갱신되다"},{"id":587,"day":14,"section":"RC","word":"lease","meaning":"임대차 계약; 임대하다"},{"id":588,"day":14,"section":"RC","word":"firm","meaning":"확실한, 확고한"}]</script>
+<script>
+"use strict";
+/* ================= 데이터 ================= */
+const WORDS = JSON.parse(document.getElementById('voca-data').textContent);
+const BY_ID = new Map(WORDS.map(w => [w.id, w]));
+const DAYS = [...new Set(WORDS.map(w => w.day))].sort((a, b) => a - b);
+const DAY_WORDS = {}; DAYS.forEach(d => DAY_WORDS[d] = WORDS.filter(w => w.day === d));
+const LS_KEY = 'toeic550.records.v1';
+const QTYPES = { mc_en: '뜻 고르기', mc_ko: '단어 고르기', type: '스펠링 쓰기', flash: '플래시카드', mix: '섞어서' };
+const MODES = { day: 'Day 학습', random: '랜덤', review: '오답 복습' };
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pad = n => String(n).padStart(2, '0');
+const fmtDate = ts => { const d = new Date(ts); return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`; };
+
+/* ================= 저장소 ================= */
+function defaultStore() {
+  return {
+    version: 1, updatedAt: 0,
+    settings: { mode: 'day', days: [1], section: 'ALL', count: 10, pick: 'seq', qtype: 'mc_en', retry: true, autoNext: true, tts: false, minWrong: 1 },
+    pointers: {},            // Day별 '순서대로' 진도 위치
+    rounds: { day: {}, random: 0, review: 0 },
+    deck: null,              // 랜덤 비복원 덱 {key, order:[id], pos}
+    sessions: []             // {id, ts, mode, qtype, days, section, dayRounds, round, res:[[id, ok, given]], dur}
+  };
+}
+function normalize(r) {
+  const d = defaultStore();
+  return { ...d, ...r, settings: { ...d.settings, ...(r.settings || {}) }, pointers: { ...(r.pointers || {}) },
+    rounds: { ...d.rounds, ...(r.rounds || {}), day: { ...((r.rounds || {}).day || {}) } }, sessions: Array.isArray(r.sessions) ? r.sessions : [] };
+}
+function load() { try { const r = JSON.parse(localStorage.getItem(LS_KEY)); if (r && r.version) return normalize(r); } catch (e) { } return defaultStore(); }
+let S = load();
+let statsCache = null;
+function save() {
+  S.updatedAt = Date.now(); statsCache = null;
+  try { localStorage.setItem(LS_KEY, JSON.stringify(S)); } catch (e) { }
+  scheduleFileWrite();
+}
+function merge(a, b) {
+  const [base, other] = a.updatedAt >= b.updatedAt ? [a, b] : [b, a];
+  const out = normalize(JSON.parse(JSON.stringify(base)));
+  const ids = new Set(out.sessions.map(s => s.id));
+  for (const s of other.sessions) if (!ids.has(s.id)) out.sessions.push(s);
+  out.sessions.sort((x, y) => x.ts - y.ts);
+  for (const s of out.sessions) {
+    if (s.dayRounds) for (const [d, r] of Object.entries(s.dayRounds)) out.rounds.day[d] = Math.max(out.rounds.day[d] || 0, r);
+    if (s.mode === 'random') out.rounds.random = Math.max(out.rounds.random, s.round || 0);
+    if (s.mode === 'review') out.rounds.review = Math.max(out.rounds.review, s.round || 0);
+  }
+  return out;
+}
+
+/* 단어별 통계 (세션 기록에서 계산) */
+function stats() {
+  if (statsCache) return statsCache;
+  const ws = {};
+  for (const s of S.sessions) for (const [id, ok] of s.res) {
+    const t = ws[id] || (ws[id] = { c: 0, w: 0, streak: 0, tags: [] });
+    if (ok) { t.c++; t.streak++; } else { t.w++; t.streak = 0; t.tags.push(roundLabel(s, BY_ID.get(id))); t.lastWrong = s.ts; }
+  }
+  return statsCache = ws;
+}
+function roundLabel(s, w) {
+  if (s.mode === 'day') return `Day${pad(w ? w.day : 0)}·${(s.dayRounds || {})[w ? w.day : 0] || '?'}회차`;
+  if (s.mode === 'random') return `랜덤${s.round}회차`;
+  return `복습${s.round}회차`;
+}
+const reviewPool = () => { const st = stats(); return WORDS.filter(w => st[w.id] && st[w.id].w >= S.settings.minWrong && st[w.id].streak < 2); };
+
+/* ================= 기록 파일 (File System Access API) ================= */
+const FS_OK = 'showSaveFilePicker' in window && 'indexedDB' in window;
+let fileHandle = null, fileState = 'none', lastSaved = 0, wTimer = null;
+function idb() { return new Promise((res, rej) => { const r = indexedDB.open('toeic550', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
+async function kvGet(k) { const db = await idb(); return new Promise(res => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); }); }
+async function kvSet(k, v) { const db = await idb(); return new Promise(res => { const tx = db.transaction('kv', 'readwrite'); tx.objectStore('kv').put(v, k); tx.oncomplete = res; tx.onerror = res; }); }
+async function initFile() {
+  if (FS_OK) try {
+    const h = await kvGet('handle');
+    if (h) { fileHandle = h; const p = await h.queryPermission({ mode: 'readwrite' }); if (p === 'granted') { fileState = 'connected'; await syncFromFile(); } else fileState = 'need'; }
+  } catch (e) { }
+  renderFilebar();
+}
+async function useHandle(h) { fileHandle = h; await kvSet('handle', h); fileState = 'connected'; await syncFromFile(); renderFilebar(); render(); toast(`📁 ${h.name} 에 연결됐어요`); }
+async function connectNew() { try { await useHandle(await showSaveFilePicker({ suggestedName: 'toeic_records.json', types: [{ description: 'JSON', accept: { 'application/json': ['.json'] } }] })); } catch (e) { if (e.name !== 'AbortError') toast('연결 실패: ' + e.message); } }
+async function connectOpen() { try { const [h] = await showOpenFilePicker({ types: [{ description: 'JSON', accept: { 'application/json': ['.json'] } }] }); await useHandle(h); } catch (e) { if (e.name !== 'AbortError') toast('연결 실패: ' + e.message); } }
+async function reconnect() { try { if ((await fileHandle.requestPermission({ mode: 'readwrite' })) === 'granted') { fileState = 'connected'; await syncFromFile(); render(); toast('📁 기록 파일에 다시 연결됐어요'); } } catch (e) { toast('연결 실패: ' + e.message); } renderFilebar(); }
+async function disconnect() { fileHandle = null; fileState = 'none'; await kvSet('handle', null); renderFilebar(); render(); toast('파일 연결을 해제했어요 (브라우저 저장은 유지)'); }
+async function syncFromFile() {
+  try {
+    const txt = await (await fileHandle.getFile()).text();
+    if (txt.trim()) { const r = JSON.parse(txt); if (r && r.version) { S = merge(S, normalize(r)); statsCache = null; localStorage.setItem(LS_KEY, JSON.stringify(S)); } }
+    await writeFile();
+  } catch (e) { toast('기록 파일을 읽지 못했어요: ' + e.message); }
+}
+function scheduleFileWrite() { if (fileState !== 'connected') return; clearTimeout(wTimer); wTimer = setTimeout(writeFile, 350); }
+async function writeFile() {
+  try { const w = await fileHandle.createWritable(); await w.write(JSON.stringify(S, null, 1)); await w.close(); lastSaved = Date.now(); }
+  catch (e) { fileState = 'need'; }
+  renderFilebar();
+}
+function renderFilebar() {
+  const fb = $('#filebar');
+  if (fileState === 'connected') fb.innerHTML = `<span class="pill ok">📁 ${esc(fileHandle.name)} 자동 저장${lastSaved ? ' · ' + fmtDate(lastSaved) : ''}</span>`;
+  else if (fileState === 'need') fb.innerHTML = `<span class="pill warn">⚠ 기록 파일 권한 필요 <button id="fbRe">다시 연결</button></span>`;
+  else fb.innerHTML = `<span class="pill">💾 브라우저에 저장 중${FS_OK ? ' · <button id="fbSet">기록 파일 연결</button>' : ''}</span>`;
+  $('#fbRe') && ($('#fbRe').onclick = reconnect);
+  $('#fbSet') && ($('#fbSet').onclick = () => go('settings'));
+}
+
+/* ================= 공통 UI ================= */
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('show'), 2200); }
+let voices = [];
+if ('speechSynthesis' in window) { const lv = () => voices = speechSynthesis.getVoices().filter(v => /^en(-|_)/i.test(v.lang)); lv(); speechSynthesis.onvoiceschanged = lv; }
+function say(text) {
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text.replace(/~/g, ''));
+  u.lang = 'en-US'; u.rate = .92; const v = voices.find(v => /en-US/i.test(v.lang)) || voices[0]; if (v) u.voice = v; speechSynthesis.speak(u);
+}
+function confetti() {
+  const c = $('#confetti'), x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#5b5bf0', '#8b5cf6', '#16a36a', '#f5b400', '#e5484d', '#22b8cf'];
+  const ps = Array.from({ length: 140 }, () => ({ x: innerWidth / 2, y: innerHeight * .35, vx: (Math.random() - .5) * 14, vy: Math.random() * -13 - 3, s: Math.random() * 7 + 4, r: Math.random() * 6, vr: (Math.random() - .5) * .3, c: cols[Math.random() * cols.length | 0] }));
+  let f = 0; (function tick() {
+    x.clearRect(0, 0, c.width, c.height);
+    ps.forEach(p => { p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.globalAlpha = Math.max(0, 1 - f / 140); x.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); x.restore(); });
+    if (++f < 140) requestAnimationFrame(tick); else x.clearRect(0, 0, c.width, c.height);
+  })();
+}
+
+/* ================= 라우팅 ================= */
+let view = 'home';
+function go(v) { if (Q && v !== 'quiz' && !confirmQuit()) return; view = v; $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.view === v)); render(); scrollTo({ top: 0, behavior: 'smooth' }); }
+$$('#tabs button').forEach(b => b.onclick = () => go(b.dataset.view));
+function render() {
+  const el = $('#view'); el.className = 'view'; void el.offsetWidth;
+  ({ home: renderHome, words: renderWords, stats: renderStats, settings: renderSettings, quiz: renderQuiz, result: renderResult })[view](el);
+}
+
+/* ================= 학습 홈 ================= */
+function poolFor(days, section) { return WORDS.filter(w => days.includes(w.day) && (section === 'ALL' || w.section === section)); }
+function deckKey() { return JSON.stringify([[...S.settings.days].sort((a, b) => a - b), S.settings.section]); }
+function renderHome(el) {
+  const st = S.settings, perDay = poolFor([1], st.section).length;
+  const pool = poolFor(st.days, st.section);
+  const rp = reviewPool().filter(w => st.days.includes(w.day) && (st.section === 'ALL' || w.section === st.section));
+  const deckOk = S.deck && S.deck.key === deckKey() && S.deck.pos < S.deck.order.length;
+  let summary = '';
+  if (st.mode === 'day') summary = `${st.days.length}개 Day × ${Math.min(st.count, perDay)}개 = 총 <b>${st.days.length * Math.min(st.count, perDay)}문제</b> · ${st.pick === 'seq' ? '순서대로 이어서' : '랜덤 선택'}`;
+  else if (st.mode === 'random') summary = deckOk ? `덱 진행 중 <b>${S.deck.pos} / ${S.deck.order.length}</b> · 이어서 풀어요` : `선택 범위 <b>${pool.length}단어</b>를 섞어서 중복 없이 한 단어씩`;
+  else summary = `복습 대상 <b>${rp.length}단어</b> (2번 연속 맞히면 졸업)`;
+
+  el.innerHTML = `
+  <div class="panel">
+    <h3>모드</h3>
+    <div class="modes">
+      ${[['day', '📅', 'Day 학습', 'Day마다 외울 개수를 정해 순서대로/랜덤 출제'], ['random', '🎲', '랜덤 한 단어씩', '비복원 추출 — 덱을 다 돌 때까지 중복 없음'], ['review', '🔁', '오답 복습', `틀린 단어만 모아서 다시 · 현재 ${reviewPool().length}개`]]
+      .map(([k, ic, t, d]) => `<button class="mode ${st.mode === k ? 'on' : ''}" data-mode="${k}"><div class="ic">${ic}</div><div><b>${t}</b><span>${d}</span></div></button>`).join('')}
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Day 선택 <span class="row"><button class="btn sm" id="allDays">전체</button><button class="btn sm" id="noDays">해제</button></span></h3>
+    <div class="days">${DAYS.map(d => {
+      const ptr = S.pointers[d] || 0, r = S.rounds.day[d] || 0;
+      return `<button class="day ${st.days.includes(d) ? 'on' : ''}" data-day="${d}">${pad(d)}<small>${r ? r + '회차' : '—'}</small><span class="prog" style="width:${Math.min(100, ptr / 42 * 100)}%"></span></button>`;
+    }).join('')}</div>
+    <div class="lbl">파트</div>
+    <div class="seg" id="secSeg">${[['ALL', '전체'], ['LC', 'LC'], ['RC', 'RC']].map(([k, t]) => `<button data-v="${k}" class="${st.section === k ? 'on' : ''}">${t}</button>`).join('')}</div>
+    ${st.mode === 'day' ? `
+      <div class="lbl">Day당 외울 개수</div>
+      <div class="row"><div class="stepper"><button id="cm">−</button><input id="cnt" type="number" min="1" max="${perDay}" value="${Math.min(st.count, perDay)}"><button id="cp">+</button></div>
+      <input type="range" id="cntR" min="1" max="${perDay}" value="${Math.min(st.count, perDay)}">
+      <div class="seg" id="pickSeg"><button data-v="seq" class="${st.pick === 'seq' ? 'on' : ''}">순서대로 이어서</button><button data-v="rand" class="${st.pick === 'rand' ? 'on' : ''}">랜덤</button></div></div>` : ''}
+    ${st.mode === 'random' ? `
+      <div class="lbl">덱 진행도</div>
+      <div class="deckbar"><i style="width:${deckOk ? S.deck.pos / S.deck.order.length * 100 : 0}%"></i></div>
+      <div class="row sp"><span class="note">${deckOk ? `${S.deck.pos} / ${S.deck.order.length} 단어 완료 · 같은 범위면 다음에 이어서 풀어요` : '범위를 바꾸거나 덱을 다 돌면 새로 섞어요'}</span>${S.deck ? '<button class="btn sm" id="resetDeck">덱 새로 섞기</button>' : ''}</div>` : ''}
+    ${st.mode === 'review' ? `
+      <div class="lbl">복습 대상</div>
+      <div class="seg" id="minSeg">${[1, 2, 3].map(n => `<button data-v="${n}" class="${st.minWrong === n ? 'on' : ''}">${n}번 이상 틀림</button>`).join('')}</div>` : ''}
+  </div>
+  <div class="panel">
+    <h3>문제 유형</h3>
+    <div class="seg" id="qtSeg">${Object.entries(QTYPES).map(([k, t]) => `<button data-v="${k}" class="${st.qtype === k ? 'on' : ''}">${t}</button>`).join('')}</div>
+    <div class="row" style="margin-top:10px;gap:18px">
+      ${st.mode !== 'random' ? `<label class="chk"><input type="checkbox" id="optRetry" ${st.retry ? 'checked' : ''}>틀린 단어 끝에 한 번 더</label>` : ''}
+      <label class="chk"><input type="checkbox" id="optAuto" ${st.autoNext ? 'checked' : ''}>맞히면 자동으로 넘기기</label>
+      <label class="chk"><input type="checkbox" id="optTts" ${st.tts ? 'checked' : ''}>단어 발음 자동 재생</label>
+    </div>
+  </div>
+  <button class="btn pri start" id="startBtn" ${(!st.days.length || (st.mode === 'review' && !rp.length)) ? 'disabled' : ''}>시작하기 →</button>
+  <div class="summary">${st.days.length ? summary : 'Day를 하나 이상 선택하세요'}</div>`;
+
+  const set = (k, v) => { st[k] = v; save(); render(); };
+  $$('.mode', el).forEach(b => b.onclick = () => set('mode', b.dataset.mode));
+  $$('.day', el).forEach(b => b.onclick = () => { const d = +b.dataset.day; set('days', st.days.includes(d) ? st.days.filter(x => x !== d) : [...st.days, d].sort((a, b) => a - b)); });
+  $('#allDays', el).onclick = () => set('days', [...DAYS]);
+  $('#noDays', el).onclick = () => set('days', []);
+  const segBind = (id, k, num) => { const s = $('#' + id, el); s && $$('button', s).forEach(b => b.onclick = () => set(k, num ? +b.dataset.v : b.dataset.v)); };
+  segBind('secSeg', 'section'); segBind('pickSeg', 'pick'); segBind('qtSeg', 'qtype'); segBind('minSeg', 'minWrong', true);
+  if ($('#cnt', el)) {
+    const setCnt = v => { v = Math.max(1, Math.min(perDay, v | 0)); st.count = v; $('#cnt', el).value = v; $('#cntR', el).value = v; save(); $('.summary', el).innerHTML = `${st.days.length}개 Day × ${v}개 = 총 <b>${st.days.length * v}문제</b> · ${st.pick === 'seq' ? '순서대로 이어서' : '랜덤 선택'}`; };
+    $('#cm', el).onclick = () => setCnt(st.count - 1); $('#cp', el).onclick = () => setCnt(st.count + 1);
+    $('#cnt', el).onchange = e => setCnt(+e.target.value); $('#cntR', el).oninput = e => setCnt(+e.target.value);
+  }
+  $('#resetDeck', el) && ($('#resetDeck', el).onclick = () => { S.deck = null; save(); render(); toast('덱을 새로 섞을게요'); });
+  [['optRetry', 'retry'], ['optAuto', 'autoNext'], ['optTts', 'tts']].forEach(([id, k]) => { const c = $('#' + id, el); c && (c.onchange = () => { st[k] = c.checked; save(); }); });
+  $('#startBtn', el).onclick = startQuiz;
+}
+
+/* ================= 퀴즈 엔진 ================= */
+let Q = null;
+function startQuiz() {
+  const st = S.settings;
+  let items = [], ptrUpd = [];
+  if (st.mode === 'day') {
+    for (const d of st.days) {
+      const pool = DAY_WORDS[d].filter(w => st.section === 'ALL' || w.section === st.section);
+      const n = Math.min(st.count, pool.length);
+      if (st.pick === 'seq') {
+        const ptrKey = st.section === 'ALL' ? d : `${d}${st.section}`;
+        let p = (S.pointers[ptrKey] || 0) % pool.length;
+        for (let i = 0; i < n; i++) items.push(pool[(p + i) % pool.length].id);
+        ptrUpd.push({ key: ptrKey, p, len: pool.length, ids: new Set(items.slice(-n)) });
+      } else items.push(...shuffle(pool).slice(0, n).map(w => w.id));
+    }
+    items = shuffle(items);
+  } else if (st.mode === 'review') {
+    items = shuffle(reviewPool().filter(w => st.days.includes(w.day) && (st.section === 'ALL' || w.section === st.section)).map(w => w.id));
+  } else {
+    if (!S.deck || S.deck.key !== deckKey() || S.deck.pos >= S.deck.order.length)
+      S.deck = { key: deckKey(), order: shuffle(poolFor(st.days, st.section).map(w => w.id)), pos: 0 };
+  }
+  save();
+  Q = { mode: st.mode, qtype: st.qtype, items, ptrUpd, i: 0, res: [], retry: [], inRetry: false, retryI: 0, start: Date.now(), cur: null, answered: false };
+  nextQuestion(true);
+  view = 'quiz'; render();
+}
+function confirmQuit() { if (!Q) return true; if (!Q.res.length) { Q = null; return true; } if (confirm('지금까지 푼 문제까지만 기록하고 끝낼까요?')) { finishQuiz(); return false; } return false; }
+function total() { return Q.mode === 'random' ? S.deck.order.length : Q.items.length; }
+function done() { return Q.mode === 'random' ? S.deck.pos : Q.i; }
+function nextQuestion(first) {
+  let id = null;
+  if (!Q.inRetry) {
+    if (Q.mode === 'random') { if (S.deck.pos < S.deck.order.length) id = S.deck.order[S.deck.pos]; }
+    else if (Q.i < Q.items.length) id = Q.items[Q.i];
+    if (id == null && S.settings.retry && Q.mode !== 'random' && Q.retry.length) { Q.inRetry = true; Q.retry = shuffle(Q.retry); Q.retryI = 0; }
+  }
+  if (Q.inRetry) id = Q.retryI < Q.retry.length ? Q.retry[Q.retryI] : null;
+  if (id == null) { if (!first) finishQuiz(); return false; }
+  let qt = Q.qtype === 'mix' ? ['mc_en', 'mc_ko', 'type'][Math.random() * 3 | 0] : Q.qtype;
+  Q.cur = makeQ(id, qt); Q.answered = false;
+  return true;
+}
+function makeQ(id, qt) {
+  const w = BY_ID.get(id), q = { w, qt };
+  if (qt === 'mc_en' || qt === 'mc_ko') {
+    const cand = [...shuffle(WORDS.filter(x => x.day === w.day && x.section === w.section)), ...shuffle(WORDS.filter(x => x.section === w.section))];
+    const opts = [w];
+    for (const x of cand) { if (opts.length >= 4) break; if (!opts.some(o => o.meaning === x.meaning || o.word === x.word)) opts.push(x); }
+    q.opts = shuffle(opts);
+  }
+  return q;
+}
+const norm = s => s.toLowerCase().replace(/[~’']/g, "'").replace(/\(.*?\)/g, '').replace(/[^a-z0-9' -]/g, ' ').replace(/\s+/g, ' ').trim().replace(/'/g, '');
+function renderQuiz(el) {
+  const q = Q.cur, w = q.w, n = done(), t = total();
+  const pct = Q.inRetry ? 100 : n / t * 100;
+  el.innerHTML = `
+  <div class="qtop"><button class="btn sm" id="quit">✕ 그만하기</button>
+    <div class="qmeta">${MODES[Q.mode]} · ${QTYPES[q.qt]}</div>
+    <div class="qcount">${Q.inRetry ? `재도전 ${Q.retryI + 1}/${Q.retry.length}` : `${n + 1} / ${t}`}</div></div>
+  <div class="bar"><i style="width:${pct}%"></i></div>
+  ${Q.inRetry ? '<div class="retryNote">🔁 아까 틀린 단어 다시 (기록에는 반영 안 돼요)</div>' : ''}
+  <div class="card enter" id="card">
+    <div><span class="tag">Day ${pad(w.day)}</span><span class="tag ${w.section === 'RC' ? 'rc' : ''}">${w.section}</span>${statBadge(w.id)}</div>
+    ${cardBody(q)}
+    <div class="spacer"></div>
+    <div class="fb" id="fb"></div>
+  </div>`;
+  $('#quit', el).onclick = () => { if (!Q.res.length) { Q = null; go('home'); } else if (confirm('지금까지 푼 문제까지만 기록하고 끝낼까요?')) finishQuiz(); };
+  bindCard(el, q);
+  if (S.settings.tts && (q.qt === 'mc_en' || q.qt === 'flash')) setTimeout(() => say(w.word), 250);
+}
+function statBadge(id) { const s = stats()[id]; return s && s.w ? `<span class="tag bad">전에 ${s.w}번 틀림</span>` : ''; }
+function cardBody(q) {
+  const w = q.w, sayBtn = `<button class="say" data-say="1" title="발음 듣기">🔊</button>`;
+  if (q.qt === 'mc_en') return `<div class="prompt"><div class="w">${esc(w.word)}${sayBtn}</div><div class="hint">알맞은 뜻을 고르세요</div></div>
+    <div class="opts">${q.opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${esc(o.meaning)}</button>`).join('')}</div>`;
+  if (q.qt === 'mc_ko') return `<div class="prompt"><div class="m">${esc(w.meaning)}</div><div class="hint">알맞은 단어를 고르세요</div></div>
+    <div class="opts">${q.opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${esc(o.word)}</button>`).join('')}</div>`;
+  if (q.qt === 'type') return `<div class="prompt"><div class="m">${esc(w.meaning)}</div><div class="hint mono" id="hint">${w.word.replace(/[A-Za-z]/g, '_ ').replace(/ {2}/g, '   ')}</div></div>
+    <div class="typebox"><input id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="영어로 입력 후 Enter"><button class="btn pri" id="chk">확인</button></div>
+    <div class="subrow"><button class="btn sm" id="hintBtn">💡 힌트</button><button class="btn sm" id="skip">모르겠어요</button></div>`;
+  return `<div class="flip" id="flip"><div class="flip-in">
+      <div class="face"><div class="prompt" style="margin:0"><div class="w">${esc(w.word)}${sayBtn}</div></div><small>카드를 눌러 뜻 확인 (Space)</small></div>
+      <div class="face back"><div class="prompt" style="margin:0"><div class="m">${esc(w.meaning)}</div><div class="hint">${esc(w.word)}</div></div></div>
+    </div></div>
+    <div class="subrow" id="fcBtns" style="visibility:hidden"><button class="btn bad" id="fcNo">✕ 몰랐어요 (1)</button><button class="btn" id="fcYes" style="color:var(--ok)">○ 알았어요 (2)</button></div>`;
+}
+function bindCard(el, q) {
+  $$('[data-say]', el).forEach(b => b.onclick = e => { e.stopPropagation(); say(q.w.word); });
+  $$('.opt', el).forEach(b => b.onclick = () => answerMC(+b.dataset.i));
+  if (q.qt === 'type') {
+    const inp = $('#ans', el); setTimeout(() => inp.focus(), 50);
+    let hints = 0;
+    inp.onkeydown = e => { if (e.key === 'Enter' && !Q.answered) { e.preventDefault(); e.stopPropagation(); answerType(inp.value); } };
+    $('#chk', el).onclick = () => !Q.answered && answerType(inp.value);
+    $('#skip', el).onclick = () => !Q.answered && answerType('', true);
+    $('#hintBtn', el).onclick = () => { hints++; const wd = q.w.word; let k = 0; $('#hint', el).textContent = wd.split('').map(ch => /[A-Za-z]/.test(ch) ? (k++ < hints * Math.max(1, Math.ceil(wd.length / 5)) ? ch : '_') + ' ' : ch + ' ').join(''); inp.focus(); };
+  }
+  if (q.qt === 'flash') {
+    const f = $('#flip', el);
+    f.onclick = () => { f.classList.toggle('on'); $('#fcBtns', el).style.visibility = 'visible'; };
+    $('#fcNo', el).onclick = () => record(false, '(몰랐음)');
+    $('#fcYes', el).onclick = () => record(true, '');
+  }
+}
+function answerMC(i) {
+  if (Q.answered) return;
+  const q = Q.cur, pick = q.opts[i], ok = pick.id === q.w.id || (q.qt === 'mc_en' ? pick.meaning === q.w.meaning : pick.word === q.w.word);
+  $$('.opt').forEach((b, j) => { b.disabled = true; const o = q.opts[j]; if (o.id === q.w.id) b.classList.add('correct'); else if (j === i) b.classList.add('wrong'); else b.classList.add('dim'); });
+  record(ok, q.qt === 'mc_en' ? pick.meaning : pick.word);
+}
+function answerType(v, skip) {
+  const q = Q.cur, a = norm(v);
+  const ok = !skip && a.length > 0 && WORDS.some(x => x.meaning === q.w.meaning && norm(x.word) === a);
+  const inp = $('#ans'); inp.classList.add(ok ? 'correct' : 'wrong'); inp.disabled = true;
+  if (!ok && !skip) inp.value = v;
+  record(ok, skip ? '(모름)' : v);
+}
+function record(ok, given) {
+  Q.answered = true;
+  const w = Q.cur.w;
+  if (Q.inRetry) Q.retryI++;
+  else {
+    Q.res.push([w.id, ok ? 1 : 0, ok ? '' : given]);
+    if (!ok) Q.retry.push(w.id);
+    if (Q.mode === 'random') { S.deck.pos++; save(); } else Q.i++;
+  }
+  if (S.settings.tts && !ok) say(w.word);
+  const fb = $('#fb');
+  fb.className = 'fb show ' + (ok ? 'ok' : 'bad');
+  fb.innerHTML = `<div><b>${ok ? '정답! 🎉' : '오답'}</b><div class="ans"><b>${esc(w.word)}</b> — ${esc(w.meaning)}</div></div><button class="btn ${ok ? '' : 'pri'}" id="nextBtn">다음 ↵</button>`;
+  $('#nextBtn').onclick = advance;
+  $('.bar i').style.width = (Q.inRetry ? 100 : done() / total() * 100) + '%';
+  if (ok && S.settings.autoNext) Q.autoT = setTimeout(advance, 750);
+}
+function advance() {
+  clearTimeout(Q.autoT);
+  const card = $('#card'); card.classList.remove('enter'); card.classList.add('leave');
+  setTimeout(() => { if (nextQuestion()) render(); }, 200);
+}
+document.addEventListener('keydown', e => {
+  if (view !== 'quiz' || !Q || !Q.cur) return;
+  if (e.target.tagName === 'INPUT' && !Q.answered) return;
+  const q = Q.cur;
+  if (Q.answered && (e.key === 'Enter' || (e.key === ' ' && q.qt !== 'type'))) { e.preventDefault(); advance(); return; }
+  if (e.key === 'Escape') { $('#quit').click(); return; }
+  if (!Q.answered && (q.qt === 'mc_en' || q.qt === 'mc_ko') && /^[1-4]$/.test(e.key)) answerMC(+e.key - 1);
+  if (!Q.answered && q.qt === 'flash') {
+    if (e.key === ' ') { e.preventDefault(); $('#flip').click(); }
+    if (e.key === '1' && $('#flip').classList.contains('on')) record(false, '(몰랐음)');
+    if (e.key === '2' && $('#flip').classList.contains('on')) record(true, '');
+  }
+});
+let lastResult = null;
+function finishQuiz() {
+  clearTimeout(Q && Q.autoT);
+  if (!Q.res.length) { Q = null; go('home'); return; }
+  const st = S.settings, sess = { id: 's' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), ts: Q.start, mode: Q.mode, qtype: Q.qtype, days: [...st.days], section: st.section, res: Q.res, dur: Math.round((Date.now() - Q.start) / 1000) };
+  for (const u of (Q.ptrUpd || [])) { const k = Q.res.filter(r => u.ids.has(r[0])).length; S.pointers[u.key] = (u.p + k) % u.len; }
+  if (Q.mode === 'day') { sess.dayRounds = {}; [...new Set(Q.res.map(r => BY_ID.get(r[0]).day))].forEach(d => { S.rounds.day[d] = (S.rounds.day[d] || 0) + 1; sess.dayRounds[d] = S.rounds.day[d]; }); }
+  else { S.rounds[Q.mode]++; sess.round = S.rounds[Q.mode]; }
+  S.sessions.push(sess); save();
+  lastResult = { sess, deckDone: Q.mode === 'random' && S.deck.pos >= S.deck.order.length };
+  Q = null; view = 'result'; render();
+}
+function renderResult(el) {
+  const { sess, deckDone } = lastResult, n = sess.res.length, c = sess.res.filter(r => r[1]).length, pct = Math.round(c / n * 100);
+  const wrong = sess.res.filter(r => !r[1]);
+  const label = sess.mode === 'day' ? Object.entries(sess.dayRounds).map(([d, r]) => `Day${pad(d)} ${r}회차`).join(' · ') : `${MODES[sess.mode]} ${sess.round}회차`;
+  const C = 2 * Math.PI * 70;
+  el.innerHTML = `<div class="panel result">
+    <h3 style="justify-content:center">${deckDone ? '🏁 덱 완주!' : pct >= 90 ? '완벽해요 👏' : pct >= 70 ? '잘했어요 🙂' : '조금만 더 💪'}</h3>
+    <div class="ring"><svg width="170" height="170"><circle class="bg" cx="85" cy="85" r="70"/><circle class="fg" id="ringFg" cx="85" cy="85" r="70" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>
+      <div class="num"><div><span id="pctN">0</span>%<small>${c} / ${n}</small></div></div></div>
+    <div class="note">${esc(label)} · ${QTYPES[sess.qtype]} · ${Math.floor(sess.dur / 60)}분 ${sess.dur % 60}초</div>
+    <div class="kpis"><div class="kpi"><b style="color:var(--ok)">${c}</b><span>정답</span></div><div class="kpi"><b style="color:var(--bad)">${wrong.length}</b><span>오답</span></div><div class="kpi"><b>${reviewPool().length}</b><span>복습 대기 단어</span></div></div>
+    ${wrong.length ? `<div class="lbl" style="text-align:left">틀린 단어</div><div class="wlist">${wrong.map(([id, , g], i) => { const w = BY_ID.get(id); return `<div class="wrow" style="animation-delay:${i * 40}ms"><span class="en">${esc(w.word)} <button class="say" data-w="${esc(w.word)}">🔊</button></span><span class="ko">${esc(w.meaning)}${g ? `<br><small style="color:var(--bad)">내 답: ${esc(g)}</small>` : ''}</span><span class="tag">Day${pad(w.day)}</span></div>`; }).join('')}</div>` : ''}
+    <div class="row" style="justify-content:center;margin-top:16px">
+      ${wrong.length ? '<button class="btn pri" id="againWrong">틀린 것만 다시</button>' : ''}
+      ${sess.mode === 'random' && !deckDone ? '<button class="btn pri" id="contDeck">이어서 계속</button>' : ''}
+      <button class="btn" id="again">같은 설정으로 다시</button><button class="btn" id="home">홈으로</button>
+    </div></div>`;
+  requestAnimationFrame(() => setTimeout(() => { $('#ringFg').style.strokeDashoffset = C * (1 - c / n); }, 60));
+  let k = 0; const tick = () => { k = Math.min(pct, k + Math.max(1, Math.ceil(pct / 40))); $('#pctN') && ($('#pctN').textContent = k); if (k < pct) requestAnimationFrame(tick); }; tick();
+  if (pct >= 90 || deckDone) setTimeout(confetti, 400);
+  $$('[data-w]', el).forEach(b => b.onclick = () => say(b.dataset.w));
+  $('#home', el).onclick = () => go('home');
+  $('#again', el).onclick = startQuiz;
+  $('#contDeck', el) && ($('#contDeck', el).onclick = startQuiz);
+  $('#againWrong', el) && ($('#againWrong', el).onclick = () => {
+    Q = { mode: 'review', qtype: S.settings.qtype, items: shuffle(wrong.map(r => r[0])), i: 0, res: [], retry: [], inRetry: false, retryI: 0, start: Date.now(), cur: null, answered: false };
+    nextQuestion(true); view = 'quiz'; render();
+  });
+}
+
+/* ================= 단어장 ================= */
+let wordsDay = 1, wordsQuery = '', hideKo = false;
+function renderWords(el) {
+  const st = stats();
+  el.innerHTML = `<div class="panel">
+    <h3>단어장 <label class="chk" style="padding:0"><input type="checkbox" id="hideKo" ${hideKo ? 'checked' : ''}>뜻 가리기</label></h3>
+    <input class="search" id="q" placeholder="🔍 전체 Day에서 검색 (영어/한글)" value="${esc(wordsQuery)}">
+    <div class="days" id="wd">${DAYS.map(d => `<button class="day ${wordsDay === d && !wordsQuery ? 'on' : ''}" data-day="${d}">${pad(d)}</button>`).join('')}</div>
+  </div><div class="panel"><div class="wlist" id="wl"></div></div>`;
+  const draw = () => {
+    const qq = wordsQuery.trim().toLowerCase();
+    const list = qq ? WORDS.filter(w => w.word.toLowerCase().includes(qq) || w.meaning.includes(qq)) : DAY_WORDS[wordsDay];
+    $('#wl', el).innerHTML = list.length ? list.map((w, i) => { const s = st[w.id]; return `<div class="wrow" style="animation-delay:${Math.min(i, 20) * 15}ms"><span class="en">${esc(w.word)} <button class="say" data-w="${esc(w.word)}">🔊</button></span><span class="ko ${hideKo ? 'blur' : ''}">${esc(w.meaning)}</span>${qq ? `<span class="tag">Day${pad(w.day)}</span>` : ''}<span class="tag ${w.section === 'RC' ? 'rc' : ''}">${w.section}</span>${s && s.w ? `<span class="badge">✕${s.w}</span>` : ''}</div>`; }).join('') : '<div class="empty">검색 결과가 없어요</div>';
+    $$('[data-w]', el).forEach(b => b.onclick = () => say(b.dataset.w));
+    $$('.ko.blur', el).forEach(k => k.onclick = () => k.classList.remove('blur'));
+  };
+  $$('#wd .day', el).forEach(b => b.onclick = () => { wordsDay = +b.dataset.day; wordsQuery = ''; render(); });
+  $('#q', el).oninput = e => { wordsQuery = e.target.value; $$('#wd .day', el).forEach(b => b.classList.toggle('on', !wordsQuery && +b.dataset.day === wordsDay)); draw(); };
+  $('#hideKo', el).onchange = e => { hideKo = e.target.checked; draw(); };
+  draw();
+}
+
+/* ================= 기록 ================= */
+let statDay = 0, statSort = 'count';
+function renderStats(el) {
+  const st = stats(), all = S.sessions.flatMap(s => s.res), c = all.filter(r => r[1]).length;
+  const seen = Object.keys(st).length;
+  const wrongWords = WORDS.filter(w => st[w.id] && st[w.id].w && (!statDay || w.day === statDay))
+    .sort((a, b) => statSort === 'count' ? st[b.id].w - st[a.id].w || st[b.id].lastWrong - st[a.id].lastWrong : st[b.id].lastWrong - st[a.id].lastWrong);
+  const dayRows = DAYS.map(d => { const r = S.sessions.flatMap(s => s.res).filter(x => BY_ID.get(x[0]).day === d); const ok = r.filter(x => x[1]).length; const seenD = DAY_WORDS[d].filter(w => st[w.id]).length; return { d, rounds: S.rounds.day[d] || 0, n: r.length, acc: r.length ? Math.round(ok / r.length * 100) : null, seenD, wrongD: DAY_WORDS[d].filter(w => st[w.id] && st[w.id].w).length }; });
+  el.innerHTML = `
+  <div class="kpis"><div class="kpi"><b>${S.sessions.length}</b><span>총 학습 회차</span></div><div class="kpi"><b>${all.length}</b><span>푼 문제</span></div><div class="kpi"><b>${all.length ? Math.round(c / all.length * 100) : 0}%</b><span>전체 정답률</span></div><div class="kpi"><b>${seen}<small style="font-size:13px;color:var(--muted)">/${WORDS.length}</small></b><span>만나본 단어</span></div></div>
+  <div class="panel"><h3>Day별 현황 <small>회차는 Day 학습 모드 기준</small></h3>
+    <div style="overflow-x:auto"><table><tr><th>Day</th><th>회차</th><th>푼 문제</th><th>정답률</th><th>만나본 단어</th><th>틀린 단어</th></tr>
+    ${dayRows.map(r => `<tr><td><b>${pad(r.d)}</b></td><td>${r.rounds || '—'}</td><td>${r.n || '—'}</td><td>${r.acc == null ? '—' : `<div class="row" style="gap:6px;justify-content:center"><div class="minibar"><i style="width:${r.acc}%"></i></div>${r.acc}%</div>`}</td><td>${r.seenD}/42</td><td>${r.wrongD ? `<span class="badge" style="color:var(--bad)">${r.wrongD}</span>` : '—'}</td></tr>`).join('')}
+    </table></div></div>
+  <div class="panel"><h3>틀린 단어 <small>${wrongWords.length}개</small></h3>
+    <div class="row sp" style="margin-bottom:10px">
+      <select id="sd" class="btn sm"><option value="0">전체 Day</option>${DAYS.map(d => `<option value="${d}" ${statDay === d ? 'selected' : ''}>Day ${pad(d)}</option>`).join('')}</select>
+      <div class="seg" id="ss"><button data-v="count" class="${statSort === 'count' ? 'on' : ''}">많이 틀린 순</button><button data-v="recent" class="${statSort === 'recent' ? 'on' : ''}">최근 순</button></div>
+    </div>
+    <div class="wlist">${wrongWords.length ? wrongWords.slice(0, 150).map((w, i) => { const s = st[w.id]; return `<div class="wrow" style="animation-delay:${Math.min(i, 20) * 15}ms"><span class="en">${esc(w.word)}</span><span class="ko">${esc(w.meaning)}</span><span class="badge">✕${s.w}${s.streak >= 2 ? ' · 졸업' : ''}</span><span class="rounds">${s.tags.slice(-4).map(t => `<span>${esc(t)}</span>`).join('')}</span></div>`; }).join('') : '<div class="empty">아직 틀린 단어가 없어요</div>'}</div></div>
+  <div class="panel"><h3>학습 회차 기록 <small>최근 순</small></h3>
+    ${S.sessions.length ? [...S.sessions].reverse().slice(0, 60).map(s => { const n = s.res.length, ok = s.res.filter(r => r[1]).length, wr = s.res.filter(r => !r[1]); const lab = s.mode === 'day' ? Object.entries(s.dayRounds || {}).map(([d, r]) => `D${pad(d)}·${r}회`).join(' ') : `${MODES[s.mode]} ${s.round}회차`; return `<details class="sess"><summary><span><b>${esc(lab)}</b> <span class="note">${fmtDate(s.ts)} · ${QTYPES[s.qtype] || ''}</span></span><span><b style="color:${ok / n >= .8 ? 'var(--ok)' : 'var(--text)'}">${ok}/${n}</b></span></summary>${wr.length ? `<div class="wl">${wr.map(r => `<span>${esc(BY_ID.get(r[0]).word)}</span>`).join('')}</div>` : '<div class="note" style="margin-top:6px">전부 맞혔어요 ✨</div>'}</details>`; }).join('') : '<div class="empty">학습 기록이 아직 없어요</div>'}
+  </div>
+  <div class="row" style="justify-content:center"><button class="btn" id="exCsv">⬇ 오답 CSV</button><button class="btn" id="exCsvAll">⬇ 전체 풀이 CSV</button><button class="btn" id="exJson">⬇ 기록 JSON</button></div>`;
+  $('#sd', el).onchange = e => { statDay = +e.target.value; render(); };
+  $$('#ss button', el).forEach(b => b.onclick = () => { statSort = b.dataset.v; render(); });
+  $('#exCsv', el).onclick = () => exportCSV(true); $('#exCsvAll', el).onclick = () => exportCSV(false); $('#exJson', el).onclick = exportJSON;
+}
+
+/* ================= 내보내기 / 가져오기 ================= */
+function download(name, text, type) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+const stamp = () => { const d = new Date(); return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}`; };
+function exportCSV(onlyWrong) {
+  const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const rows = [['datetime', 'session_id', 'mode', 'round_label', 'day', 'day_round', 'mode_round', 'section', 'word_id', 'word', 'meaning', 'correct', 'my_answer', 'qtype']];
+  for (const s of S.sessions) for (const [id, ok, g] of s.res) {
+    if (onlyWrong && ok) continue; const w = BY_ID.get(id), d = new Date(s.ts);
+    rows.push([`${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`, s.id, s.mode, roundLabel(s, w), w.day, s.dayRounds ? s.dayRounds[w.day] : '', s.round || '', w.section, id, w.word, w.meaning, ok, g, s.qtype]);
+  }
+  download(`toeic_${onlyWrong ? 'wrong' : 'all'}_${stamp()}.csv`, '﻿' + rows.map(r => r.map(q).join(',')).join('\r\n'), 'text/csv;charset=utf-8');
+}
+function exportJSON() { download(`toeic_records_${stamp()}.json`, JSON.stringify(S, null, 1), 'application/json'); }
+function importJSON(file) {
+  file.text().then(t => { const r = JSON.parse(t); if (!r || !r.version) throw new Error('형식이 달라요'); S = merge(S, normalize(r)); save(); render(); toast(`가져오기 완료 · 총 ${S.sessions.length}회차`); }).catch(e => toast('가져오기 실패: ' + e.message));
+}
+
+/* ================= 설정 ================= */
+function renderSettings(el) {
+  el.innerHTML = `
+  <div class="panel"><h3>기록 파일 (자동 저장)</h3>
+    ${FS_OK ? `<p class="note">학습 기록은 항상 브라우저에 저장돼요. 여기서 <b>toeic/records</b> 폴더의 JSON 파일을 연결해 두면, 문제를 풀 때마다 그 파일에도 자동으로 저장돼요. 브라우저 데이터를 지워도 기록이 남아요.<br>다음에 열 때 권한 확인이 뜨면 상단의 <b>다시 연결</b>을 눌러 주세요.</p>
+    <div class="row">${fileState === 'connected' ? `<span class="pill ok">📁 ${esc(fileHandle.name)} 연결됨</span><button class="btn sm bad" id="disc">연결 해제</button>` : `<button class="btn pri" id="fNew">새 기록 파일 만들기</button><button class="btn" id="fOpen">기존 기록 파일 열기</button>${fileState === 'need' ? '<button class="btn" id="fRe">다시 연결</button>' : ''}`}</div>`
+      : `<p class="note">이 브라우저는 파일 자동 저장을 지원하지 않아요. Chrome이나 Edge에서 열면 쓸 수 있어요. 지금은 브라우저에 저장되고, 아래 버튼으로 백업할 수 있어요.</p>`}
+  </div>
+  <div class="panel"><h3>백업 · 내보내기</h3>
+    <div class="row"><button class="btn" id="exJson">⬇ 기록 JSON</button><button class="btn" id="exCsv">⬇ 오답 CSV</button><button class="btn" id="exCsvAll">⬇ 전체 풀이 CSV</button>
+    <label class="btn">⬆ JSON 가져오기(병합)<input type="file" accept=".json,application/json" id="imp" hidden></label></div>
+    <p class="note">CSV에는 날짜, 모드, Day, 회차, 단어, 뜻, 정답 여부, 내가 쓴 답이 들어가요. 엑셀에서 바로 열려요. JSON을 가져오면 지금 기록과 회차 단위로 합쳐져요.</p>
+  </div>
+  <div class="panel"><h3>초기화</h3>
+    <div class="row"><button class="btn" id="rPtr">Day 진도 위치 초기화</button><button class="btn" id="rDeck">랜덤 덱 초기화</button><button class="btn bad" id="rAll">모든 기록 삭제</button></div>
+  </div>
+  <p class="note" style="text-align:center">단축키 · 1–4: 보기 선택 · Enter/Space: 다음 · Space: 카드 뒤집기 · Esc: 그만하기</p>`;
+  const b = (id, f) => $('#' + id, el) && ($('#' + id, el).onclick = f);
+  b('fNew', connectNew); b('fOpen', connectOpen); b('fRe', reconnect); b('disc', disconnect);
+  b('exJson', exportJSON); b('exCsv', () => exportCSV(true)); b('exCsvAll', () => exportCSV(false));
+  $('#imp', el).onchange = e => e.target.files[0] && importJSON(e.target.files[0]);
+  b('rPtr', () => { if (confirm('Day별 "순서대로" 진도 위치를 처음으로 돌릴까요?')) { S.pointers = {}; save(); toast('진도 위치를 초기화했어요'); } });
+  b('rDeck', () => { S.deck = null; save(); toast('랜덤 덱을 초기화했어요'); });
+  b('rAll', () => { if (confirm('모든 학습 기록과 회차를 삭제할까요? (되돌릴 수 없어요)\n연결된 기록 파일도 비워져요.')) { const keep = S.settings; S = defaultStore(); S.settings = keep; save(); render(); toast('모든 기록을 삭제했어요'); } });
+}
+
+window.addEventListener('beforeunload', e => { if (Q && Q.res.length) { e.preventDefault(); e.returnValue = ''; } });
+render(); initFile();
+</script>
+</body>
+</html>

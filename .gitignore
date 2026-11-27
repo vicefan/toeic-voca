@@ -1,0 +1,6 @@
+source/
+records/
+*.pdf
+push_log.txt
+__pycache__/
+push_to_github.bat

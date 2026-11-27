@@ -1,0 +1,4118 @@
+[
+ {
+  "id": 1,
+  "day": 1,
+  "section": "LC",
+  "word": "machine",
+  "meaning": "기계"
+ },
+ {
+  "id": 2,
+  "day": 1,
+  "section": "LC",
+  "word": "type",
+  "meaning": "입력하다"
+ },
+ {
+  "id": 3,
+  "day": 1,
+  "section": "LC",
+  "word": "examine",
+  "meaning": "검토하다"
+ },
+ {
+  "id": 4,
+  "day": 1,
+  "section": "LC",
+  "word": "hang",
+  "meaning": "걸리다, 매달리다"
+ },
+ {
+  "id": 5,
+  "day": 1,
+  "section": "LC",
+  "word": "face",
+  "meaning": "향하다"
+ },
+ {
+  "id": 6,
+  "day": 1,
+  "section": "LC",
+  "word": "on display",
+  "meaning": "진열 중인"
+ },
+ {
+  "id": 7,
+  "day": 1,
+  "section": "LC",
+  "word": "scatter",
+  "meaning": "흐트러뜨리다"
+ },
+ {
+  "id": 8,
+  "day": 1,
+  "section": "LC",
+  "word": "garage",
+  "meaning": "차고"
+ },
+ {
+  "id": 9,
+  "day": 1,
+  "section": "LC",
+  "word": "drawer",
+  "meaning": "서랍"
+ },
+ {
+  "id": 10,
+  "day": 1,
+  "section": "LC",
+  "word": "pour",
+  "meaning": "붓다, 따르다"
+ },
+ {
+  "id": 11,
+  "day": 1,
+  "section": "LC",
+  "word": "exit",
+  "meaning": "나가다"
+ },
+ {
+  "id": 12,
+  "day": 1,
+  "section": "LC",
+  "word": "bend over",
+  "meaning": "구부리다"
+ },
+ {
+  "id": 13,
+  "day": 1,
+  "section": "LC",
+  "word": "safety vest",
+  "meaning": "안전 조끼"
+ },
+ {
+  "id": 14,
+  "day": 1,
+  "section": "LC",
+  "word": "serve",
+  "meaning": "대접하다"
+ },
+ {
+  "id": 15,
+  "day": 1,
+  "section": "LC",
+  "word": "unfold",
+  "meaning": "펼치다, 펴다"
+ },
+ {
+  "id": 16,
+  "day": 1,
+  "section": "LC",
+  "word": "tie",
+  "meaning": "묶다, 매다"
+ },
+ {
+  "id": 17,
+  "day": 1,
+  "section": "LC",
+  "word": "point at",
+  "meaning": "~을 가리키다"
+ },
+ {
+  "id": 18,
+  "day": 1,
+  "section": "LC",
+  "word": "sign",
+  "meaning": "표지(판)"
+ },
+ {
+  "id": 19,
+  "day": 1,
+  "section": "LC",
+  "word": "frame",
+  "meaning": "틀, 액자"
+ },
+ {
+  "id": 20,
+  "day": 1,
+  "section": "LC",
+  "word": "wrap",
+  "meaning": "감다, 싸다, 두르다"
+ },
+ {
+  "id": 21,
+  "day": 1,
+  "section": "LC",
+  "word": "hammer",
+  "meaning": "망치로 치다"
+ },
+ {
+  "id": 22,
+  "day": 1,
+  "section": "RC",
+  "word": "shift",
+  "meaning": "교대 근무"
+ },
+ {
+  "id": 23,
+  "day": 1,
+  "section": "RC",
+  "word": "goal",
+  "meaning": "목표"
+ },
+ {
+  "id": 24,
+  "day": 1,
+  "section": "RC",
+  "word": "safety regulation",
+  "meaning": "안전 규정"
+ },
+ {
+  "id": 25,
+  "day": 1,
+  "section": "RC",
+  "word": "presentation",
+  "meaning": "발표"
+ },
+ {
+  "id": 26,
+  "day": 1,
+  "section": "RC",
+  "word": "regularly",
+  "meaning": "정기적으로"
+ },
+ {
+  "id": 27,
+  "day": 1,
+  "section": "RC",
+  "word": "supplier",
+  "meaning": "공급업체"
+ },
+ {
+  "id": 28,
+  "day": 1,
+  "section": "RC",
+  "word": "available",
+  "meaning": "이용 가능한"
+ },
+ {
+  "id": 29,
+  "day": 1,
+  "section": "RC",
+  "word": "accountant",
+  "meaning": "회계사"
+ },
+ {
+  "id": 30,
+  "day": 1,
+  "section": "RC",
+  "word": "competent",
+  "meaning": "유능한"
+ },
+ {
+  "id": 31,
+  "day": 1,
+  "section": "RC",
+  "word": "reasonable",
+  "meaning": "합리적인"
+ },
+ {
+  "id": 32,
+  "day": 1,
+  "section": "RC",
+  "word": "feedback",
+  "meaning": "피드백, 의견"
+ },
+ {
+  "id": 33,
+  "day": 1,
+  "section": "RC",
+  "word": "revise",
+  "meaning": "수정하다"
+ },
+ {
+  "id": 34,
+  "day": 1,
+  "section": "RC",
+  "word": "regular hours",
+  "meaning": "정규 영업 시간"
+ },
+ {
+  "id": 35,
+  "day": 1,
+  "section": "RC",
+  "word": "demand",
+  "meaning": "수요"
+ },
+ {
+  "id": 36,
+  "day": 1,
+  "section": "RC",
+  "word": "skilled",
+  "meaning": "숙련된"
+ },
+ {
+  "id": 37,
+  "day": 1,
+  "section": "RC",
+  "word": "access",
+  "meaning": "접근, 이용"
+ },
+ {
+  "id": 38,
+  "day": 1,
+  "section": "RC",
+  "word": "receipt",
+  "meaning": "영수증; 수령, 받음"
+ },
+ {
+  "id": 39,
+  "day": 1,
+  "section": "RC",
+  "word": "local",
+  "meaning": "지역의, 현지의"
+ },
+ {
+  "id": 40,
+  "day": 1,
+  "section": "RC",
+  "word": "banquet facility",
+  "meaning": "연회 시설"
+ },
+ {
+  "id": 41,
+  "day": 1,
+  "section": "RC",
+  "word": "responsible for",
+  "meaning": "~에 책임이 있는"
+ },
+ {
+  "id": 42,
+  "day": 1,
+  "section": "RC",
+  "word": "aspiring",
+  "meaning": "~을 지망하는, 장차 ~이 되려는"
+ },
+ {
+  "id": 43,
+  "day": 2,
+  "section": "LC",
+  "word": "pedestrian",
+  "meaning": "보행자"
+ },
+ {
+  "id": 44,
+  "day": 2,
+  "section": "LC",
+  "word": "side by side",
+  "meaning": "나란히"
+ },
+ {
+  "id": 45,
+  "day": 2,
+  "section": "LC",
+  "word": "polish",
+  "meaning": "(광이 나게) 닦다"
+ },
+ {
+  "id": 46,
+  "day": 2,
+  "section": "LC",
+  "word": "railing",
+  "meaning": "난간"
+ },
+ {
+  "id": 47,
+  "day": 2,
+  "section": "LC",
+  "word": "bush",
+  "meaning": "덤불"
+ },
+ {
+  "id": 48,
+  "day": 2,
+  "section": "LC",
+  "word": "trim",
+  "meaning": "다듬다, 잘라내다"
+ },
+ {
+  "id": 49,
+  "day": 2,
+  "section": "LC",
+  "word": "lean against",
+  "meaning": "~에 기대어져 있다"
+ },
+ {
+  "id": 50,
+  "day": 2,
+  "section": "LC",
+  "word": "be covered with",
+  "meaning": "~로 덮여 있다"
+ },
+ {
+  "id": 51,
+  "day": 2,
+  "section": "LC",
+  "word": "lead to",
+  "meaning": "~로 이어지다"
+ },
+ {
+  "id": 52,
+  "day": 2,
+  "section": "LC",
+  "word": "apron",
+  "meaning": "앞치마"
+ },
+ {
+  "id": 53,
+  "day": 2,
+  "section": "LC",
+  "word": "cash register",
+  "meaning": "(매장 등의) 계산대, 금전 등록기"
+ },
+ {
+  "id": 54,
+  "day": 2,
+  "section": "LC",
+  "word": "ramp",
+  "meaning": "경사로"
+ },
+ {
+  "id": 55,
+  "day": 2,
+  "section": "LC",
+  "word": "banner",
+  "meaning": "현수막"
+ },
+ {
+  "id": 56,
+  "day": 2,
+  "section": "LC",
+  "word": "unoccupied",
+  "meaning": "비어 있는"
+ },
+ {
+  "id": 57,
+  "day": 2,
+  "section": "LC",
+  "word": "carton",
+  "meaning": "포장 상자"
+ },
+ {
+  "id": 58,
+  "day": 2,
+  "section": "LC",
+  "word": "rake",
+  "meaning": "갈퀴질을 하다"
+ },
+ {
+  "id": 59,
+  "day": 2,
+  "section": "LC",
+  "word": "unattended",
+  "meaning": "방치된"
+ },
+ {
+  "id": 60,
+  "day": 2,
+  "section": "LC",
+  "word": "overlook",
+  "meaning": "내려다보다"
+ },
+ {
+  "id": 61,
+  "day": 2,
+  "section": "LC",
+  "word": "fountain",
+  "meaning": "분수대"
+ },
+ {
+  "id": 62,
+  "day": 2,
+  "section": "LC",
+  "word": "greenhouse",
+  "meaning": "온실"
+ },
+ {
+  "id": 63,
+  "day": 2,
+  "section": "LC",
+  "word": "in a row",
+  "meaning": "일렬로"
+ },
+ {
+  "id": 64,
+  "day": 2,
+  "section": "RC",
+  "word": "construction",
+  "meaning": "공사"
+ },
+ {
+  "id": 65,
+  "day": 2,
+  "section": "RC",
+  "word": "satisfaction",
+  "meaning": "만족"
+ },
+ {
+  "id": 66,
+  "day": 2,
+  "section": "RC",
+  "word": "top priority",
+  "meaning": "최우선 순위"
+ },
+ {
+  "id": 67,
+  "day": 2,
+  "section": "RC",
+  "word": "reservation",
+  "meaning": "예약"
+ },
+ {
+  "id": 68,
+  "day": 2,
+  "section": "RC",
+  "word": "manufacturer",
+  "meaning": "제조업체"
+ },
+ {
+  "id": 69,
+  "day": 2,
+  "section": "RC",
+  "word": "supervise",
+  "meaning": "감독하다"
+ },
+ {
+  "id": 70,
+  "day": 2,
+  "section": "RC",
+  "word": "evaluate",
+  "meaning": "평가하다"
+ },
+ {
+  "id": 71,
+  "day": 2,
+  "section": "RC",
+  "word": "transportation",
+  "meaning": "교통, 운송"
+ },
+ {
+  "id": 72,
+  "day": 2,
+  "section": "RC",
+  "word": "launch",
+  "meaning": "시작하다"
+ },
+ {
+  "id": 73,
+  "day": 2,
+  "section": "RC",
+  "word": "regarding",
+  "meaning": "~에 대하여"
+ },
+ {
+  "id": 74,
+  "day": 2,
+  "section": "RC",
+  "word": "job openings",
+  "meaning": "일자리 공석"
+ },
+ {
+  "id": 75,
+  "day": 2,
+  "section": "RC",
+  "word": "assembly line",
+  "meaning": "조립 라인"
+ },
+ {
+  "id": 76,
+  "day": 2,
+  "section": "RC",
+  "word": "warranty certificate",
+  "meaning": "품질 보증서"
+ },
+ {
+  "id": 77,
+  "day": 2,
+  "section": "RC",
+  "word": "permit",
+  "meaning": "허가증"
+ },
+ {
+  "id": 78,
+  "day": 2,
+  "section": "RC",
+  "word": "landscaping",
+  "meaning": "조경(업)"
+ },
+ {
+  "id": 79,
+  "day": 2,
+  "section": "RC",
+  "word": "exceed",
+  "meaning": "초과하다"
+ },
+ {
+  "id": 80,
+  "day": 2,
+  "section": "RC",
+  "word": "response",
+  "meaning": "답장, 대응"
+ },
+ {
+  "id": 81,
+  "day": 2,
+  "section": "RC",
+  "word": "initiative",
+  "meaning": "계획, 주도권, 진취성"
+ },
+ {
+  "id": 82,
+  "day": 2,
+  "section": "RC",
+  "word": "maintenance",
+  "meaning": "유지 보수"
+ },
+ {
+  "id": 83,
+  "day": 2,
+  "section": "RC",
+  "word": "human resource",
+  "meaning": "인사, 인력"
+ },
+ {
+  "id": 84,
+  "day": 2,
+  "section": "RC",
+  "word": "improvement",
+  "meaning": "개선, 향상"
+ },
+ {
+  "id": 85,
+  "day": 3,
+  "section": "LC",
+  "word": "coworker",
+  "meaning": "동료"
+ },
+ {
+  "id": 86,
+  "day": 3,
+  "section": "LC",
+  "word": "keynote speaker",
+  "meaning": "기조 연설자"
+ },
+ {
+  "id": 87,
+  "day": 3,
+  "section": "LC",
+  "word": "personnel department",
+  "meaning": "인사부"
+ },
+ {
+  "id": 88,
+  "day": 3,
+  "section": "LC",
+  "word": "technical support",
+  "meaning": "기술지원"
+ },
+ {
+  "id": 89,
+  "day": 3,
+  "section": "LC",
+  "word": "headquarters",
+  "meaning": "본사"
+ },
+ {
+  "id": 90,
+  "day": 3,
+  "section": "LC",
+  "word": "catering company",
+  "meaning": "출장 요리[케이터링] 업체"
+ },
+ {
+  "id": 91,
+  "day": 3,
+  "section": "LC",
+  "word": "trade show",
+  "meaning": "무역박람회"
+ },
+ {
+  "id": 92,
+  "day": 3,
+  "section": "LC",
+  "word": "rental contract",
+  "meaning": "임대 계약서"
+ },
+ {
+  "id": 93,
+  "day": 3,
+  "section": "LC",
+  "word": "suggest",
+  "meaning": "제안하다"
+ },
+ {
+  "id": 94,
+  "day": 3,
+  "section": "LC",
+  "word": "call for",
+  "meaning": "~을 부르다, ~을 요청하다"
+ },
+ {
+  "id": 95,
+  "day": 3,
+  "section": "LC",
+  "word": "luncheon",
+  "meaning": "오찬"
+ },
+ {
+  "id": 96,
+  "day": 3,
+  "section": "LC",
+  "word": "cafeteria",
+  "meaning": "구내식당"
+ },
+ {
+  "id": 97,
+  "day": 3,
+  "section": "LC",
+  "word": "exhibit",
+  "meaning": "전시회"
+ },
+ {
+  "id": 98,
+  "day": 3,
+  "section": "LC",
+  "word": "proposal",
+  "meaning": "제안"
+ },
+ {
+  "id": 99,
+  "day": 3,
+  "section": "LC",
+  "word": "hire",
+  "meaning": "고용하다"
+ },
+ {
+  "id": 100,
+  "day": 3,
+  "section": "LC",
+  "word": "standard",
+  "meaning": "기준"
+ },
+ {
+  "id": 101,
+  "day": 3,
+  "section": "LC",
+  "word": "open to the public",
+  "meaning": "일반인에게 개방한"
+ },
+ {
+  "id": 102,
+  "day": 3,
+  "section": "LC",
+  "word": "lecture",
+  "meaning": "강연"
+ },
+ {
+  "id": 103,
+  "day": 3,
+  "section": "LC",
+  "word": "charter",
+  "meaning": "전세 내다"
+ },
+ {
+  "id": 104,
+  "day": 3,
+  "section": "LC",
+  "word": "notify",
+  "meaning": "알리다, 통보하다"
+ },
+ {
+  "id": 105,
+  "day": 3,
+  "section": "LC",
+  "word": "keep track of",
+  "meaning": "~을 파악하다,~을 추적하다"
+ },
+ {
+  "id": 106,
+  "day": 3,
+  "section": "RC",
+  "word": "efficient",
+  "meaning": "효율적인"
+ },
+ {
+  "id": 107,
+  "day": 3,
+  "section": "RC",
+  "word": "positive",
+  "meaning": "긍정적인"
+ },
+ {
+  "id": 108,
+  "day": 3,
+  "section": "RC",
+  "word": "application",
+  "meaning": "지원(서), 응용 프로그램"
+ },
+ {
+  "id": 109,
+  "day": 3,
+  "section": "RC",
+  "word": "process",
+  "meaning": "절차, 과정"
+ },
+ {
+  "id": 110,
+  "day": 3,
+  "section": "RC",
+  "word": "complete",
+  "meaning": "완료된, 완성시키다"
+ },
+ {
+  "id": 111,
+  "day": 3,
+  "section": "RC",
+  "word": "suitable",
+  "meaning": "적합한"
+ },
+ {
+  "id": 112,
+  "day": 3,
+  "section": "RC",
+  "word": "eligible",
+  "meaning": "자격이 있는"
+ },
+ {
+  "id": 113,
+  "day": 3,
+  "section": "RC",
+  "word": "donate",
+  "meaning": "기부하다"
+ },
+ {
+  "id": 114,
+  "day": 3,
+  "section": "RC",
+  "word": "charity",
+  "meaning": "자선 단체"
+ },
+ {
+  "id": 115,
+  "day": 3,
+  "section": "RC",
+  "word": "party",
+  "meaning": "계약 당사자"
+ },
+ {
+  "id": 116,
+  "day": 3,
+  "section": "RC",
+  "word": "impressive",
+  "meaning": "인상적인"
+ },
+ {
+  "id": 117,
+  "day": 3,
+  "section": "RC",
+  "word": "informed",
+  "meaning": "잘 아는"
+ },
+ {
+  "id": 118,
+  "day": 3,
+  "section": "RC",
+  "word": "quarter",
+  "meaning": "분기"
+ },
+ {
+  "id": 119,
+  "day": 3,
+  "section": "RC",
+  "word": "attempt",
+  "meaning": "시도"
+ },
+ {
+  "id": 120,
+  "day": 3,
+  "section": "RC",
+  "word": "interest",
+  "meaning": "관심, 흥미"
+ },
+ {
+  "id": 121,
+  "day": 3,
+  "section": "RC",
+  "word": "appliance",
+  "meaning": "가전제품"
+ },
+ {
+  "id": 122,
+  "day": 3,
+  "section": "RC",
+  "word": "attraction",
+  "meaning": "명소"
+ },
+ {
+  "id": 123,
+  "day": 3,
+  "section": "RC",
+  "word": "on time",
+  "meaning": "제시간에, 정시에"
+ },
+ {
+  "id": 124,
+  "day": 3,
+  "section": "RC",
+  "word": "currently",
+  "meaning": "현재"
+ },
+ {
+  "id": 125,
+  "day": 3,
+  "section": "RC",
+  "word": "recently",
+  "meaning": "최근에"
+ },
+ {
+  "id": 126,
+  "day": 3,
+  "section": "RC",
+  "word": "public hearing",
+  "meaning": "공청회"
+ },
+ {
+  "id": 127,
+  "day": 4,
+  "section": "LC",
+  "word": "later today",
+  "meaning": "이따가"
+ },
+ {
+  "id": 128,
+  "day": 4,
+  "section": "LC",
+  "word": "whenever",
+  "meaning": "언제든지"
+ },
+ {
+  "id": 129,
+  "day": 4,
+  "section": "LC",
+  "word": "budget",
+  "meaning": "예산"
+ },
+ {
+  "id": 130,
+  "day": 4,
+  "section": "LC",
+  "word": "travel request",
+  "meaning": "출장 요청서"
+ },
+ {
+  "id": 131,
+  "day": 4,
+  "section": "LC",
+  "word": "upstairs",
+  "meaning": "위층"
+ },
+ {
+  "id": 132,
+  "day": 4,
+  "section": "LC",
+  "word": "out of order",
+  "meaning": "고장 난"
+ },
+ {
+  "id": 133,
+  "day": 4,
+  "section": "LC",
+  "word": "client",
+  "meaning": "고객"
+ },
+ {
+  "id": 134,
+  "day": 4,
+  "section": "LC",
+  "word": "level",
+  "meaning": "(건물 등의) 층"
+ },
+ {
+  "id": 135,
+  "day": 4,
+  "section": "LC",
+  "word": "community center",
+  "meaning": "(지역) 주민 센터"
+ },
+ {
+  "id": 136,
+  "day": 4,
+  "section": "LC",
+  "word": "wing",
+  "meaning": "부속 건물"
+ },
+ {
+  "id": 137,
+  "day": 4,
+  "section": "LC",
+  "word": "crate",
+  "meaning": "(대형 운송용) 나무 상자"
+ },
+ {
+  "id": 138,
+  "day": 4,
+  "section": "LC",
+  "word": "activate",
+  "meaning": "활성화하다"
+ },
+ {
+  "id": 139,
+  "day": 4,
+  "section": "LC",
+  "word": "a variety of",
+  "meaning": "다양한"
+ },
+ {
+  "id": 140,
+  "day": 4,
+  "section": "LC",
+  "word": "greet",
+  "meaning": "맞이하다"
+ },
+ {
+  "id": 141,
+  "day": 4,
+  "section": "LC",
+  "word": "organic",
+  "meaning": "유기농의"
+ },
+ {
+  "id": 142,
+  "day": 4,
+  "section": "LC",
+  "word": "at the latest",
+  "meaning": "늦어도"
+ },
+ {
+  "id": 143,
+  "day": 4,
+  "section": "LC",
+  "word": "press release",
+  "meaning": "보도 자료"
+ },
+ {
+  "id": 144,
+  "day": 4,
+  "section": "LC",
+  "word": "feel better",
+  "meaning": "(기분이나 몸이) 좋아지다"
+ },
+ {
+  "id": 145,
+  "day": 4,
+  "section": "LC",
+  "word": "sign up for",
+  "meaning": "~에 등록하다, ~을 신청하다"
+ },
+ {
+  "id": 146,
+  "day": 4,
+  "section": "LC",
+  "word": "networking",
+  "meaning": "인적 교류, 인맥 형성"
+ },
+ {
+  "id": 147,
+  "day": 4,
+  "section": "LC",
+  "word": "convenient",
+  "meaning": "편리한"
+ },
+ {
+  "id": 148,
+  "day": 4,
+  "section": "RC",
+  "word": "direct",
+  "meaning": "전달하다"
+ },
+ {
+  "id": 149,
+  "day": 4,
+  "section": "RC",
+  "word": "exist",
+  "meaning": "존재하다"
+ },
+ {
+  "id": 150,
+  "day": 4,
+  "section": "RC",
+  "word": "expire",
+  "meaning": "만료되다"
+ },
+ {
+  "id": 151,
+  "day": 4,
+  "section": "RC",
+  "word": "proceed",
+  "meaning": "진행하다"
+ },
+ {
+  "id": 152,
+  "day": 4,
+  "section": "RC",
+  "word": "deal with",
+  "meaning": "~을 다루다"
+ },
+ {
+  "id": 153,
+  "day": 4,
+  "section": "RC",
+  "word": "refer to",
+  "meaning": "~을 참고하다"
+ },
+ {
+  "id": 154,
+  "day": 4,
+  "section": "RC",
+  "word": "rely on",
+  "meaning": "~에 의지하다"
+ },
+ {
+  "id": 155,
+  "day": 4,
+  "section": "RC",
+  "word": "in a timely manner",
+  "meaning": "적시에"
+ },
+ {
+  "id": 156,
+  "day": 4,
+  "section": "RC",
+  "word": "valid",
+  "meaning": "유효한"
+ },
+ {
+  "id": 157,
+  "day": 4,
+  "section": "RC",
+  "word": "confidential",
+  "meaning": "기밀의"
+ },
+ {
+  "id": 158,
+  "day": 4,
+  "section": "RC",
+  "word": "replace",
+  "meaning": "교체하다"
+ },
+ {
+  "id": 159,
+  "day": 4,
+  "section": "RC",
+  "word": "operate",
+  "meaning": "운영하다, 가동하다"
+ },
+ {
+  "id": 160,
+  "day": 4,
+  "section": "RC",
+  "word": "organize",
+  "meaning": "준비하다, 정리하다"
+ },
+ {
+  "id": 161,
+  "day": 4,
+  "section": "RC",
+  "word": "submit",
+  "meaning": "제출하다"
+ },
+ {
+  "id": 162,
+  "day": 4,
+  "section": "RC",
+  "word": "inform",
+  "meaning": "알리다, 통지하다"
+ },
+ {
+  "id": 163,
+  "day": 4,
+  "section": "RC",
+  "word": "assume",
+  "meaning": "맡다, 추정하다"
+ },
+ {
+  "id": 164,
+  "day": 4,
+  "section": "RC",
+  "word": "finalize",
+  "meaning": "마무리짓다"
+ },
+ {
+  "id": 165,
+  "day": 4,
+  "section": "RC",
+  "word": "resource",
+  "meaning": "자원"
+ },
+ {
+  "id": 166,
+  "day": 4,
+  "section": "RC",
+  "word": "standard",
+  "meaning": "표준의, 일반의"
+ },
+ {
+  "id": 167,
+  "day": 4,
+  "section": "RC",
+  "word": "confused",
+  "meaning": "혼란스러워하는"
+ },
+ {
+  "id": 168,
+  "day": 4,
+  "section": "RC",
+  "word": "appropriate",
+  "meaning": "해당하는, 적절한"
+ },
+ {
+  "id": 169,
+  "day": 5,
+  "section": "LC",
+  "word": "broken",
+  "meaning": "고장 난"
+ },
+ {
+  "id": 170,
+  "day": 5,
+  "section": "LC",
+  "word": "conflict",
+  "meaning": "혼란, 갈등"
+ },
+ {
+  "id": 171,
+  "day": 5,
+  "section": "LC",
+  "word": "renovation",
+  "meaning": "수리, 보수"
+ },
+ {
+  "id": 172,
+  "day": 5,
+  "section": "LC",
+  "word": "review",
+  "meaning": "검토, 검토하다"
+ },
+ {
+  "id": 173,
+  "day": 5,
+  "section": "LC",
+  "word": "deadline",
+  "meaning": "마감일, 마감 기한"
+ },
+ {
+  "id": 174,
+  "day": 5,
+  "section": "LC",
+  "word": "urgent",
+  "meaning": "급한"
+ },
+ {
+  "id": 175,
+  "day": 5,
+  "section": "LC",
+  "word": "worth",
+  "meaning": "~의 가치가 있는"
+ },
+ {
+  "id": 176,
+  "day": 5,
+  "section": "LC",
+  "word": "chronological",
+  "meaning": "연대순의"
+ },
+ {
+  "id": 177,
+  "day": 5,
+  "section": "LC",
+  "word": "private",
+  "meaning": "사적인"
+ },
+ {
+  "id": 178,
+  "day": 5,
+  "section": "LC",
+  "word": "get to",
+  "meaning": "~에 도착하다"
+ },
+ {
+  "id": 179,
+  "day": 5,
+  "section": "LC",
+  "word": "furniture",
+  "meaning": "가구"
+ },
+ {
+  "id": 180,
+  "day": 5,
+  "section": "LC",
+  "word": "armchair",
+  "meaning": "안락의자"
+ },
+ {
+  "id": 181,
+  "day": 5,
+  "section": "LC",
+  "word": "order",
+  "meaning": "주문하다"
+ },
+ {
+  "id": 182,
+  "day": 5,
+  "section": "LC",
+  "word": "instead of",
+  "meaning": "~ 대신, ~이 아니라"
+ },
+ {
+  "id": 183,
+  "day": 5,
+  "section": "LC",
+  "word": "set",
+  "meaning": "놓다, 설정하다"
+ },
+ {
+  "id": 184,
+  "day": 5,
+  "section": "LC",
+  "word": "carry",
+  "meaning": "(가게에서 물건을) 취급하다"
+ },
+ {
+  "id": 185,
+  "day": 5,
+  "section": "LC",
+  "word": "have trouble -ing",
+  "meaning": "~하는 데 문제를 겪다"
+ },
+ {
+  "id": 186,
+  "day": 5,
+  "section": "LC",
+  "word": "create",
+  "meaning": "만들어 내다"
+ },
+ {
+  "id": 187,
+  "day": 5,
+  "section": "LC",
+  "word": "turn up",
+  "meaning": "소리를 크게 하다"
+ },
+ {
+  "id": 188,
+  "day": 5,
+  "section": "LC",
+  "word": "dim",
+  "meaning": "흐릿한, 어둑한"
+ },
+ {
+  "id": 189,
+  "day": 5,
+  "section": "LC",
+  "word": "manual",
+  "meaning": "설명서"
+ },
+ {
+  "id": 190,
+  "day": 5,
+  "section": "RC",
+  "word": "usually",
+  "meaning": "보통"
+ },
+ {
+  "id": 191,
+  "day": 5,
+  "section": "RC",
+  "word": "frequently",
+  "meaning": "자주, 빈번하게"
+ },
+ {
+  "id": 192,
+  "day": 5,
+  "section": "RC",
+  "word": "generally",
+  "meaning": "일반적으로"
+ },
+ {
+  "id": 193,
+  "day": 5,
+  "section": "RC",
+  "word": "at the moment",
+  "meaning": "지금"
+ },
+ {
+  "id": 194,
+  "day": 5,
+  "section": "RC",
+  "word": "previously",
+  "meaning": "이전에"
+ },
+ {
+  "id": 195,
+  "day": 5,
+  "section": "RC",
+  "word": "shortly",
+  "meaning": "곧"
+ },
+ {
+  "id": 196,
+  "day": 5,
+  "section": "RC",
+  "word": "as of",
+  "meaning": "~부터"
+ },
+ {
+  "id": 197,
+  "day": 5,
+  "section": "RC",
+  "word": "commute",
+  "meaning": "통근하다"
+ },
+ {
+  "id": 198,
+  "day": 5,
+  "section": "RC",
+  "word": "city council",
+  "meaning": "시 의회"
+ },
+ {
+  "id": 199,
+  "day": 5,
+  "section": "RC",
+  "word": "presently",
+  "meaning": "현재"
+ },
+ {
+  "id": 200,
+  "day": 5,
+  "section": "RC",
+  "word": "expand",
+  "meaning": "확장하다"
+ },
+ {
+  "id": 201,
+  "day": 5,
+  "section": "RC",
+  "word": "operations",
+  "meaning": "업무, 사업 운영"
+ },
+ {
+  "id": 202,
+  "day": 5,
+  "section": "RC",
+  "word": "go through",
+  "meaning": "~을 겪다"
+ },
+ {
+  "id": 203,
+  "day": 5,
+  "section": "RC",
+  "word": "establish",
+  "meaning": "설립하다"
+ },
+ {
+  "id": 204,
+  "day": 5,
+  "section": "RC",
+  "word": "growth",
+  "meaning": "성장"
+ },
+ {
+  "id": 205,
+  "day": 5,
+  "section": "RC",
+  "word": "bill",
+  "meaning": "청구서"
+ },
+ {
+  "id": 206,
+  "day": 5,
+  "section": "RC",
+  "word": "delivery",
+  "meaning": "배송, 배달"
+ },
+ {
+  "id": 207,
+  "day": 5,
+  "section": "RC",
+  "word": "recommend",
+  "meaning": "추천하다"
+ },
+ {
+  "id": 208,
+  "day": 5,
+  "section": "RC",
+  "word": "approve",
+  "meaning": "승인하다"
+ },
+ {
+  "id": 209,
+  "day": 5,
+  "section": "RC",
+  "word": "award",
+  "meaning": "수여하다"
+ },
+ {
+  "id": 210,
+  "day": 5,
+  "section": "RC",
+  "word": "implement",
+  "meaning": "시행하다"
+ },
+ {
+  "id": 211,
+  "day": 6,
+  "section": "LC",
+  "word": "postpone",
+  "meaning": "연기하다, 미루다"
+ },
+ {
+  "id": 212,
+  "day": 6,
+  "section": "LC",
+  "word": "investment",
+  "meaning": "투자"
+ },
+ {
+  "id": 213,
+  "day": 6,
+  "section": "LC",
+  "word": "strategy",
+  "meaning": "전략"
+ },
+ {
+  "id": 214,
+  "day": 6,
+  "section": "LC",
+  "word": "definitely",
+  "meaning": "분명"
+ },
+ {
+  "id": 215,
+  "day": 6,
+  "section": "LC",
+  "word": "recycle",
+  "meaning": "재활용하다"
+ },
+ {
+  "id": 216,
+  "day": 6,
+  "section": "LC",
+  "word": "branch",
+  "meaning": "지점, 지사"
+ },
+ {
+  "id": 217,
+  "day": 6,
+  "section": "LC",
+  "word": "prepare",
+  "meaning": "준비하다"
+ },
+ {
+  "id": 218,
+  "day": 6,
+  "section": "LC",
+  "word": "ask for",
+  "meaning": "~을 요청하다, 주문하다"
+ },
+ {
+  "id": 219,
+  "day": 6,
+  "section": "LC",
+  "word": "would like to",
+  "meaning": "~하고 싶다"
+ },
+ {
+  "id": 220,
+  "day": 6,
+  "section": "LC",
+  "word": "credit",
+  "meaning": "학점, 신용 (거래)"
+ },
+ {
+  "id": 221,
+  "day": 6,
+  "section": "LC",
+  "word": "graduate",
+  "meaning": "졸업하다"
+ },
+ {
+  "id": 222,
+  "day": 6,
+  "section": "LC",
+  "word": "near",
+  "meaning": "~ 근처에"
+ },
+ {
+  "id": 223,
+  "day": 6,
+  "section": "LC",
+  "word": "across",
+  "meaning": "~ 건너편에, ~을 가로질러"
+ },
+ {
+  "id": 224,
+  "day": 6,
+  "section": "LC",
+  "word": "gym",
+  "meaning": "체육관, 헬스클럽"
+ },
+ {
+  "id": 225,
+  "day": 6,
+  "section": "LC",
+  "word": "trash",
+  "meaning": "쓰레기"
+ },
+ {
+  "id": 226,
+  "day": 6,
+  "section": "LC",
+  "word": "collect",
+  "meaning": "모으다"
+ },
+ {
+  "id": 227,
+  "day": 6,
+  "section": "LC",
+  "word": "participant",
+  "meaning": "참가자"
+ },
+ {
+  "id": 228,
+  "day": 6,
+  "section": "LC",
+  "word": "set up",
+  "meaning": "설치하다, 설정하다, 마련하다"
+ },
+ {
+  "id": 229,
+  "day": 6,
+  "section": "LC",
+  "word": "play",
+  "meaning": "연극"
+ },
+ {
+  "id": 230,
+  "day": 6,
+  "section": "LC",
+  "word": "expedited shipping",
+  "meaning": "특급[신속] 배송"
+ },
+ {
+  "id": 231,
+  "day": 6,
+  "section": "LC",
+  "word": "carpenter",
+  "meaning": "목수"
+ },
+ {
+  "id": 232,
+  "day": 6,
+  "section": "RC",
+  "word": "essential",
+  "meaning": "필수적인"
+ },
+ {
+  "id": 233,
+  "day": 6,
+  "section": "RC",
+  "word": "relationship",
+  "meaning": "관계"
+ },
+ {
+  "id": 234,
+  "day": 6,
+  "section": "RC",
+  "word": "honor",
+  "meaning": "기리다"
+ },
+ {
+  "id": 235,
+  "day": 6,
+  "section": "RC",
+  "word": "reimburse",
+  "meaning": "상환하다, 변제하다"
+ },
+ {
+  "id": 236,
+  "day": 6,
+  "section": "RC",
+  "word": "congestion",
+  "meaning": "혼잡"
+ },
+ {
+  "id": 237,
+  "day": 6,
+  "section": "RC",
+  "word": "encourage",
+  "meaning": "독려하다"
+ },
+ {
+  "id": 238,
+  "day": 6,
+  "section": "RC",
+  "word": "sales associate",
+  "meaning": "영업 사원"
+ },
+ {
+  "id": 239,
+  "day": 6,
+  "section": "RC",
+  "word": "laboratory",
+  "meaning": "실험실"
+ },
+ {
+  "id": 240,
+  "day": 6,
+  "section": "RC",
+  "word": "patron",
+  "meaning": "고객"
+ },
+ {
+  "id": 241,
+  "day": 6,
+  "section": "RC",
+  "word": "diverse",
+  "meaning": "다양한"
+ },
+ {
+  "id": 242,
+  "day": 6,
+  "section": "RC",
+  "word": "amount",
+  "meaning": "양"
+ },
+ {
+  "id": 243,
+  "day": 6,
+  "section": "RC",
+  "word": "lower",
+  "meaning": "낮추다"
+ },
+ {
+  "id": 244,
+  "day": 6,
+  "section": "RC",
+  "word": "rising",
+  "meaning": "오르는, 증가하는"
+ },
+ {
+  "id": 245,
+  "day": 6,
+  "section": "RC",
+  "word": "secure",
+  "meaning": "안전한"
+ },
+ {
+  "id": 246,
+  "day": 6,
+  "section": "RC",
+  "word": "accomplishment",
+  "meaning": "업적, 공적"
+ },
+ {
+  "id": 247,
+  "day": 6,
+  "section": "RC",
+  "word": "distinguished",
+  "meaning": "우수한, 유명한"
+ },
+ {
+  "id": 248,
+  "day": 6,
+  "section": "RC",
+  "word": "retire",
+  "meaning": "은퇴하다"
+ },
+ {
+  "id": 249,
+  "day": 6,
+  "section": "RC",
+  "word": "probable",
+  "meaning": "유망한"
+ },
+ {
+  "id": 250,
+  "day": 6,
+  "section": "RC",
+  "word": "comply with",
+  "meaning": "~을 준수하다"
+ },
+ {
+  "id": 251,
+  "day": 6,
+  "section": "RC",
+  "word": "include",
+  "meaning": "포함하다"
+ },
+ {
+  "id": 252,
+  "day": 6,
+  "section": "RC",
+  "word": "circulation",
+  "meaning": "유통, 배포"
+ },
+ {
+  "id": 253,
+  "day": 7,
+  "section": "LC",
+  "word": "mailroom",
+  "meaning": "우편실"
+ },
+ {
+  "id": 254,
+  "day": 7,
+  "section": "LC",
+  "word": "supply room",
+  "meaning": "비품실"
+ },
+ {
+  "id": 255,
+  "day": 7,
+  "section": "LC",
+  "word": "protective glasses",
+  "meaning": "보호 안경"
+ },
+ {
+  "id": 256,
+  "day": 7,
+  "section": "LC",
+  "word": "item list",
+  "meaning": "물품 명세서"
+ },
+ {
+  "id": 257,
+  "day": 7,
+  "section": "LC",
+  "word": "under warranty",
+  "meaning": "보증 기간인"
+ },
+ {
+  "id": 258,
+  "day": 7,
+  "section": "LC",
+  "word": "videoconference",
+  "meaning": "화상 회의"
+ },
+ {
+  "id": 259,
+  "day": 7,
+  "section": "LC",
+  "word": "candidate",
+  "meaning": "지원자, 후보자"
+ },
+ {
+  "id": 260,
+  "day": 7,
+  "section": "LC",
+  "word": "out of town",
+  "meaning": "시내를 벗어난"
+ },
+ {
+  "id": 261,
+  "day": 7,
+  "section": "LC",
+  "word": "arrange",
+  "meaning": "마련하다, 처리하다"
+ },
+ {
+  "id": 262,
+  "day": 7,
+  "section": "LC",
+  "word": "ship",
+  "meaning": "출하하다, 운송하다"
+ },
+ {
+  "id": 263,
+  "day": 7,
+  "section": "LC",
+  "word": "rather",
+  "meaning": "약간, 상당히"
+ },
+ {
+  "id": 264,
+  "day": 7,
+  "section": "LC",
+  "word": "tight",
+  "meaning": "(옷이 몸에) 꽉 끼는"
+ },
+ {
+  "id": 265,
+  "day": 7,
+  "section": "LC",
+  "word": "fair",
+  "meaning": "공정한, 타당한"
+ },
+ {
+  "id": 266,
+  "day": 7,
+  "section": "LC",
+  "word": "run out",
+  "meaning": "다 떨어지다"
+ },
+ {
+  "id": 267,
+  "day": 7,
+  "section": "LC",
+  "word": "post",
+  "meaning": "게시하다"
+ },
+ {
+  "id": 268,
+  "day": 7,
+  "section": "LC",
+  "word": "bulletin board",
+  "meaning": "게시판"
+ },
+ {
+  "id": 269,
+  "day": 7,
+  "section": "LC",
+  "word": "belong to",
+  "meaning": "~에 속하다"
+ },
+ {
+  "id": 270,
+  "day": 7,
+  "section": "LC",
+  "word": "coordinator",
+  "meaning": "진행 담당자"
+ },
+ {
+  "id": 271,
+  "day": 7,
+  "section": "LC",
+  "word": "remodel",
+  "meaning": "개조하다, 새단장하다"
+ },
+ {
+  "id": 272,
+  "day": 7,
+  "section": "LC",
+  "word": "be supposed to",
+  "meaning": "~하기로 되어 있다,~라고 한다"
+ },
+ {
+  "id": 273,
+  "day": 7,
+  "section": "LC",
+  "word": "inspector",
+  "meaning": "조사관"
+ },
+ {
+  "id": 274,
+  "day": 7,
+  "section": "RC",
+  "word": "growing",
+  "meaning": "증가하는"
+ },
+ {
+  "id": 275,
+  "day": 7,
+  "section": "RC",
+  "word": "leading supplier",
+  "meaning": "선도적인 공급업체"
+ },
+ {
+  "id": 276,
+  "day": 7,
+  "section": "RC",
+  "word": "existing",
+  "meaning": "기존의"
+ },
+ {
+  "id": 277,
+  "day": 7,
+  "section": "RC",
+  "word": "adjust",
+  "meaning": "조절하다"
+ },
+ {
+  "id": 278,
+  "day": 7,
+  "section": "RC",
+  "word": "rapidly",
+  "meaning": "빠르게, 급격히"
+ },
+ {
+  "id": 279,
+  "day": 7,
+  "section": "RC",
+  "word": "lasting impression",
+  "meaning": "지속되는 인상"
+ },
+ {
+  "id": 280,
+  "day": 7,
+  "section": "RC",
+  "word": "promising",
+  "meaning": "유망한"
+ },
+ {
+  "id": 281,
+  "day": 7,
+  "section": "RC",
+  "word": "remaining inventory",
+  "meaning": "남아 있는 재고"
+ },
+ {
+  "id": 282,
+  "day": 7,
+  "section": "RC",
+  "word": "detailed",
+  "meaning": "자세한"
+ },
+ {
+  "id": 283,
+  "day": 7,
+  "section": "RC",
+  "word": "desired",
+  "meaning": "바라던"
+ },
+ {
+  "id": 284,
+  "day": 7,
+  "section": "RC",
+  "word": "proposed initiative",
+  "meaning": "제안된 계획안"
+ },
+ {
+  "id": 285,
+  "day": 7,
+  "section": "RC",
+  "word": "qualified",
+  "meaning": "자격을 갖춘"
+ },
+ {
+  "id": 286,
+  "day": 7,
+  "section": "RC",
+  "word": "affect",
+  "meaning": "영향을 미치다"
+ },
+ {
+  "id": 287,
+  "day": 7,
+  "section": "RC",
+  "word": "embarrassed",
+  "meaning": "난처한"
+ },
+ {
+  "id": 288,
+  "day": 7,
+  "section": "RC",
+  "word": "interesting",
+  "meaning": "흥미롭게 하는"
+ },
+ {
+  "id": 289,
+  "day": 7,
+  "section": "RC",
+  "word": "spacious",
+  "meaning": "널찍한"
+ },
+ {
+  "id": 290,
+  "day": 7,
+  "section": "RC",
+  "word": "profitability",
+  "meaning": "수익성"
+ },
+ {
+  "id": 291,
+  "day": 7,
+  "section": "RC",
+  "word": "adjacent to the city",
+  "meaning": "도시에 인접한"
+ },
+ {
+  "id": 292,
+  "day": 7,
+  "section": "RC",
+  "word": "regionally",
+  "meaning": "국지적으로, 지방으로"
+ },
+ {
+  "id": 293,
+  "day": 7,
+  "section": "RC",
+  "word": "section",
+  "meaning": "부분"
+ },
+ {
+  "id": 294,
+  "day": 7,
+  "section": "RC",
+  "word": "industrial",
+  "meaning": "산업의, 공업의"
+ },
+ {
+  "id": 295,
+  "day": 8,
+  "section": "LC",
+  "word": "training",
+  "meaning": "교육, 훈련"
+ },
+ {
+  "id": 296,
+  "day": 8,
+  "section": "LC",
+  "word": "company directory",
+  "meaning": "회사 명부"
+ },
+ {
+  "id": 297,
+  "day": 8,
+  "section": "LC",
+  "word": "route",
+  "meaning": "길, 경로"
+ },
+ {
+  "id": 298,
+  "day": 8,
+  "section": "LC",
+  "word": "technician",
+  "meaning": "기술자, 기술 전문가"
+ },
+ {
+  "id": 299,
+  "day": 8,
+  "section": "LC",
+  "word": "blender",
+  "meaning": "믹서기"
+ },
+ {
+  "id": 300,
+  "day": 8,
+  "section": "LC",
+  "word": "performance",
+  "meaning": "공연"
+ },
+ {
+  "id": 301,
+  "day": 8,
+  "section": "LC",
+  "word": "coat",
+  "meaning": "칠, 겹"
+ },
+ {
+  "id": 302,
+  "day": 8,
+  "section": "LC",
+  "word": "translate",
+  "meaning": "번역하다"
+ },
+ {
+  "id": 303,
+  "day": 8,
+  "section": "LC",
+  "word": "look into",
+  "meaning": "~을 조사하다"
+ },
+ {
+  "id": 304,
+  "day": 8,
+  "section": "LC",
+  "word": "sign-in sheet",
+  "meaning": "출석부, 출석 확인용 명부"
+ },
+ {
+  "id": 305,
+  "day": 8,
+  "section": "LC",
+  "word": "shut down",
+  "meaning": "문을 닫다, 폐쇄하다"
+ },
+ {
+  "id": 306,
+  "day": 8,
+  "section": "LC",
+  "word": "factory",
+  "meaning": "공장"
+ },
+ {
+  "id": 307,
+  "day": 8,
+  "section": "LC",
+  "word": "latest",
+  "meaning": "가장 최근의"
+ },
+ {
+  "id": 308,
+  "day": 8,
+  "section": "LC",
+  "word": "be scheduled to",
+  "meaning": "~할 예정이다"
+ },
+ {
+  "id": 309,
+  "day": 8,
+  "section": "LC",
+  "word": "meal",
+  "meaning": "식사"
+ },
+ {
+  "id": 310,
+  "day": 8,
+  "section": "LC",
+  "word": "deal",
+  "meaning": "거래"
+ },
+ {
+  "id": 311,
+  "day": 8,
+  "section": "LC",
+  "word": "prescription",
+  "meaning": "처방전, 처방된 약"
+ },
+ {
+  "id": 312,
+  "day": 8,
+  "section": "LC",
+  "word": "work well",
+  "meaning": "효과가 있다"
+ },
+ {
+  "id": 313,
+  "day": 8,
+  "section": "LC",
+  "word": "plan",
+  "meaning": "계획, 약정, 요금제"
+ },
+ {
+  "id": 314,
+  "day": 8,
+  "section": "LC",
+  "word": "location",
+  "meaning": "장소, 위치"
+ },
+ {
+  "id": 315,
+  "day": 8,
+  "section": "LC",
+  "word": "promotion",
+  "meaning": "홍보, 승진, 진급"
+ },
+ {
+  "id": 316,
+  "day": 8,
+  "section": "RC",
+  "word": "in person",
+  "meaning": "직접, 대면으로"
+ },
+ {
+  "id": 317,
+  "day": 8,
+  "section": "RC",
+  "word": "at all times",
+  "meaning": "항상"
+ },
+ {
+  "id": 318,
+  "day": 8,
+  "section": "RC",
+  "word": "prior to",
+  "meaning": "~ 전에"
+ },
+ {
+  "id": 319,
+  "day": 8,
+  "section": "RC",
+  "word": "throughout the year",
+  "meaning": "일 년 내내"
+ },
+ {
+  "id": 320,
+  "day": 8,
+  "section": "RC",
+  "word": "negotiation",
+  "meaning": "협상"
+ },
+ {
+  "id": 321,
+  "day": 8,
+  "section": "RC",
+  "word": "behind schedule",
+  "meaning": "예정보다 늦게"
+ },
+ {
+  "id": 322,
+  "day": 8,
+  "section": "RC",
+  "word": "take place",
+  "meaning": "열리다"
+ },
+ {
+  "id": 323,
+  "day": 8,
+  "section": "RC",
+  "word": "with ease",
+  "meaning": "쉽게"
+ },
+ {
+  "id": 324,
+  "day": 8,
+  "section": "RC",
+  "word": "step down",
+  "meaning": "사직하다"
+ },
+ {
+  "id": 325,
+  "day": 8,
+  "section": "RC",
+  "word": "advance notice",
+  "meaning": "사전 공지"
+ },
+ {
+  "id": 326,
+  "day": 8,
+  "section": "RC",
+  "word": "according to",
+  "meaning": "~에 따르면"
+ },
+ {
+  "id": 327,
+  "day": 8,
+  "section": "RC",
+  "word": "across from",
+  "meaning": "~의 맞은편에"
+ },
+ {
+  "id": 328,
+  "day": 8,
+  "section": "RC",
+  "word": "considering",
+  "meaning": "~을 고려하면"
+ },
+ {
+  "id": 329,
+  "day": 8,
+  "section": "RC",
+  "word": "issue",
+  "meaning": "문제, 사안"
+ },
+ {
+  "id": 330,
+  "day": 8,
+  "section": "RC",
+  "word": "evaluation",
+  "meaning": "평가"
+ },
+ {
+  "id": 331,
+  "day": 8,
+  "section": "RC",
+  "word": "effort",
+  "meaning": "노력"
+ },
+ {
+  "id": 332,
+  "day": 8,
+  "section": "RC",
+  "word": "quality",
+  "meaning": "품질"
+ },
+ {
+  "id": 333,
+  "day": 8,
+  "section": "RC",
+  "word": "pharmacy",
+  "meaning": "약국"
+ },
+ {
+  "id": 334,
+  "day": 8,
+  "section": "RC",
+  "word": "merchandise",
+  "meaning": "상품, 물품"
+ },
+ {
+  "id": 335,
+  "day": 8,
+  "section": "RC",
+  "word": "remote",
+  "meaning": "먼, 외딴"
+ },
+ {
+  "id": 336,
+  "day": 8,
+  "section": "RC",
+  "word": "extensive",
+  "meaning": "광범위한"
+ },
+ {
+  "id": 337,
+  "day": 9,
+  "section": "LC",
+  "word": "assemble",
+  "meaning": "정리하다, 조립하다"
+ },
+ {
+  "id": 338,
+  "day": 9,
+  "section": "LC",
+  "word": "overview",
+  "meaning": "개요"
+ },
+ {
+  "id": 339,
+  "day": 9,
+  "section": "LC",
+  "word": "survey",
+  "meaning": "설문 조사"
+ },
+ {
+  "id": 340,
+  "day": 9,
+  "section": "LC",
+  "word": "elect",
+  "meaning": "뽑다, 선출하다"
+ },
+ {
+  "id": 341,
+  "day": 9,
+  "section": "LC",
+  "word": "jewelry",
+  "meaning": "보석류"
+ },
+ {
+  "id": 342,
+  "day": 9,
+  "section": "LC",
+  "word": "competition",
+  "meaning": "경쟁"
+ },
+ {
+  "id": 343,
+  "day": 9,
+  "section": "LC",
+  "word": "good fit",
+  "meaning": "적임자"
+ },
+ {
+  "id": 344,
+  "day": 9,
+  "section": "LC",
+  "word": "short -staffed",
+  "meaning": "일손이 부족한"
+ },
+ {
+  "id": 345,
+  "day": 9,
+  "section": "LC",
+  "word": "agenda",
+  "meaning": "안건"
+ },
+ {
+  "id": 346,
+  "day": 9,
+  "section": "LC",
+  "word": "come up with",
+  "meaning": "~을 생각해 내다"
+ },
+ {
+  "id": 347,
+  "day": 9,
+  "section": "LC",
+  "word": "press conference",
+  "meaning": "기자 회견"
+ },
+ {
+  "id": 348,
+  "day": 9,
+  "section": "LC",
+  "word": "reschedule",
+  "meaning": "일정을 바꾸다"
+ },
+ {
+  "id": 349,
+  "day": 9,
+  "section": "LC",
+  "word": "estimate",
+  "meaning": "견적서, 추정치"
+ },
+ {
+  "id": 350,
+  "day": 9,
+  "section": "LC",
+  "word": "vendor",
+  "meaning": "상인, 거래처"
+ },
+ {
+  "id": 351,
+  "day": 9,
+  "section": "LC",
+  "word": "demonstrate",
+  "meaning": "시연하다"
+ },
+ {
+  "id": 352,
+  "day": 9,
+  "section": "LC",
+  "word": "gift certificate",
+  "meaning": "상품권"
+ },
+ {
+  "id": 353,
+  "day": 9,
+  "section": "LC",
+  "word": "decline",
+  "meaning": "하락하다"
+ },
+ {
+  "id": 354,
+  "day": 9,
+  "section": "LC",
+  "word": "expired",
+  "meaning": "만료된"
+ },
+ {
+  "id": 355,
+  "day": 9,
+  "section": "LC",
+  "word": "representative",
+  "meaning": "직원, 대표자"
+ },
+ {
+  "id": 356,
+  "day": 9,
+  "section": "LC",
+  "word": "applicable",
+  "meaning": "해당되는"
+ },
+ {
+  "id": 357,
+  "day": 9,
+  "section": "LC",
+  "word": "broadcasting",
+  "meaning": "방송"
+ },
+ {
+  "id": 358,
+  "day": 9,
+  "section": "RC",
+  "word": "steady",
+  "meaning": "꾸준한"
+ },
+ {
+  "id": 359,
+  "day": 9,
+  "section": "RC",
+  "word": "relaxing",
+  "meaning": "편안한"
+ },
+ {
+  "id": 360,
+  "day": 9,
+  "section": "RC",
+  "word": "elegant",
+  "meaning": "우아한"
+ },
+ {
+  "id": 361,
+  "day": 9,
+  "section": "RC",
+  "word": "secretary",
+  "meaning": "비서"
+ },
+ {
+  "id": 362,
+  "day": 9,
+  "section": "RC",
+  "word": "stop by",
+  "meaning": "들르다"
+ },
+ {
+  "id": 363,
+  "day": 9,
+  "section": "RC",
+  "word": "harmful",
+  "meaning": "유해한"
+ },
+ {
+  "id": 364,
+  "day": 9,
+  "section": "RC",
+  "word": "environment",
+  "meaning": "환경"
+ },
+ {
+  "id": 365,
+  "day": 9,
+  "section": "RC",
+  "word": "indicate",
+  "meaning": "나타내다"
+ },
+ {
+  "id": 366,
+  "day": 9,
+  "section": "RC",
+  "word": "depend on",
+  "meaning": "~에 달려 있다"
+ },
+ {
+  "id": 367,
+  "day": 9,
+  "section": "RC",
+  "word": "savings account",
+  "meaning": "저축 예금"
+ },
+ {
+  "id": 368,
+  "day": 9,
+  "section": "RC",
+  "word": "figure",
+  "meaning": "수치"
+ },
+ {
+  "id": 369,
+  "day": 9,
+  "section": "RC",
+  "word": "inspiring",
+  "meaning": "고무적인"
+ },
+ {
+  "id": 370,
+  "day": 9,
+  "section": "RC",
+  "word": "out of stock",
+  "meaning": "재고가 없는"
+ },
+ {
+  "id": 371,
+  "day": 9,
+  "section": "RC",
+  "word": "attendance",
+  "meaning": "참석자 수; 출석"
+ },
+ {
+  "id": 372,
+  "day": 9,
+  "section": "RC",
+  "word": "automatically",
+  "meaning": "자동으로"
+ },
+ {
+  "id": 373,
+  "day": 9,
+  "section": "RC",
+  "word": "author",
+  "meaning": "저자"
+ },
+ {
+  "id": 374,
+  "day": 9,
+  "section": "RC",
+  "word": "turn in",
+  "meaning": "제출하다"
+ },
+ {
+  "id": 375,
+  "day": 9,
+  "section": "RC",
+  "word": "undergo",
+  "meaning": "받다, 겪다"
+ },
+ {
+  "id": 376,
+  "day": 9,
+  "section": "RC",
+  "word": "typically",
+  "meaning": "보통, 일반적으로"
+ },
+ {
+  "id": 377,
+  "day": 9,
+  "section": "RC",
+  "word": "guarantee",
+  "meaning": "보장하다"
+ },
+ {
+  "id": 378,
+  "day": 9,
+  "section": "RC",
+  "word": "requirement",
+  "meaning": "요건, 필수 조건"
+ },
+ {
+  "id": 379,
+  "day": 10,
+  "section": "LC",
+  "word": "delay",
+  "meaning": "지연"
+ },
+ {
+  "id": 380,
+  "day": 10,
+  "section": "LC",
+  "word": "incorrect",
+  "meaning": "부정확한"
+ },
+ {
+  "id": 381,
+  "day": 10,
+  "section": "LC",
+  "word": "loan",
+  "meaning": "대출"
+ },
+ {
+  "id": 382,
+  "day": 10,
+  "section": "LC",
+  "word": "significant",
+  "meaning": "상당한, 많은"
+ },
+ {
+  "id": 383,
+  "day": 10,
+  "section": "LC",
+  "word": "equipment",
+  "meaning": "장비"
+ },
+ {
+  "id": 384,
+  "day": 10,
+  "section": "LC",
+  "word": "invoice",
+  "meaning": "거래 명세서"
+ },
+ {
+  "id": 385,
+  "day": 10,
+  "section": "LC",
+  "word": "voucher",
+  "meaning": "쿠폰, 상품권"
+ },
+ {
+  "id": 386,
+  "day": 10,
+  "section": "LC",
+  "word": "refund",
+  "meaning": "환불(액)"
+ },
+ {
+  "id": 387,
+  "day": 10,
+  "section": "LC",
+  "word": "policy",
+  "meaning": "정책, 방침"
+ },
+ {
+  "id": 388,
+  "day": 10,
+  "section": "LC",
+  "word": "properly",
+  "meaning": "제대로"
+ },
+ {
+  "id": 389,
+  "day": 10,
+  "section": "LC",
+  "word": "document",
+  "meaning": "서류, 문서"
+ },
+ {
+  "id": 390,
+  "day": 10,
+  "section": "LC",
+  "word": "notification",
+  "meaning": "통보, 알림"
+ },
+ {
+  "id": 391,
+  "day": 10,
+  "section": "LC",
+  "word": "assistant",
+  "meaning": "조수, 비서"
+ },
+ {
+  "id": 392,
+  "day": 10,
+  "section": "LC",
+  "word": "venue",
+  "meaning": "장소"
+ },
+ {
+  "id": 393,
+  "day": 10,
+  "section": "LC",
+  "word": "company outing",
+  "meaning": "회사 야유회"
+ },
+ {
+  "id": 394,
+  "day": 10,
+  "section": "LC",
+  "word": "itinerary",
+  "meaning": "일정(표)"
+ },
+ {
+  "id": 395,
+  "day": 10,
+  "section": "LC",
+  "word": "accommodations",
+  "meaning": "숙박 시설, 숙소"
+ },
+ {
+  "id": 396,
+  "day": 10,
+  "section": "LC",
+  "word": "weather forecast",
+  "meaning": "일기 예보"
+ },
+ {
+  "id": 397,
+  "day": 10,
+  "section": "LC",
+  "word": "accounting",
+  "meaning": "회계[경리](부)"
+ },
+ {
+  "id": 398,
+  "day": 10,
+  "section": "LC",
+  "word": "crack",
+  "meaning": "깨지다, 금이 가다"
+ },
+ {
+  "id": 399,
+  "day": 10,
+  "section": "LC",
+  "word": "shortage",
+  "meaning": "부족"
+ },
+ {
+  "id": 400,
+  "day": 10,
+  "section": "RC",
+  "word": "afterwards",
+  "meaning": "나중에, 그 뒤에"
+ },
+ {
+  "id": 401,
+  "day": 10,
+  "section": "RC",
+  "word": "register",
+  "meaning": "등록하다"
+ },
+ {
+  "id": 402,
+  "day": 10,
+  "section": "RC",
+  "word": "refreshments",
+  "meaning": "다과"
+ },
+ {
+  "id": 403,
+  "day": 10,
+  "section": "RC",
+  "word": "retreat",
+  "meaning": "휴양"
+ },
+ {
+  "id": 404,
+  "day": 10,
+  "section": "RC",
+  "word": "well -known",
+  "meaning": "유명한"
+ },
+ {
+  "id": 405,
+  "day": 10,
+  "section": "RC",
+  "word": "name",
+  "meaning": "이름, 이름을 말하다"
+ },
+ {
+  "id": 406,
+  "day": 10,
+  "section": "RC",
+  "word": "influence",
+  "meaning": "영향을 미치다"
+ },
+ {
+  "id": 407,
+  "day": 10,
+  "section": "RC",
+  "word": "enrollment",
+  "meaning": "등록"
+ },
+ {
+  "id": 408,
+  "day": 10,
+  "section": "RC",
+  "word": "occur",
+  "meaning": "발생하다"
+ },
+ {
+  "id": 409,
+  "day": 10,
+  "section": "RC",
+  "word": "scenery",
+  "meaning": "경치, 풍경"
+ },
+ {
+  "id": 410,
+  "day": 10,
+  "section": "RC",
+  "word": "be aligned with",
+  "meaning": "~와 부합되다, ~와 일치하다"
+ },
+ {
+  "id": 411,
+  "day": 10,
+  "section": "RC",
+  "word": "address",
+  "meaning": "주소, 다루다, 처리하다"
+ },
+ {
+  "id": 412,
+  "day": 10,
+  "section": "RC",
+  "word": "an array of",
+  "meaning": "다양한"
+ },
+ {
+  "id": 413,
+  "day": 10,
+  "section": "RC",
+  "word": "approximately",
+  "meaning": "거의, 대략"
+ },
+ {
+  "id": 414,
+  "day": 10,
+  "section": "RC",
+  "word": "out of service",
+  "meaning": "고장 난"
+ },
+ {
+  "id": 415,
+  "day": 10,
+  "section": "RC",
+  "word": "interrupt",
+  "meaning": "중단하다"
+ },
+ {
+  "id": 416,
+  "day": 10,
+  "section": "RC",
+  "word": "architect",
+  "meaning": "건축가"
+ },
+ {
+  "id": 417,
+  "day": 10,
+  "section": "RC",
+  "word": "outstanding",
+  "meaning": "뛰어난, 훌륭한"
+ },
+ {
+  "id": 418,
+  "day": 10,
+  "section": "RC",
+  "word": "executive",
+  "meaning": "임원"
+ },
+ {
+  "id": 419,
+  "day": 10,
+  "section": "RC",
+  "word": "recognized",
+  "meaning": "인정된"
+ },
+ {
+  "id": 420,
+  "day": 10,
+  "section": "RC",
+  "word": "enclosed",
+  "meaning": "동봉된"
+ },
+ {
+  "id": 421,
+  "day": 11,
+  "section": "LC",
+  "word": "aisle",
+  "meaning": "통로"
+ },
+ {
+  "id": 422,
+  "day": 11,
+  "section": "LC",
+  "word": "screening",
+  "meaning": "상영"
+ },
+ {
+  "id": 423,
+  "day": 11,
+  "section": "LC",
+  "word": "showcase",
+  "meaning": "진열하다, 소개하다"
+ },
+ {
+  "id": 424,
+  "day": 11,
+  "section": "LC",
+  "word": "library",
+  "meaning": "도서관"
+ },
+ {
+  "id": 425,
+  "day": 11,
+  "section": "LC",
+  "word": "sculpture",
+  "meaning": "조각(상)"
+ },
+ {
+  "id": 426,
+  "day": 11,
+  "section": "LC",
+  "word": "real estate",
+  "meaning": "부동산"
+ },
+ {
+  "id": 427,
+  "day": 11,
+  "section": "LC",
+  "word": "property",
+  "meaning": "건물, 재산"
+ },
+ {
+  "id": 428,
+  "day": 11,
+  "section": "LC",
+  "word": "tenant",
+  "meaning": "세입자, 임차인"
+ },
+ {
+  "id": 429,
+  "day": 11,
+  "section": "LC",
+  "word": "temporarily",
+  "meaning": "임시로"
+ },
+ {
+  "id": 430,
+  "day": 11,
+  "section": "LC",
+  "word": "public transportation",
+  "meaning": "대중교통"
+ },
+ {
+  "id": 431,
+  "day": 11,
+  "section": "LC",
+  "word": "scheduling conflict",
+  "meaning": "일정 겹침"
+ },
+ {
+  "id": 432,
+  "day": 11,
+  "section": "LC",
+  "word": "critic",
+  "meaning": "평론가"
+ },
+ {
+  "id": 433,
+  "day": 11,
+  "section": "LC",
+  "word": "waive a fee",
+  "meaning": "수수료를 면제하다"
+ },
+ {
+  "id": 434,
+  "day": 11,
+  "section": "LC",
+  "word": "destination",
+  "meaning": "목적지"
+ },
+ {
+  "id": 435,
+  "day": 11,
+  "section": "LC",
+  "word": "rate",
+  "meaning": "가격, 요금"
+ },
+ {
+  "id": 436,
+  "day": 11,
+  "section": "LC",
+  "word": "extend",
+  "meaning": "연장하다, 늘리다"
+ },
+ {
+  "id": 437,
+  "day": 11,
+  "section": "LC",
+  "word": "sightseeing",
+  "meaning": "관광"
+ },
+ {
+  "id": 438,
+  "day": 11,
+  "section": "LC",
+  "word": "fully booked",
+  "meaning": "예약이 꽉 찬"
+ },
+ {
+  "id": 439,
+  "day": 11,
+  "section": "LC",
+  "word": "bakery",
+  "meaning": "제과점"
+ },
+ {
+  "id": 440,
+  "day": 11,
+  "section": "LC",
+  "word": "device",
+  "meaning": "기기, 장비"
+ },
+ {
+  "id": 441,
+  "day": 11,
+  "section": "LC",
+  "word": "travel agency",
+  "meaning": "여행사"
+ },
+ {
+  "id": 442,
+  "day": 11,
+  "section": "RC",
+  "word": "temperature",
+  "meaning": "온도"
+ },
+ {
+  "id": 443,
+  "day": 11,
+  "section": "RC",
+  "word": "content",
+  "meaning": "내용물"
+ },
+ {
+  "id": 444,
+  "day": 11,
+  "section": "RC",
+  "word": "preserve",
+  "meaning": "보존하다"
+ },
+ {
+  "id": 445,
+  "day": 11,
+  "section": "RC",
+  "word": "audit",
+  "meaning": "회계 감사"
+ },
+ {
+  "id": 446,
+  "day": 11,
+  "section": "RC",
+  "word": "internal",
+  "meaning": "내부의"
+ },
+ {
+  "id": 447,
+  "day": 11,
+  "section": "RC",
+  "word": "biologist",
+  "meaning": "생물학자"
+ },
+ {
+  "id": 448,
+  "day": 11,
+  "section": "RC",
+  "word": "comparably",
+  "meaning": "동등하게"
+ },
+ {
+  "id": 449,
+  "day": 11,
+  "section": "RC",
+  "word": "decision",
+  "meaning": "결정"
+ },
+ {
+  "id": 450,
+  "day": 11,
+  "section": "RC",
+  "word": "skillfully",
+  "meaning": "솜씨 있게"
+ },
+ {
+  "id": 451,
+  "day": 11,
+  "section": "RC",
+  "word": "quite",
+  "meaning": "꽤"
+ },
+ {
+  "id": 452,
+  "day": 11,
+  "section": "RC",
+  "word": "informative",
+  "meaning": "유익한"
+ },
+ {
+  "id": 453,
+  "day": 11,
+  "section": "RC",
+  "word": "automated",
+  "meaning": "자동화된"
+ },
+ {
+  "id": 454,
+  "day": 11,
+  "section": "RC",
+  "word": "cautiously",
+  "meaning": "조심스럽게, 주의해서"
+ },
+ {
+  "id": 455,
+  "day": 11,
+  "section": "RC",
+  "word": "largely",
+  "meaning": "주로, 대체로"
+ },
+ {
+  "id": 456,
+  "day": 11,
+  "section": "RC",
+  "word": "eventually",
+  "meaning": "결국, 마침내"
+ },
+ {
+  "id": 457,
+  "day": 11,
+  "section": "RC",
+  "word": "accurate",
+  "meaning": "정확한"
+ },
+ {
+  "id": 458,
+  "day": 11,
+  "section": "RC",
+  "word": "insurance",
+  "meaning": "보험"
+ },
+ {
+  "id": 459,
+  "day": 11,
+  "section": "RC",
+  "word": "assure",
+  "meaning": "보장하다, 확인하다"
+ },
+ {
+  "id": 460,
+  "day": 11,
+  "section": "RC",
+  "word": "earnings",
+  "meaning": "소득, 수익"
+ },
+ {
+  "id": 461,
+  "day": 11,
+  "section": "RC",
+  "word": "strive to",
+  "meaning": "~하려고 노력하다"
+ },
+ {
+  "id": 462,
+  "day": 11,
+  "section": "RC",
+  "word": "expert",
+  "meaning": "전문가"
+ },
+ {
+  "id": 463,
+  "day": 12,
+  "section": "LC",
+  "word": "identification",
+  "meaning": "신분증, 신분 확인"
+ },
+ {
+  "id": 464,
+  "day": 12,
+  "section": "LC",
+  "word": "driver ’s license",
+  "meaning": "운전면허증"
+ },
+ {
+  "id": 465,
+  "day": 12,
+  "section": "LC",
+  "word": "recurring",
+  "meaning": "되풀이하여 발생하는"
+ },
+ {
+  "id": 466,
+  "day": 12,
+  "section": "LC",
+  "word": "paycheck",
+  "meaning": "급여"
+ },
+ {
+  "id": 467,
+  "day": 12,
+  "section": "LC",
+  "word": "payroll office",
+  "meaning": "경리과"
+ },
+ {
+  "id": 468,
+  "day": 12,
+  "section": "LC",
+  "word": "go over",
+  "meaning": "점검하다, 검토하다"
+ },
+ {
+  "id": 469,
+  "day": 12,
+  "section": "LC",
+  "word": "corporate",
+  "meaning": "기업의, 법인의"
+ },
+ {
+  "id": 470,
+  "day": 12,
+  "section": "LC",
+  "word": "inquiry",
+  "meaning": "문의"
+ },
+ {
+  "id": 471,
+  "day": 12,
+  "section": "LC",
+  "word": "complain about",
+  "meaning": "~에 대해 불만을 제기하다"
+ },
+ {
+  "id": 472,
+  "day": 12,
+  "section": "LC",
+  "word": "regular business hours",
+  "meaning": "정규 영업 시간"
+ },
+ {
+  "id": 473,
+  "day": 12,
+  "section": "LC",
+  "word": "additional",
+  "meaning": "추가적인"
+ },
+ {
+  "id": 474,
+  "day": 12,
+  "section": "LC",
+  "word": "assistance",
+  "meaning": "도움, 지원"
+ },
+ {
+  "id": 475,
+  "day": 12,
+  "section": "LC",
+  "word": "compensation",
+  "meaning": "보상"
+ },
+ {
+  "id": 476,
+  "day": 12,
+  "section": "LC",
+  "word": "outage",
+  "meaning": "작동 중단, 정전"
+ },
+ {
+  "id": 477,
+  "day": 12,
+  "section": "LC",
+  "word": "malfunction",
+  "meaning": "오작동, 오작동하다"
+ },
+ {
+  "id": 478,
+  "day": 12,
+  "section": "LC",
+  "word": "innovation",
+  "meaning": "혁신"
+ },
+ {
+  "id": 479,
+  "day": 12,
+  "section": "LC",
+  "word": "instruction",
+  "meaning": "지시, 설명"
+ },
+ {
+  "id": 480,
+  "day": 12,
+  "section": "LC",
+  "word": "maintain",
+  "meaning": "유지하다, 관리하다"
+ },
+ {
+  "id": 481,
+  "day": 12,
+  "section": "LC",
+  "word": "limited",
+  "meaning": "한정된, 제한된"
+ },
+ {
+  "id": 482,
+  "day": 12,
+  "section": "LC",
+  "word": "specialize in",
+  "meaning": "~을 전문으로 하다"
+ },
+ {
+  "id": 483,
+  "day": 12,
+  "section": "LC",
+  "word": "legal",
+  "meaning": "법적인, 법률의"
+ },
+ {
+  "id": 484,
+  "day": 12,
+  "section": "RC",
+  "word": "purpose",
+  "meaning": "목적"
+ },
+ {
+  "id": 485,
+  "day": 12,
+  "section": "RC",
+  "word": "possess",
+  "meaning": "가지다, 소유하다"
+ },
+ {
+  "id": 486,
+  "day": 12,
+  "section": "RC",
+  "word": "advertisement",
+  "meaning": "광고"
+ },
+ {
+  "id": 487,
+  "day": 12,
+  "section": "RC",
+  "word": "achieve",
+  "meaning": "달성하다"
+ },
+ {
+  "id": 488,
+  "day": 12,
+  "section": "RC",
+  "word": "take advantage of",
+  "meaning": "~을 이용하다"
+ },
+ {
+  "id": 489,
+  "day": 12,
+  "section": "RC",
+  "word": "stationary",
+  "meaning": "고정식의"
+ },
+ {
+  "id": 490,
+  "day": 12,
+  "section": "RC",
+  "word": "capable",
+  "meaning": "유능한"
+ },
+ {
+  "id": 491,
+  "day": 12,
+  "section": "RC",
+  "word": "contribution",
+  "meaning": "기여, 공헌"
+ },
+ {
+  "id": 492,
+  "day": 12,
+  "section": "RC",
+  "word": "discount",
+  "meaning": "할인"
+ },
+ {
+  "id": 493,
+  "day": 12,
+  "section": "RC",
+  "word": "complimentary",
+  "meaning": "무료의"
+ },
+ {
+  "id": 494,
+  "day": 12,
+  "section": "RC",
+  "word": "permission",
+  "meaning": "허락"
+ },
+ {
+  "id": 495,
+  "day": 12,
+  "section": "RC",
+  "word": "install",
+  "meaning": "설치하다"
+ },
+ {
+  "id": 496,
+  "day": 12,
+  "section": "RC",
+  "word": "surge",
+  "meaning": "급증, 급등"
+ },
+ {
+  "id": 497,
+  "day": 12,
+  "section": "RC",
+  "word": "sensitive",
+  "meaning": "민감한"
+ },
+ {
+  "id": 498,
+  "day": 12,
+  "section": "RC",
+  "word": "receptionist",
+  "meaning": "접수원"
+ },
+ {
+  "id": 499,
+  "day": 12,
+  "section": "RC",
+  "word": "former",
+  "meaning": "이전의"
+ },
+ {
+  "id": 500,
+  "day": 12,
+  "section": "RC",
+  "word": "be eager to",
+  "meaning": "~하기를 간절히 원하다"
+ },
+ {
+  "id": 501,
+  "day": 12,
+  "section": "RC",
+  "word": "individual",
+  "meaning": "개별적인, 개인의"
+ },
+ {
+  "id": 502,
+  "day": 12,
+  "section": "RC",
+  "word": "respond to",
+  "meaning": "~에 답장하다, ~에 대응하다"
+ },
+ {
+  "id": 503,
+  "day": 12,
+  "section": "RC",
+  "word": "prevent",
+  "meaning": "방지하다"
+ },
+ {
+  "id": 504,
+  "day": 12,
+  "section": "RC",
+  "word": "damage",
+  "meaning": "손상"
+ },
+ {
+  "id": 505,
+  "day": 13,
+  "section": "LC",
+  "word": "save",
+  "meaning": "절약하다"
+ },
+ {
+  "id": 506,
+  "day": 13,
+  "section": "LC",
+  "word": "feature",
+  "meaning": "~를 출연시키다"
+ },
+ {
+  "id": 507,
+  "day": 13,
+  "section": "LC",
+  "word": "illustrate",
+  "meaning": "분명히 보여 주다, 삽화를 넣다"
+ },
+ {
+  "id": 508,
+  "day": 13,
+  "section": "LC",
+  "word": "unique",
+  "meaning": "독특한"
+ },
+ {
+  "id": 509,
+  "day": 13,
+  "section": "LC",
+  "word": "financial",
+  "meaning": "재정적인"
+ },
+ {
+  "id": 510,
+  "day": 13,
+  "section": "LC",
+  "word": "share",
+  "meaning": "공유하다"
+ },
+ {
+  "id": 511,
+  "day": 13,
+  "section": "LC",
+  "word": "describe",
+  "meaning": "기술하다, 설명하다"
+ },
+ {
+  "id": 512,
+  "day": 13,
+  "section": "LC",
+  "word": "assign",
+  "meaning": "배정하다"
+ },
+ {
+  "id": 513,
+  "day": 13,
+  "section": "LC",
+  "word": "reward",
+  "meaning": "보상"
+ },
+ {
+  "id": 514,
+  "day": 13,
+  "section": "LC",
+  "word": "such short notice",
+  "meaning": "갑작스러운 공지"
+ },
+ {
+  "id": 515,
+  "day": 13,
+  "section": "LC",
+  "word": "publish",
+  "meaning": "출판하다"
+ },
+ {
+  "id": 516,
+  "day": 13,
+  "section": "LC",
+  "word": "reputation",
+  "meaning": "명성"
+ },
+ {
+  "id": 517,
+  "day": 13,
+  "section": "LC",
+  "word": "specialist",
+  "meaning": "전문가"
+ },
+ {
+  "id": 518,
+  "day": 13,
+  "section": "LC",
+  "word": "emphasize",
+  "meaning": "강조하다"
+ },
+ {
+  "id": 519,
+  "day": 13,
+  "section": "LC",
+  "word": "benefit",
+  "meaning": "이점, 혜택"
+ },
+ {
+  "id": 520,
+  "day": 13,
+  "section": "LC",
+  "word": "turnout",
+  "meaning": "참석자 수"
+ },
+ {
+  "id": 521,
+  "day": 13,
+  "section": "LC",
+  "word": "creative",
+  "meaning": "독창적인"
+ },
+ {
+  "id": 522,
+  "day": 13,
+  "section": "LC",
+  "word": "apologize for",
+  "meaning": "~에 대해 사과하다"
+ },
+ {
+  "id": 523,
+  "day": 13,
+  "section": "LC",
+  "word": "inconvenience",
+  "meaning": "불편함"
+ },
+ {
+  "id": 524,
+  "day": 13,
+  "section": "LC",
+  "word": "memoir",
+  "meaning": "회고록"
+ },
+ {
+  "id": 525,
+  "day": 13,
+  "section": "LC",
+  "word": "compliment",
+  "meaning": "칭찬하다"
+ },
+ {
+  "id": 526,
+  "day": 13,
+  "section": "RC",
+  "word": "appointment",
+  "meaning": "(진료 등의) 예약"
+ },
+ {
+  "id": 527,
+  "day": 13,
+  "section": "RC",
+  "word": "checkup",
+  "meaning": "건강 검진"
+ },
+ {
+  "id": 528,
+  "day": 13,
+  "section": "RC",
+  "word": "introductory",
+  "meaning": "출시 기념의, 첫 구매 기념의"
+ },
+ {
+  "id": 529,
+  "day": 13,
+  "section": "RC",
+  "word": "be willing to",
+  "meaning": "~할 의향이 있다"
+ },
+ {
+  "id": 530,
+  "day": 13,
+  "section": "RC",
+  "word": "return",
+  "meaning": "반품, 반납"
+ },
+ {
+  "id": 531,
+  "day": 13,
+  "section": "RC",
+  "word": "at no cost",
+  "meaning": "무료로"
+ },
+ {
+  "id": 532,
+  "day": 13,
+  "section": "RC",
+  "word": "account",
+  "meaning": "계좌, 계정"
+ },
+ {
+  "id": 533,
+  "day": 13,
+  "section": "RC",
+  "word": "originally",
+  "meaning": "처음에"
+ },
+ {
+  "id": 534,
+  "day": 13,
+  "section": "RC",
+  "word": "vacancy",
+  "meaning": "빈자리, 빈방"
+ },
+ {
+  "id": 535,
+  "day": 13,
+  "section": "RC",
+  "word": "applicant",
+  "meaning": "지원자"
+ },
+ {
+  "id": 536,
+  "day": 13,
+  "section": "RC",
+  "word": "preferably",
+  "meaning": "선호하여"
+ },
+ {
+  "id": 537,
+  "day": 13,
+  "section": "RC",
+  "word": "agricultural",
+  "meaning": "농업의"
+ },
+ {
+  "id": 538,
+  "day": 13,
+  "section": "RC",
+  "word": "cover letter",
+  "meaning": "자기소개서"
+ },
+ {
+  "id": 539,
+  "day": 13,
+  "section": "RC",
+  "word": "résumé",
+  "meaning": "이력서"
+ },
+ {
+  "id": 540,
+  "day": 13,
+  "section": "RC",
+  "word": "airfare",
+  "meaning": "항공 요금"
+ },
+ {
+  "id": 541,
+  "day": 13,
+  "section": "RC",
+  "word": "depart",
+  "meaning": "출발하다"
+ },
+ {
+  "id": 542,
+  "day": 13,
+  "section": "RC",
+  "word": "meanwhile",
+  "meaning": "그 사이에"
+ },
+ {
+  "id": 543,
+  "day": 13,
+  "section": "RC",
+  "word": "pass",
+  "meaning": "이용권, 출입증"
+ },
+ {
+  "id": 544,
+  "day": 13,
+  "section": "RC",
+  "word": "patience",
+  "meaning": "인내(심)"
+ },
+ {
+  "id": 545,
+  "day": 13,
+  "section": "RC",
+  "word": "achievement",
+  "meaning": "성취, 업적"
+ },
+ {
+  "id": 546,
+  "day": 13,
+  "section": "RC",
+  "word": "ensure",
+  "meaning": "확실하게 하다"
+ },
+ {
+  "id": 547,
+  "day": 14,
+  "section": "LC",
+  "word": "consult",
+  "meaning": "상담하다, (자료 등을) 참고하다"
+ },
+ {
+  "id": 548,
+  "day": 14,
+  "section": "LC",
+  "word": "upset",
+  "meaning": "기분이 상한, 언짢은"
+ },
+ {
+  "id": 549,
+  "day": 14,
+  "section": "LC",
+  "word": "hazard",
+  "meaning": "위험 (요소)"
+ },
+ {
+  "id": 550,
+  "day": 14,
+  "section": "LC",
+  "word": "storage",
+  "meaning": "보관, 저장"
+ },
+ {
+  "id": 551,
+  "day": 14,
+  "section": "LC",
+  "word": "frustration",
+  "meaning": "불만, 좌절(감)"
+ },
+ {
+  "id": 552,
+  "day": 14,
+  "section": "LC",
+  "word": "resident",
+  "meaning": "주민"
+ },
+ {
+  "id": 553,
+  "day": 14,
+  "section": "LC",
+  "word": "statue",
+  "meaning": "조각상"
+ },
+ {
+  "id": 554,
+  "day": 14,
+  "section": "LC",
+  "word": "erect",
+  "meaning": "세우다"
+ },
+ {
+  "id": 555,
+  "day": 14,
+  "section": "LC",
+  "word": "neighborhood",
+  "meaning": "지역, 인근"
+ },
+ {
+  "id": 556,
+  "day": 14,
+  "section": "LC",
+  "word": "architecture",
+  "meaning": "건축 양식, 건축학"
+ },
+ {
+  "id": 557,
+  "day": 14,
+  "section": "LC",
+  "word": "conclude",
+  "meaning": "종료되다"
+ },
+ {
+  "id": 558,
+  "day": 14,
+  "section": "LC",
+  "word": "refurbished",
+  "meaning": "재단장된"
+ },
+ {
+  "id": 559,
+  "day": 14,
+  "section": "LC",
+  "word": "obtain",
+  "meaning": "얻다"
+ },
+ {
+  "id": 560,
+  "day": 14,
+  "section": "LC",
+  "word": "approval",
+  "meaning": "승인"
+ },
+ {
+  "id": 561,
+  "day": 14,
+  "section": "LC",
+  "word": "expense",
+  "meaning": "경비"
+ },
+ {
+  "id": 562,
+  "day": 14,
+  "section": "LC",
+  "word": "extra",
+  "meaning": "여분의"
+ },
+ {
+  "id": 563,
+  "day": 14,
+  "section": "LC",
+  "word": "upcoming",
+  "meaning": "다가오는"
+ },
+ {
+  "id": 564,
+  "day": 14,
+  "section": "LC",
+  "word": "booking",
+  "meaning": "예약"
+ },
+ {
+  "id": 565,
+  "day": 14,
+  "section": "LC",
+  "word": "artifact",
+  "meaning": "유물, 공예품"
+ },
+ {
+  "id": 566,
+  "day": 14,
+  "section": "LC",
+  "word": "in fact",
+  "meaning": "사실, 실제로"
+ },
+ {
+  "id": 567,
+  "day": 14,
+  "section": "LC",
+  "word": "interactive",
+  "meaning": "상호 교류의, 대화형의"
+ },
+ {
+  "id": 568,
+  "day": 14,
+  "section": "RC",
+  "word": "attendant",
+  "meaning": "안내원"
+ },
+ {
+  "id": 569,
+  "day": 14,
+  "section": "RC",
+  "word": "in addition to",
+  "meaning": "~뿐만 아니라, ~ 외에도"
+ },
+ {
+  "id": 570,
+  "day": 14,
+  "section": "RC",
+  "word": "availability",
+  "meaning": "이용 가능성"
+ },
+ {
+  "id": 571,
+  "day": 14,
+  "section": "RC",
+  "word": "be interested in",
+  "meaning": "~에 관심이 있다"
+ },
+ {
+  "id": 572,
+  "day": 14,
+  "section": "RC",
+  "word": "studio",
+  "meaning": "원룸"
+ },
+ {
+  "id": 573,
+  "day": 14,
+  "section": "RC",
+  "word": "desirable",
+  "meaning": "인기 있는, 사람들이 바라는"
+ },
+ {
+  "id": 574,
+  "day": 14,
+  "section": "RC",
+  "word": "work out",
+  "meaning": "운동하다"
+ },
+ {
+  "id": 575,
+  "day": 14,
+  "section": "RC",
+  "word": "own",
+  "meaning": "소유하다"
+ },
+ {
+  "id": 576,
+  "day": 14,
+  "section": "RC",
+  "word": "accept",
+  "meaning": "받다, 수락하다"
+ },
+ {
+  "id": 577,
+  "day": 14,
+  "section": "RC",
+  "word": "plenty of",
+  "meaning": "충분한, 많은"
+ },
+ {
+  "id": 578,
+  "day": 14,
+  "section": "RC",
+  "word": "be pleased with",
+  "meaning": "~에 만족하다"
+ },
+ {
+  "id": 579,
+  "day": 14,
+  "section": "RC",
+  "word": "sufficient",
+  "meaning": "충분한"
+ },
+ {
+  "id": 580,
+  "day": 14,
+  "section": "RC",
+  "word": "distribute",
+  "meaning": "배부하다, 나눠주다"
+ },
+ {
+  "id": 581,
+  "day": 14,
+  "section": "RC",
+  "word": "volunteer",
+  "meaning": "자원봉사자"
+ },
+ {
+  "id": 582,
+  "day": 14,
+  "section": "RC",
+  "word": "take on",
+  "meaning": "~을 맡다"
+ },
+ {
+  "id": 583,
+  "day": 14,
+  "section": "RC",
+  "word": "confirm",
+  "meaning": "확인해 주다"
+ },
+ {
+  "id": 584,
+  "day": 14,
+  "section": "RC",
+  "word": "as soon as possible",
+  "meaning": "가능한 한 빨리"
+ },
+ {
+  "id": 585,
+  "day": 14,
+  "section": "RC",
+  "word": "cost",
+  "meaning": "~의 비용이 들다"
+ },
+ {
+  "id": 586,
+  "day": 14,
+  "section": "RC",
+  "word": "renew",
+  "meaning": "(계약이) 갱신되다"
+ },
+ {
+  "id": 587,
+  "day": 14,
+  "section": "RC",
+  "word": "lease",
+  "meaning": "임대차 계약; 임대하다"
+ },
+ {
+  "id": 588,
+  "day": 14,
+  "section": "RC",
+  "word": "firm",
+  "meaning": "확실한, 확고한"
+ }
+]

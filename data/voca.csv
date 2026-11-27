@@ -1,0 +1,589 @@
+﻿id,day,section,word,meaning
+1,1,LC,machine,기계
+2,1,LC,type,입력하다
+3,1,LC,examine,검토하다
+4,1,LC,hang,"걸리다, 매달리다"
+5,1,LC,face,향하다
+6,1,LC,on display,진열 중인
+7,1,LC,scatter,흐트러뜨리다
+8,1,LC,garage,차고
+9,1,LC,drawer,서랍
+10,1,LC,pour,"붓다, 따르다"
+11,1,LC,exit,나가다
+12,1,LC,bend over,구부리다
+13,1,LC,safety vest,안전 조끼
+14,1,LC,serve,대접하다
+15,1,LC,unfold,"펼치다, 펴다"
+16,1,LC,tie,"묶다, 매다"
+17,1,LC,point at,~을 가리키다
+18,1,LC,sign,표지(판)
+19,1,LC,frame,"틀, 액자"
+20,1,LC,wrap,"감다, 싸다, 두르다"
+21,1,LC,hammer,망치로 치다
+22,1,RC,shift,교대 근무
+23,1,RC,goal,목표
+24,1,RC,safety regulation,안전 규정
+25,1,RC,presentation,발표
+26,1,RC,regularly,정기적으로
+27,1,RC,supplier,공급업체
+28,1,RC,available,이용 가능한
+29,1,RC,accountant,회계사
+30,1,RC,competent,유능한
+31,1,RC,reasonable,합리적인
+32,1,RC,feedback,"피드백, 의견"
+33,1,RC,revise,수정하다
+34,1,RC,regular hours,정규 영업 시간
+35,1,RC,demand,수요
+36,1,RC,skilled,숙련된
+37,1,RC,access,"접근, 이용"
+38,1,RC,receipt,"영수증; 수령, 받음"
+39,1,RC,local,"지역의, 현지의"
+40,1,RC,banquet facility,연회 시설
+41,1,RC,responsible for,~에 책임이 있는
+42,1,RC,aspiring,"~을 지망하는, 장차 ~이 되려는"
+43,2,LC,pedestrian,보행자
+44,2,LC,side by side,나란히
+45,2,LC,polish,(광이 나게) 닦다
+46,2,LC,railing,난간
+47,2,LC,bush,덤불
+48,2,LC,trim,"다듬다, 잘라내다"
+49,2,LC,lean against,~에 기대어져 있다
+50,2,LC,be covered with,~로 덮여 있다
+51,2,LC,lead to,~로 이어지다
+52,2,LC,apron,앞치마
+53,2,LC,cash register,"(매장 등의) 계산대, 금전 등록기"
+54,2,LC,ramp,경사로
+55,2,LC,banner,현수막
+56,2,LC,unoccupied,비어 있는
+57,2,LC,carton,포장 상자
+58,2,LC,rake,갈퀴질을 하다
+59,2,LC,unattended,방치된
+60,2,LC,overlook,내려다보다
+61,2,LC,fountain,분수대
+62,2,LC,greenhouse,온실
+63,2,LC,in a row,일렬로
+64,2,RC,construction,공사
+65,2,RC,satisfaction,만족
+66,2,RC,top priority,최우선 순위
+67,2,RC,reservation,예약
+68,2,RC,manufacturer,제조업체
+69,2,RC,supervise,감독하다
+70,2,RC,evaluate,평가하다
+71,2,RC,transportation,"교통, 운송"
+72,2,RC,launch,시작하다
+73,2,RC,regarding,~에 대하여
+74,2,RC,job openings,일자리 공석
+75,2,RC,assembly line,조립 라인
+76,2,RC,warranty certificate,품질 보증서
+77,2,RC,permit,허가증
+78,2,RC,landscaping,조경(업)
+79,2,RC,exceed,초과하다
+80,2,RC,response,"답장, 대응"
+81,2,RC,initiative,"계획, 주도권, 진취성"
+82,2,RC,maintenance,유지 보수
+83,2,RC,human resource,"인사, 인력"
+84,2,RC,improvement,"개선, 향상"
+85,3,LC,coworker,동료
+86,3,LC,keynote speaker,기조 연설자
+87,3,LC,personnel department,인사부
+88,3,LC,technical support,기술지원
+89,3,LC,headquarters,본사
+90,3,LC,catering company,출장 요리[케이터링] 업체
+91,3,LC,trade show,무역박람회
+92,3,LC,rental contract,임대 계약서
+93,3,LC,suggest,제안하다
+94,3,LC,call for,"~을 부르다, ~을 요청하다"
+95,3,LC,luncheon,오찬
+96,3,LC,cafeteria,구내식당
+97,3,LC,exhibit,전시회
+98,3,LC,proposal,제안
+99,3,LC,hire,고용하다
+100,3,LC,standard,기준
+101,3,LC,open to the public,일반인에게 개방한
+102,3,LC,lecture,강연
+103,3,LC,charter,전세 내다
+104,3,LC,notify,"알리다, 통보하다"
+105,3,LC,keep track of,"~을 파악하다,~을 추적하다"
+106,3,RC,efficient,효율적인
+107,3,RC,positive,긍정적인
+108,3,RC,application,"지원(서), 응용 프로그램"
+109,3,RC,process,"절차, 과정"
+110,3,RC,complete,"완료된, 완성시키다"
+111,3,RC,suitable,적합한
+112,3,RC,eligible,자격이 있는
+113,3,RC,donate,기부하다
+114,3,RC,charity,자선 단체
+115,3,RC,party,계약 당사자
+116,3,RC,impressive,인상적인
+117,3,RC,informed,잘 아는
+118,3,RC,quarter,분기
+119,3,RC,attempt,시도
+120,3,RC,interest,"관심, 흥미"
+121,3,RC,appliance,가전제품
+122,3,RC,attraction,명소
+123,3,RC,on time,"제시간에, 정시에"
+124,3,RC,currently,현재
+125,3,RC,recently,최근에
+126,3,RC,public hearing,공청회
+127,4,LC,later today,이따가
+128,4,LC,whenever,언제든지
+129,4,LC,budget,예산
+130,4,LC,travel request,출장 요청서
+131,4,LC,upstairs,위층
+132,4,LC,out of order,고장 난
+133,4,LC,client,고객
+134,4,LC,level,(건물 등의) 층
+135,4,LC,community center,(지역) 주민 센터
+136,4,LC,wing,부속 건물
+137,4,LC,crate,(대형 운송용) 나무 상자
+138,4,LC,activate,활성화하다
+139,4,LC,a variety of,다양한
+140,4,LC,greet,맞이하다
+141,4,LC,organic,유기농의
+142,4,LC,at the latest,늦어도
+143,4,LC,press release,보도 자료
+144,4,LC,feel better,(기분이나 몸이) 좋아지다
+145,4,LC,sign up for,"~에 등록하다, ~을 신청하다"
+146,4,LC,networking,"인적 교류, 인맥 형성"
+147,4,LC,convenient,편리한
+148,4,RC,direct,전달하다
+149,4,RC,exist,존재하다
+150,4,RC,expire,만료되다
+151,4,RC,proceed,진행하다
+152,4,RC,deal with,~을 다루다
+153,4,RC,refer to,~을 참고하다
+154,4,RC,rely on,~에 의지하다
+155,4,RC,in a timely manner,적시에
+156,4,RC,valid,유효한
+157,4,RC,confidential,기밀의
+158,4,RC,replace,교체하다
+159,4,RC,operate,"운영하다, 가동하다"
+160,4,RC,organize,"준비하다, 정리하다"
+161,4,RC,submit,제출하다
+162,4,RC,inform,"알리다, 통지하다"
+163,4,RC,assume,"맡다, 추정하다"
+164,4,RC,finalize,마무리짓다
+165,4,RC,resource,자원
+166,4,RC,standard,"표준의, 일반의"
+167,4,RC,confused,혼란스러워하는
+168,4,RC,appropriate,"해당하는, 적절한"
+169,5,LC,broken,고장 난
+170,5,LC,conflict,"혼란, 갈등"
+171,5,LC,renovation,"수리, 보수"
+172,5,LC,review,"검토, 검토하다"
+173,5,LC,deadline,"마감일, 마감 기한"
+174,5,LC,urgent,급한
+175,5,LC,worth,~의 가치가 있는
+176,5,LC,chronological,연대순의
+177,5,LC,private,사적인
+178,5,LC,get to,~에 도착하다
+179,5,LC,furniture,가구
+180,5,LC,armchair,안락의자
+181,5,LC,order,주문하다
+182,5,LC,instead of,"~ 대신, ~이 아니라"
+183,5,LC,set,"놓다, 설정하다"
+184,5,LC,carry,(가게에서 물건을) 취급하다
+185,5,LC,have trouble -ing,~하는 데 문제를 겪다
+186,5,LC,create,만들어 내다
+187,5,LC,turn up,소리를 크게 하다
+188,5,LC,dim,"흐릿한, 어둑한"
+189,5,LC,manual,설명서
+190,5,RC,usually,보통
+191,5,RC,frequently,"자주, 빈번하게"
+192,5,RC,generally,일반적으로
+193,5,RC,at the moment,지금
+194,5,RC,previously,이전에
+195,5,RC,shortly,곧
+196,5,RC,as of,~부터
+197,5,RC,commute,통근하다
+198,5,RC,city council,시 의회
+199,5,RC,presently,현재
+200,5,RC,expand,확장하다
+201,5,RC,operations,"업무, 사업 운영"
+202,5,RC,go through,~을 겪다
+203,5,RC,establish,설립하다
+204,5,RC,growth,성장
+205,5,RC,bill,청구서
+206,5,RC,delivery,"배송, 배달"
+207,5,RC,recommend,추천하다
+208,5,RC,approve,승인하다
+209,5,RC,award,수여하다
+210,5,RC,implement,시행하다
+211,6,LC,postpone,"연기하다, 미루다"
+212,6,LC,investment,투자
+213,6,LC,strategy,전략
+214,6,LC,definitely,분명
+215,6,LC,recycle,재활용하다
+216,6,LC,branch,"지점, 지사"
+217,6,LC,prepare,준비하다
+218,6,LC,ask for,"~을 요청하다, 주문하다"
+219,6,LC,would like to,~하고 싶다
+220,6,LC,credit,"학점, 신용 (거래)"
+221,6,LC,graduate,졸업하다
+222,6,LC,near,~ 근처에
+223,6,LC,across,"~ 건너편에, ~을 가로질러"
+224,6,LC,gym,"체육관, 헬스클럽"
+225,6,LC,trash,쓰레기
+226,6,LC,collect,모으다
+227,6,LC,participant,참가자
+228,6,LC,set up,"설치하다, 설정하다, 마련하다"
+229,6,LC,play,연극
+230,6,LC,expedited shipping,특급[신속] 배송
+231,6,LC,carpenter,목수
+232,6,RC,essential,필수적인
+233,6,RC,relationship,관계
+234,6,RC,honor,기리다
+235,6,RC,reimburse,"상환하다, 변제하다"
+236,6,RC,congestion,혼잡
+237,6,RC,encourage,독려하다
+238,6,RC,sales associate,영업 사원
+239,6,RC,laboratory,실험실
+240,6,RC,patron,고객
+241,6,RC,diverse,다양한
+242,6,RC,amount,양
+243,6,RC,lower,낮추다
+244,6,RC,rising,"오르는, 증가하는"
+245,6,RC,secure,안전한
+246,6,RC,accomplishment,"업적, 공적"
+247,6,RC,distinguished,"우수한, 유명한"
+248,6,RC,retire,은퇴하다
+249,6,RC,probable,유망한
+250,6,RC,comply with,~을 준수하다
+251,6,RC,include,포함하다
+252,6,RC,circulation,"유통, 배포"
+253,7,LC,mailroom,우편실
+254,7,LC,supply room,비품실
+255,7,LC,protective glasses,보호 안경
+256,7,LC,item list,물품 명세서
+257,7,LC,under warranty,보증 기간인
+258,7,LC,videoconference,화상 회의
+259,7,LC,candidate,"지원자, 후보자"
+260,7,LC,out of town,시내를 벗어난
+261,7,LC,arrange,"마련하다, 처리하다"
+262,7,LC,ship,"출하하다, 운송하다"
+263,7,LC,rather,"약간, 상당히"
+264,7,LC,tight,(옷이 몸에) 꽉 끼는
+265,7,LC,fair,"공정한, 타당한"
+266,7,LC,run out,다 떨어지다
+267,7,LC,post,게시하다
+268,7,LC,bulletin board,게시판
+269,7,LC,belong to,~에 속하다
+270,7,LC,coordinator,진행 담당자
+271,7,LC,remodel,"개조하다, 새단장하다"
+272,7,LC,be supposed to,"~하기로 되어 있다,~라고 한다"
+273,7,LC,inspector,조사관
+274,7,RC,growing,증가하는
+275,7,RC,leading supplier,선도적인 공급업체
+276,7,RC,existing,기존의
+277,7,RC,adjust,조절하다
+278,7,RC,rapidly,"빠르게, 급격히"
+279,7,RC,lasting impression,지속되는 인상
+280,7,RC,promising,유망한
+281,7,RC,remaining inventory,남아 있는 재고
+282,7,RC,detailed,자세한
+283,7,RC,desired,바라던
+284,7,RC,proposed initiative,제안된 계획안
+285,7,RC,qualified,자격을 갖춘
+286,7,RC,affect,영향을 미치다
+287,7,RC,embarrassed,난처한
+288,7,RC,interesting,흥미롭게 하는
+289,7,RC,spacious,널찍한
+290,7,RC,profitability,수익성
+291,7,RC,adjacent to the city,도시에 인접한
+292,7,RC,regionally,"국지적으로, 지방으로"
+293,7,RC,section,부분
+294,7,RC,industrial,"산업의, 공업의"
+295,8,LC,training,"교육, 훈련"
+296,8,LC,company directory,회사 명부
+297,8,LC,route,"길, 경로"
+298,8,LC,technician,"기술자, 기술 전문가"
+299,8,LC,blender,믹서기
+300,8,LC,performance,공연
+301,8,LC,coat,"칠, 겹"
+302,8,LC,translate,번역하다
+303,8,LC,look into,~을 조사하다
+304,8,LC,sign-in sheet,"출석부, 출석 확인용 명부"
+305,8,LC,shut down,"문을 닫다, 폐쇄하다"
+306,8,LC,factory,공장
+307,8,LC,latest,가장 최근의
+308,8,LC,be scheduled to,~할 예정이다
+309,8,LC,meal,식사
+310,8,LC,deal,거래
+311,8,LC,prescription,"처방전, 처방된 약"
+312,8,LC,work well,효과가 있다
+313,8,LC,plan,"계획, 약정, 요금제"
+314,8,LC,location,"장소, 위치"
+315,8,LC,promotion,"홍보, 승진, 진급"
+316,8,RC,in person,"직접, 대면으로"
+317,8,RC,at all times,항상
+318,8,RC,prior to,~ 전에
+319,8,RC,throughout the year,일 년 내내
+320,8,RC,negotiation,협상
+321,8,RC,behind schedule,예정보다 늦게
+322,8,RC,take place,열리다
+323,8,RC,with ease,쉽게
+324,8,RC,step down,사직하다
+325,8,RC,advance notice,사전 공지
+326,8,RC,according to,~에 따르면
+327,8,RC,across from,~의 맞은편에
+328,8,RC,considering,~을 고려하면
+329,8,RC,issue,"문제, 사안"
+330,8,RC,evaluation,평가
+331,8,RC,effort,노력
+332,8,RC,quality,품질
+333,8,RC,pharmacy,약국
+334,8,RC,merchandise,"상품, 물품"
+335,8,RC,remote,"먼, 외딴"
+336,8,RC,extensive,광범위한
+337,9,LC,assemble,"정리하다, 조립하다"
+338,9,LC,overview,개요
+339,9,LC,survey,설문 조사
+340,9,LC,elect,"뽑다, 선출하다"
+341,9,LC,jewelry,보석류
+342,9,LC,competition,경쟁
+343,9,LC,good fit,적임자
+344,9,LC,short -staffed,일손이 부족한
+345,9,LC,agenda,안건
+346,9,LC,come up with,~을 생각해 내다
+347,9,LC,press conference,기자 회견
+348,9,LC,reschedule,일정을 바꾸다
+349,9,LC,estimate,"견적서, 추정치"
+350,9,LC,vendor,"상인, 거래처"
+351,9,LC,demonstrate,시연하다
+352,9,LC,gift certificate,상품권
+353,9,LC,decline,하락하다
+354,9,LC,expired,만료된
+355,9,LC,representative,"직원, 대표자"
+356,9,LC,applicable,해당되는
+357,9,LC,broadcasting,방송
+358,9,RC,steady,꾸준한
+359,9,RC,relaxing,편안한
+360,9,RC,elegant,우아한
+361,9,RC,secretary,비서
+362,9,RC,stop by,들르다
+363,9,RC,harmful,유해한
+364,9,RC,environment,환경
+365,9,RC,indicate,나타내다
+366,9,RC,depend on,~에 달려 있다
+367,9,RC,savings account,저축 예금
+368,9,RC,figure,수치
+369,9,RC,inspiring,고무적인
+370,9,RC,out of stock,재고가 없는
+371,9,RC,attendance,참석자 수; 출석
+372,9,RC,automatically,자동으로
+373,9,RC,author,저자
+374,9,RC,turn in,제출하다
+375,9,RC,undergo,"받다, 겪다"
+376,9,RC,typically,"보통, 일반적으로"
+377,9,RC,guarantee,보장하다
+378,9,RC,requirement,"요건, 필수 조건"
+379,10,LC,delay,지연
+380,10,LC,incorrect,부정확한
+381,10,LC,loan,대출
+382,10,LC,significant,"상당한, 많은"
+383,10,LC,equipment,장비
+384,10,LC,invoice,거래 명세서
+385,10,LC,voucher,"쿠폰, 상품권"
+386,10,LC,refund,환불(액)
+387,10,LC,policy,"정책, 방침"
+388,10,LC,properly,제대로
+389,10,LC,document,"서류, 문서"
+390,10,LC,notification,"통보, 알림"
+391,10,LC,assistant,"조수, 비서"
+392,10,LC,venue,장소
+393,10,LC,company outing,회사 야유회
+394,10,LC,itinerary,일정(표)
+395,10,LC,accommodations,"숙박 시설, 숙소"
+396,10,LC,weather forecast,일기 예보
+397,10,LC,accounting,회계[경리](부)
+398,10,LC,crack,"깨지다, 금이 가다"
+399,10,LC,shortage,부족
+400,10,RC,afterwards,"나중에, 그 뒤에"
+401,10,RC,register,등록하다
+402,10,RC,refreshments,다과
+403,10,RC,retreat,휴양
+404,10,RC,well -known,유명한
+405,10,RC,name,"이름, 이름을 말하다"
+406,10,RC,influence,영향을 미치다
+407,10,RC,enrollment,등록
+408,10,RC,occur,발생하다
+409,10,RC,scenery,"경치, 풍경"
+410,10,RC,be aligned with,"~와 부합되다, ~와 일치하다"
+411,10,RC,address,"주소, 다루다, 처리하다"
+412,10,RC,an array of,다양한
+413,10,RC,approximately,"거의, 대략"
+414,10,RC,out of service,고장 난
+415,10,RC,interrupt,중단하다
+416,10,RC,architect,건축가
+417,10,RC,outstanding,"뛰어난, 훌륭한"
+418,10,RC,executive,임원
+419,10,RC,recognized,인정된
+420,10,RC,enclosed,동봉된
+421,11,LC,aisle,통로
+422,11,LC,screening,상영
+423,11,LC,showcase,"진열하다, 소개하다"
+424,11,LC,library,도서관
+425,11,LC,sculpture,조각(상)
+426,11,LC,real estate,부동산
+427,11,LC,property,"건물, 재산"
+428,11,LC,tenant,"세입자, 임차인"
+429,11,LC,temporarily,임시로
+430,11,LC,public transportation,대중교통
+431,11,LC,scheduling conflict,일정 겹침
+432,11,LC,critic,평론가
+433,11,LC,waive a fee,수수료를 면제하다
+434,11,LC,destination,목적지
+435,11,LC,rate,"가격, 요금"
+436,11,LC,extend,"연장하다, 늘리다"
+437,11,LC,sightseeing,관광
+438,11,LC,fully booked,예약이 꽉 찬
+439,11,LC,bakery,제과점
+440,11,LC,device,"기기, 장비"
+441,11,LC,travel agency,여행사
+442,11,RC,temperature,온도
+443,11,RC,content,내용물
+444,11,RC,preserve,보존하다
+445,11,RC,audit,회계 감사
+446,11,RC,internal,내부의
+447,11,RC,biologist,생물학자
+448,11,RC,comparably,동등하게
+449,11,RC,decision,결정
+450,11,RC,skillfully,솜씨 있게
+451,11,RC,quite,꽤
+452,11,RC,informative,유익한
+453,11,RC,automated,자동화된
+454,11,RC,cautiously,"조심스럽게, 주의해서"
+455,11,RC,largely,"주로, 대체로"
+456,11,RC,eventually,"결국, 마침내"
+457,11,RC,accurate,정확한
+458,11,RC,insurance,보험
+459,11,RC,assure,"보장하다, 확인하다"
+460,11,RC,earnings,"소득, 수익"
+461,11,RC,strive to,~하려고 노력하다
+462,11,RC,expert,전문가
+463,12,LC,identification,"신분증, 신분 확인"
+464,12,LC,driver ’s license,운전면허증
+465,12,LC,recurring,되풀이하여 발생하는
+466,12,LC,paycheck,급여
+467,12,LC,payroll office,경리과
+468,12,LC,go over,"점검하다, 검토하다"
+469,12,LC,corporate,"기업의, 법인의"
+470,12,LC,inquiry,문의
+471,12,LC,complain about,~에 대해 불만을 제기하다
+472,12,LC,regular business hours,정규 영업 시간
+473,12,LC,additional,추가적인
+474,12,LC,assistance,"도움, 지원"
+475,12,LC,compensation,보상
+476,12,LC,outage,"작동 중단, 정전"
+477,12,LC,malfunction,"오작동, 오작동하다"
+478,12,LC,innovation,혁신
+479,12,LC,instruction,"지시, 설명"
+480,12,LC,maintain,"유지하다, 관리하다"
+481,12,LC,limited,"한정된, 제한된"
+482,12,LC,specialize in,~을 전문으로 하다
+483,12,LC,legal,"법적인, 법률의"
+484,12,RC,purpose,목적
+485,12,RC,possess,"가지다, 소유하다"
+486,12,RC,advertisement,광고
+487,12,RC,achieve,달성하다
+488,12,RC,take advantage of,~을 이용하다
+489,12,RC,stationary,고정식의
+490,12,RC,capable,유능한
+491,12,RC,contribution,"기여, 공헌"
+492,12,RC,discount,할인
+493,12,RC,complimentary,무료의
+494,12,RC,permission,허락
+495,12,RC,install,설치하다
+496,12,RC,surge,"급증, 급등"
+497,12,RC,sensitive,민감한
+498,12,RC,receptionist,접수원
+499,12,RC,former,이전의
+500,12,RC,be eager to,~하기를 간절히 원하다
+501,12,RC,individual,"개별적인, 개인의"
+502,12,RC,respond to,"~에 답장하다, ~에 대응하다"
+503,12,RC,prevent,방지하다
+504,12,RC,damage,손상
+505,13,LC,save,절약하다
+506,13,LC,feature,~를 출연시키다
+507,13,LC,illustrate,"분명히 보여 주다, 삽화를 넣다"
+508,13,LC,unique,독특한
+509,13,LC,financial,재정적인
+510,13,LC,share,공유하다
+511,13,LC,describe,"기술하다, 설명하다"
+512,13,LC,assign,배정하다
+513,13,LC,reward,보상
+514,13,LC,such short notice,갑작스러운 공지
+515,13,LC,publish,출판하다
+516,13,LC,reputation,명성
+517,13,LC,specialist,전문가
+518,13,LC,emphasize,강조하다
+519,13,LC,benefit,"이점, 혜택"
+520,13,LC,turnout,참석자 수
+521,13,LC,creative,독창적인
+522,13,LC,apologize for,~에 대해 사과하다
+523,13,LC,inconvenience,불편함
+524,13,LC,memoir,회고록
+525,13,LC,compliment,칭찬하다
+526,13,RC,appointment,(진료 등의) 예약
+527,13,RC,checkup,건강 검진
+528,13,RC,introductory,"출시 기념의, 첫 구매 기념의"
+529,13,RC,be willing to,~할 의향이 있다
+530,13,RC,return,"반품, 반납"
+531,13,RC,at no cost,무료로
+532,13,RC,account,"계좌, 계정"
+533,13,RC,originally,처음에
+534,13,RC,vacancy,"빈자리, 빈방"
+535,13,RC,applicant,지원자
+536,13,RC,preferably,선호하여
+537,13,RC,agricultural,농업의
+538,13,RC,cover letter,자기소개서
+539,13,RC,résumé,이력서
+540,13,RC,airfare,항공 요금
+541,13,RC,depart,출발하다
+542,13,RC,meanwhile,그 사이에
+543,13,RC,pass,"이용권, 출입증"
+544,13,RC,patience,인내(심)
+545,13,RC,achievement,"성취, 업적"
+546,13,RC,ensure,확실하게 하다
+547,14,LC,consult,"상담하다, (자료 등을) 참고하다"
+548,14,LC,upset,"기분이 상한, 언짢은"
+549,14,LC,hazard,위험 (요소)
+550,14,LC,storage,"보관, 저장"
+551,14,LC,frustration,"불만, 좌절(감)"
+552,14,LC,resident,주민
+553,14,LC,statue,조각상
+554,14,LC,erect,세우다
+555,14,LC,neighborhood,"지역, 인근"
+556,14,LC,architecture,"건축 양식, 건축학"
+557,14,LC,conclude,종료되다
+558,14,LC,refurbished,재단장된
+559,14,LC,obtain,얻다
+560,14,LC,approval,승인
+561,14,LC,expense,경비
+562,14,LC,extra,여분의
+563,14,LC,upcoming,다가오는
+564,14,LC,booking,예약
+565,14,LC,artifact,"유물, 공예품"
+566,14,LC,in fact,"사실, 실제로"
+567,14,LC,interactive,"상호 교류의, 대화형의"
+568,14,RC,attendant,안내원
+569,14,RC,in addition to,"~뿐만 아니라, ~ 외에도"
+570,14,RC,availability,이용 가능성
+571,14,RC,be interested in,~에 관심이 있다
+572,14,RC,studio,원룸
+573,14,RC,desirable,"인기 있는, 사람들이 바라는"
+574,14,RC,work out,운동하다
+575,14,RC,own,소유하다
+576,14,RC,accept,"받다, 수락하다"
+577,14,RC,plenty of,"충분한, 많은"
+578,14,RC,be pleased with,~에 만족하다
+579,14,RC,sufficient,충분한
+580,14,RC,distribute,"배부하다, 나눠주다"
+581,14,RC,volunteer,자원봉사자
+582,14,RC,take on,~을 맡다
+583,14,RC,confirm,확인해 주다
+584,14,RC,as soon as possible,가능한 한 빨리
+585,14,RC,cost,~의 비용이 들다
+586,14,RC,renew,(계약이) 갱신되다
+587,14,RC,lease,임대차 계약; 임대하다
+588,14,RC,firm,"확실한, 확고한"
