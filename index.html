@@ -125,6 +125,8 @@ input[type=range]{accent-color:var(--acc);flex:1;min-width:120px}
 .retryNote{font-size:12px;color:var(--warn);font-weight:700;text-align:center;margin-bottom:8px}
 /* result */
 .result{text-align:center}
+.meme{display:block;width:100%;max-width:360px;margin:4px auto 10px;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow);animation:memeIn .6s cubic-bezier(.2,.8,.2,1) .15s both}
+@keyframes memeIn{from{opacity:0;transform:scale(.85) rotate(-2deg)}to{opacity:1;transform:none}}
 .ring{width:170px;height:170px;margin:6px auto 8px;position:relative}
 .ring svg{transform:rotate(-90deg)}
 .ring .num{position:absolute;inset:0;display:grid;place-items:center;font-size:36px;font-weight:800}
@@ -577,6 +579,7 @@ function renderResult(el) {
   const C = 2 * Math.PI * 70;
   el.innerHTML = `<div class="panel result">
     <h3 style="justify-content:center">${deckDone ? '🏁 덱 완주!' : pct >= 90 ? '완벽해요 👏' : pct >= 70 ? '잘했어요 🙂' : '조금만 더 💪'}</h3>
+    ${pct < 70 ? '<img class="meme" src="assets/illumi.jpg" alt="네게 친구 따윈 생기지 않아. 그건 무리야.">' : '<img class="meme" src="assets/meruem.jpg" alt="음식을 준비해라. 나는 배가 고프다.">'}
     <div class="ring"><svg width="170" height="170"><circle class="bg" cx="85" cy="85" r="70"/><circle class="fg" id="ringFg" cx="85" cy="85" r="70" stroke-dasharray="${C}" stroke-dashoffset="${C}"/></svg>
       <div class="num"><div><span id="pctN">0</span>%<small>${c} / ${n}</small></div></div></div>
     <div class="note">${esc(label)} · ${QTYPES[sess.qtype]} · ${Math.floor(sess.dur / 60)}분 ${sess.dur % 60}초</div>
