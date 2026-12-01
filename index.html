@@ -32,12 +32,15 @@ nav button.on{background:var(--accSoft);color:var(--acc)}
 .pill.ok{color:var(--ok)} .pill.warn{color:var(--warn);border-color:var(--warn)}
 .pill button{color:var(--acc);font-weight:700;font-size:12px}
 [hidden]{display:none!important}
-.hero{position:relative;border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow);aspect-ratio:560/250;background:#000;animation:fadeUp .5s ease both}
-.hero video{width:100%;height:100%;object-fit:cover;display:block}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.75))}
-.heroTxt{position:absolute;left:18px;bottom:14px;right:18px;z-index:1;color:#fff}
-.heroTxt b{display:block;font-size:clamp(18px,4.5vw,26px);letter-spacing:-.4px}
-.heroTxt span{font-size:13px;opacity:.85}
+.hero{border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow);background:var(--panel);border:1px solid var(--line);animation:fadeUp .5s ease both}
+.heroMedia{position:relative;height:clamp(220px,46vw,340px);background:#000;overflow:hidden}
+.heroMedia .bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) brightness(.55);transform:scale(1.1)}
+.heroMedia img,.heroMedia video{position:relative;width:100%;height:100%;object-fit:contain;display:block;animation:heroIn .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.heroTxt{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px}
+.heroTxt b{display:block;font-size:17px;letter-spacing:-.3px}
+.heroTxt span{font-size:12px;color:var(--muted)}
+.heroTxt .no{font-size:11px;font-weight:700;color:var(--acc);background:var(--accSoft);padding:4px 9px;border-radius:99px;white-space:nowrap}
 .view{animation:fadeUp .35s ease both}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
@@ -191,8 +194,8 @@ td.l{text-align:left}
     </nav>
   </header>
   <div id="filebar"></div>
-  <div class="hero" id="hero"><video src="assets/intro.mp4" autoplay muted loop playsinline preload="auto"></video>
-    <div class="heroTxt"><b>오늘도 단어 사냥 시작</b><span id="heroSub"></span></div></div>
+  <div class="hero" id="hero"><div class="heroMedia" id="heroMedia"></div>
+    <div class="heroTxt"><div><b>오늘도 단어 사냥 시작</b><span id="heroSub"></span></div><span class="no" id="heroNo"></span></div></div>
   <main id="view"></main>
 </div>
 <div id="toast"></div>
@@ -208,7 +211,7 @@ const BY_ID = new Map(WORDS.map(w => [w.id, w]));
 const DAYS = [...new Set(WORDS.map(w => w.day))].sort((a, b) => a - b);
 const DAY_WORDS = {}; DAYS.forEach(d => DAY_WORDS[d] = WORDS.filter(w => w.day === d));
 const LS_KEY = 'toeic550.records.v1';
-const QTYPES = { mc_en: '뜻 고르기', mc_ko: '단어 고르기', type: '한국어 뜻 쓰기', flash: '플래시카드', mix: '섞어서' };
+const QTYPES = { mc_en: '뜻 고르기', mc_ko: '단어 고르기', type: '스펠링 쓰기', flash: '플래시카드', mix: '섞어서' };
 const MODES = { day: 'Day 학습', random: '랜덤', review: '오답 복습' };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -333,6 +336,23 @@ function confetti() {
   })();
 }
 
+/* ================= 오늘의 짤 (날짜 1의 자리 로테이션) ================= */
+// 1의 자리 0 → 움짤(10·20·30일), 1~9 → hero/1~9.jpg, 31일 → hero/10.jpg
+// 테스트: index.html?hero=0~10
+function pickHero() {
+  const q = new URLSearchParams(location.search).get('hero');
+  const day = new Date().getDate();
+  const slot = q != null && /^\d+$/.test(q) ? Math.min(10, +q) : (day === 31 ? 10 : day % 10);
+  return { slot, video: slot === 0, src: slot === 0 ? 'assets/intro.mp4' : `assets/hero/${slot}.jpg` };
+}
+function buildHero() {
+  const h = pickHero(), m = $('#heroMedia');
+  m.innerHTML = `${h.video ? '' : `<div class="bg" style="background-image:url('${h.src}')"></div>`}` +
+    (h.video ? '<video src="assets/intro.mp4" autoplay muted loop playsinline preload="auto" style="object-fit:cover"></video>' : `<img src="${h.src}" alt="오늘의 짤">`);
+  $('#heroNo').textContent = `오늘의 짤 ${h.slot === 0 ? '🎬' : '#' + h.slot}`;
+}
+buildHero();
+
 /* ================= 라우팅 ================= */
 let view = 'home';
 function go(v) { if (Q && v !== 'quiz' && !confirmQuit()) return; view = v; $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.view === v)); render(); scrollTo({ top: 0, behavior: 'smooth' }); }
@@ -340,7 +360,7 @@ $$('#tabs button').forEach(b => b.onclick = () => go(b.dataset.view));
 function render() {
   const el = $('#view'); el.className = 'view'; void el.offsetWidth;
   const hero = $('#hero'), showHero = view === 'home';
-  if (hero.hidden === showHero) { hero.hidden = !showHero; if (showHero) { hero.style.animation = 'none'; void hero.offsetWidth; hero.style.animation = ''; const v = $('video', hero); v.currentTime = 0; v.play().catch(() => { }); } }
+  if (hero.hidden === showHero) { hero.hidden = !showHero; if (showHero) { hero.style.animation = 'none'; void hero.offsetWidth; hero.style.animation = ''; const v = $('video', hero); if (v) { v.currentTime = 0; v.play().catch(() => { }); } } }
   if (showHero) { const n = S.sessions.length, all = S.sessions.flatMap(s => s.res); $('#heroSub').textContent = n ? `지금까지 ${n}회차 · ${all.length}문제 · 정답률 ${Math.round(all.filter(r => r[1]).length / all.length * 100)}%` : 'Day를 고르고 시작해 보세요'; }
   ({ home: renderHome, words: renderWords, stats: renderStats, settings: renderSettings, quiz: renderQuiz, result: renderResult })[view](el);
 }
