@@ -336,22 +336,30 @@ function confetti() {
   })();
 }
 
-/* ================= 오늘의 짤 (날짜 1의 자리 로테이션) ================= */
-// 1의 자리 0 → 움짤(10·20·30일), 1~9 → hero/1~9.jpg, 31일 → hero/10.jpg
-// 테스트: index.html?hero=0~10
-function pickHero() {
+/* ================= 짤 로테이션 (5초마다 다음 짤) ================= */
+// 0 → 움짤(intro.mp4), 1~10 → hero/1~10.jpg · 시작 짤은 날짜 기준, 클릭하면 바로 다음 짤
+// 테스트: index.html?hero=0~10 (시작 짤 지정)
+const HERO_N = 11, HERO_MS = 5000;
+let heroSlot = (() => {
   const q = new URLSearchParams(location.search).get('hero');
   const day = new Date().getDate();
-  const slot = q != null && /^\d+$/.test(q) ? Math.min(10, +q) : (day === 31 ? 10 : day % 10);
-  return { slot, video: slot === 0, src: slot === 0 ? 'assets/intro.mp4' : `assets/hero/${slot}.jpg` };
-}
+  return q != null && /^\d+$/.test(q) ? Math.min(10, +q) : (day === 31 ? 10 : day % 10);
+})();
+const heroSrc = k => k === 0 ? 'assets/intro.mp4' : `assets/hero/${k}.jpg`;
+for (let k = 1; k < HERO_N; k++) { const im = new Image(); im.src = heroSrc(k); } // 미리 불러오기
 function buildHero() {
-  const h = pickHero(), m = $('#heroMedia');
-  m.innerHTML = `${h.video ? '' : `<div class="bg" style="background-image:url('${h.src}')"></div>`}` +
-    (h.video ? '<video src="assets/intro.mp4" autoplay muted loop playsinline preload="auto" style="object-fit:cover"></video>' : `<img src="${h.src}" alt="오늘의 짤">`);
-  $('#heroNo').textContent = `오늘의 짤 ${h.slot === 0 ? '🎬' : '#' + h.slot}`;
+  const k = heroSlot, src = heroSrc(k), m = $('#heroMedia');
+  m.innerHTML = k === 0
+    ? '<video src="assets/intro.mp4" autoplay muted loop playsinline preload="auto" style="object-fit:cover"></video>'
+    : `<div class="bg" style="background-image:url('${src}')"></div><img src="${src}" alt="짤">`;
+  $('#heroNo').textContent = k === 0 ? '짤 🎬' : `짤 #${k}`;
 }
-buildHero();
+let heroTimer = null;
+function nextHero() { heroSlot = (heroSlot + 1) % HERO_N; buildHero(); }
+function startHeroTimer() { clearInterval(heroTimer); heroTimer = setInterval(() => { if (!document.hidden && !$('#hero').hidden) nextHero(); }, HERO_MS); }
+$('#heroMedia').style.cursor = 'pointer';
+$('#heroMedia').onclick = () => { nextHero(); startHeroTimer(); };
+buildHero(); startHeroTimer();
 
 /* ================= 라우팅 ================= */
 let view = 'home';
